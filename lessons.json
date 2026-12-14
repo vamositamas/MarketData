@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-14c",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-14",
+  "last_reviewed": "2026-12-14",
+  "lesson": "Review of 14 Dec (second re-run): 0 of 9 filled, 0 wins, net 0.00R.",
+  "evidence": "Of the 9 sell limits from the 20:23 re-run, 5 became final without a fill, cause 'Cancelled (TP1 first)': the slide continued (BTC 46,72x → 46,52x low) — 2026-12-14-f10 AVAX (closest 4.17%; TP1 touched in the 20:00 CET hour that contains the report time), f11 SOL 3.65%, f13 ADA 3.82%, f15 XRP 3.21%, f16 BTC 3.17%; Coinbase and OKX the same. f12 DOGE, f14 ETH, f17 LINK and f18 BNB (Watch only) are still waiting (closest 2.5–3.5%); ETH's Coinbase order was cancelled (TP1 1434.96 traded at 21:00 CET) while Bybit and OKX stay live. Live totals (Bybit, final rows): A 29 ideas, 5 fills (17%), 5 wins, avg +0.94R, net +4.69R (backtest shorts +0.14R); B 9 fills, avg +0.41R, net +3.65R (backtest +0.21R); B-ID 9 fills, avg +0.30R, net +2.73R (backtest +0.11R); C 1 fill, +0.48R (backtest +0.13R); E 0. Coinbase/OKX: no A fills yet; B +3.67R both, B-ID +2.73R / +2.79R, C +0.48R. All patterns far below 30 live trades, no warnings.",
+  "rule": "No rule changes. Note (not a lesson yet, no fills to judge): in a one-way slide the 24h pivot sell limits keep getting cancelled TP1-first, and re-placing them every few hours only replaces the order lower; this is the designed low fill rate (~11% of days).",
+  "applied_today": "New SOL and AVAX orders at R1; DOGE, ETH, LINK, BNB kept as placed at 20:23.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-14b",
   "type": "Review",
   "status": "Active",
@@ -60,7 +73,7 @@
   "lesson": "BNB pivot-fade shorts lose money; keep them Watch only.",
   "evidence": "10 Dec 2026 re-test of the pivot fade (3rd level, Jan 2025–Dec 2026): BNB shorts −0.20R per filled trade on Binance (19 fills), −0.14R on Coinbase (11 fills, Coinbase BNB data from Sep 2025) and −0.30R on OKX (17 fills, Sep 2025 onward); the only core coin negative on all three exchanges. The original 8 Dec backtest had +0.05R. Small samples, so not proven.",
   "rule": "User decision 10 Dec 2026: BNB pivot-fade shorts get direction \"Wait\" (Watch only) with full prices for reference. Other BNB patterns (Thursday shorts, streak fade, breakout) are unaffected. Revisit after a re-backtest or 30 live Watch-only replays.",
-  "applied_today": "Evening re-run: BNB R1 457 sell limit is Watch only (Low) with full prices; the morning BNB watch order (464.8) was cancelled when TP1 traded first, so no outcome to count.",
+  "applied_today": "BNB sell limit 457 stays Watch only (Wait, Low).",
   "confirmed": 0,
   "contradicted": 0
  },
@@ -73,7 +86,7 @@
   "lesson": "Pivot-fade shorts fill together on broad rallies; treat them as one bet.",
   "evidence": "On 9 Dec five pivot-fade sell limits (2026-12-09-f1 ADA, f2 SOL, f3 DOGE, f4 ETH, f5 XRP) all filled within two hours (14:00–15:00 CET) during the same rally. All five are still open (unrealised +0.04R to +0.51R at 06:00 CET), so the outcome is not yet known. Outcome 11 Dec: all 5 filled 9 Dec pivot shorts finished on the same side (all positive), net +4.69R, confirming they behave as one bet.",
   "rule": "Risk-sizing only (no formula change): keep the combined risk of all open pivot-fade shorts at 2% or less; while that cap is used, new pivot-fade shorts are Watch only.",
-  "applied_today": "Evening re-run: eight tradable pivot-fade shorts (AVAX, SOL, DOGE, ADA, ETH, XRP, BTC, LINK): combined risk ≤ 2%, i.e. about 0.25% each if all are placed. The morning's six were all cancelled together (TP1 first) — again moving as one.",
+  "applied_today": "Five tradable pivot shorts (DOGE, AVAX, SOL, ETH, LINK): combined risk ≤ 2%, about 0.4% each.",
   "confirmed": 1,
   "contradicted": 0
  },
@@ -216,7 +229,7 @@
   "lesson": "Fade the 3rd pivot level; don't buy or sell the 1st.",
   "evidence": "Backtest of 400 trades: +0.083R per trade, profit factor 1.27, unseen period +0.142R; near-price first-level retests lost -0.05 to -0.13R per trade. Live 8 Dec (old-style near-price retests, 3 fills): BTC 2026-12-08-t1 +1.48R, ETH t2 +1.30R, SOL t3 −1.04R = +1.74R, against the backtest's losing verdict; 3 trades is far below the 30-trade bar, so the rule stands. Live 11 Dec: 9 Dec pivot-fade shorts f1 ADA +1.15R, f2 SOL +1.14R, f3 DOGE +0.95R, f4 ETH +0.57R, f5 XRP +0.88R (net +4.69R).",
   "rule": "Sell limit at the 3rd classic-pivot level above the 06:00 price (buy limit at the 3rd below), only within 6%. SL = next level + 0.5 x ATR14. TP1 = first level on the other side of price, TP2 = the next. Take 50% at TP1, then SL to entry; hold up to 48h; the order is valid for 24h.",
-  "applied_today": "Evening re-run orders all sit at the 3rd level above the 20:23 price (R1 for BTC, ETH, XRP, DOGE, ADA, LINK, BNB; R2 for SOL and AVAX), 2.9–4.7% from price; entries not moved closer. The morning's 9 orders were cancelled unfilled (TP1 first), which is not evidence either way.",
+  "applied_today": "21:28 re-run: only 3rd-level sell limits (R1 for SOL and AVAX); BTC, XRP and ADA skipped because price sits below S2 and the 3rd-level setup lacks the levels below price; entries not moved closer.",
   "confirmed": 6,
   "contradicted": 1
  },
@@ -229,7 +242,7 @@
   "lesson": "Shorts carry the edge; longs are near break-even.",
   "evidence": "Backtest: shorts +0.142R per trade (186 trades, profit factor 1.49, positive on all 9 coins); longs +0.032R (214 trades, negative on ADA, DOGE, ETH and XRP). Live 11 Dec: 5 filled 9 Dec shorts closed 5 up / 0 down.",
   "rule": "Pivot-fade shorts are tradable; pivot-fade longs are Watch only until live results show they work.",
-  "applied_today": "Evening re-run: no long setups (price below the daily pivot leaves fewer than four levels below). The morning LINK and ADA Watch-only buy limits were cancelled (TP1 first).",
+  "applied_today": "No long setups: price is below S2 on most coins, so fewer than four levels sit below price.",
   "confirmed": 6,
   "contradicted": 0
  },
