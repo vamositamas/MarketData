@@ -1,0 +1,102 @@
+[
+ {
+  "ticker": "CRO",
+  "name": "Cronos",
+  "type": "Gainer",
+  "rank": 1,
+  "price_usd": 0.03686863,
+  "change_24h_pct": 12.94,
+  "mc_rank": 41,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "XMR",
+  "name": "Monero",
+  "type": "Gainer",
+  "rank": 2,
+  "price_usd": 358.1,
+  "change_24h_pct": 4.56,
+  "mc_rank": 15,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "M",
+  "name": "MemeCore",
+  "type": "Gainer",
+  "rank": 3,
+  "price_usd": 0.583351,
+  "change_24h_pct": 3.94,
+  "mc_rank": 55,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "XDC",
+  "name": "XDC Network",
+  "type": "Gainer",
+  "rank": 4,
+  "price_usd": 0.02473783,
+  "change_24h_pct": 3.63,
+  "mc_rank": 95,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "ARB",
+  "name": "Arbitrum",
+  "type": "Gainer",
+  "rank": 5,
+  "price_usd": 0.100665,
+  "change_24h_pct": 2.18,
+  "mc_rank": 78,
+  "reason": "No clear catalyst (a 92.65M ARB token unlock is due Wed 16 Dec)"
+ },
+ {
+  "ticker": "PI",
+  "name": "Pi Network",
+  "type": "Loser",
+  "rank": 1,
+  "price_usd": 0.057853,
+  "change_24h_pct": -11.49,
+  "mc_rank": 79,
+  "reason": "Gave back part of the ~20% jump on the Pi DataLab beta launch"
+ },
+ {
+  "ticker": "KCS",
+  "name": "KuCoin",
+  "type": "Loser",
+  "rank": 2,
+  "price_usd": 3.89,
+  "change_24h_pct": -10.05,
+  "mc_rank": 88,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "ETC",
+  "name": "Ethereum Classic",
+  "type": "Loser",
+  "rank": 3,
+  "price_usd": 4.76,
+  "change_24h_pct": -6.93,
+  "mc_rank": 73,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "MNT",
+  "name": "Mantle",
+  "type": "Loser",
+  "rank": 4,
+  "price_usd": 0.217752,
+  "change_24h_pct": -5.86,
+  "mc_rank": 74,
+  "reason": "No clear catalyst; extends a ~21% 7-day slide"
+ },
+ {
+  "ticker": "ZEC",
+  "name": "Zcash",
+  "type": "Loser",
+  "rank": 5,
+  "price_usd": 687.99,
+  "change_24h_pct": -5.52,
+  "mc_rank": 11,
+  "reason": "No clear catalyst"
+ }
+]

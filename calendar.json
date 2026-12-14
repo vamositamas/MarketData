@@ -1,0 +1,79 @@
+[
+ {
+  "id": "c1",
+  "time_cet": "00:50",
+  "country": "Japan",
+  "event": "BoJ Tankan Q4 (large manufacturers index)",
+  "impact": "High",
+  "forecast": null,
+  "previous": null,
+  "alert_time_cet": null,
+  "alert_status": "Too soon"
+ },
+ {
+  "id": "c2",
+  "time_cet": "All day",
+  "country": "G20",
+  "event": "G20 Leaders' Summit (Miami, 14–15 Dec); Trump–Xi dinner Tue",
+  "impact": "Medium",
+  "forecast": null,
+  "previous": null,
+  "alert_time_cet": null,
+  "alert_status": null
+ },
+ {
+  "id": "c3",
+  "time_cet": "14:30",
+  "country": "Canada",
+  "event": "CPI y/y (Nov) — actual 2.4%, below forecast",
+  "impact": "High",
+  "forecast": "2.6%",
+  "previous": "3.1%",
+  "alert_time_cet": "13:30",
+  "alert_status": "Scheduled"
+ },
+ {
+  "id": "c4",
+  "time_cet": "14:30",
+  "country": "Canada",
+  "event": "CPI m/m (Nov)",
+  "impact": "High",
+  "forecast": "0.2%",
+  "previous": "0.0%",
+  "alert_time_cet": null,
+  "alert_status": "No separate alert"
+ },
+ {
+  "id": "c5",
+  "time_cet": "17:30",
+  "country": "United States",
+  "event": "13-week T-bill auction ($95B)",
+  "impact": "Medium",
+  "forecast": "4.211%",
+  "previous": "4.255%",
+  "alert_time_cet": null,
+  "alert_status": null
+ },
+ {
+  "id": "c6",
+  "time_cet": "17:30",
+  "country": "United States",
+  "event": "26-week T-bill auction ($82B)",
+  "impact": "Medium",
+  "forecast": null,
+  "previous": "4.39%",
+  "alert_time_cet": null,
+  "alert_status": null
+ },
+ {
+  "id": "c7",
+  "time_cet": "22:05",
+  "country": "United States",
+  "event": "Oracle Q2 FY27 earnings (after close; EPS est. $1.89)",
+  "impact": "Medium",
+  "forecast": "$1.89",
+  "previous": null,
+  "alert_time_cet": null,
+  "alert_status": null
+ }
+]

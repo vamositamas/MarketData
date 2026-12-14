@@ -1,0 +1,112 @@
+[
+ {
+  "id": "n1",
+  "rank": 1,
+  "headline": "Fed hiked 25bp to 4.00–4.25% and signalled more in 2027; ECB, BoE and BoJ all expected to hike this week",
+  "details": "FOMC raised rates on 9 Dec and its median 2027 year-end projection rose to 4.6% from 4.1%. The ECB and BoE decide Thu 17 Dec, the BoJ Fri 18 Dec. Fed-tightening worries are cited as the main driver of today's crypto weakness.",
+  "category": "Macro / central banks",
+  "assets": "USD, US yields, equities, BTC, ETH, JPY, EUR, GBP",
+  "bias": "Bearish",
+  "bias_detail": "Risk assets (crypto, equities) while global policy tightens; bullish USD",
+  "impact": "High"
+ },
+ {
+  "id": "n2",
+  "rank": 2,
+  "headline": "Bitcoin slips 2.5% to ~$46,700; Fear & Greed at 6 (extreme fear), Binance BTC open interest lowest since Sep 2024",
+  "details": "BTC gave back Sunday's bounce to $48,750 (CoinGecko 20:20 CET: $46,728, −2.5% 24h; ETH $1,447, −1.9%). Crypto.news: no BTC-specific catalyst; ~$40M of long liquidations in 24h; Binance BTC open interest down 62% from its $15B peak to $5.69B (CryptoQuant). Spot BTC ETFs took $571M for the week but lost $197M on Friday. Total crypto market cap about $1.70T.",
+  "category": "Crypto",
+  "assets": "BTC, ETH, altcoins, crypto equities",
+  "bias": "Bearish",
+  "bias_detail": "Crypto short term; washed-out positioning and extreme fear can fuel sharp relief bounces",
+  "impact": "High"
+ },
+ {
+  "id": "n3",
+  "rank": 3,
+  "headline": "US PPI tomorrow 14:30 CET is the next macro test",
+  "details": "November PPI (Tue 15 Dec, 14:30 CET) follows last week's Fed hike; a hot print would add to tightening fears. An alert is already set for 13:30 CET. US retail sales and flash PMIs follow on Wed.",
+  "category": "Macro data",
+  "assets": "USD, Treasuries, S&P 500/Nasdaq futures, gold, BTC",
+  "bias": "Neutral",
+  "bias_detail": "Two-way: a hot PPI is bearish for risk assets, a soft one supportive",
+  "impact": "High"
+ },
+ {
+  "id": "n4",
+  "rank": 4,
+  "headline": "Canada November CPI 2.4% y/y, below the 2.6% forecast",
+  "details": "Headline inflation fell from 3.1% to 2.4%, the lowest since March 2026 and the third miss in a row, helped by lower gasoline prices.",
+  "category": "Macro data",
+  "assets": "CAD, USD/CAD, Canadian bonds",
+  "bias": "Bearish",
+  "bias_detail": "CAD: lowers the odds of Bank of Canada tightening",
+  "impact": "Medium"
+ },
+ {
+  "id": "n5",
+  "rank": 5,
+  "headline": "Oracle up ~5% before tonight's earnings; US stocks mixed at midday",
+  "details": "Oracle rose 4.5–5.5% before its fiscal Q2 results after the close (~22:05 CET; EPS est. $1.89). Nasdaq opened +1.0% but was +0.3% by midday (S&P 500 +0.1%, Dow −0.15%); Bristol-Myers −7.2% after a failed Phase 3 stroke trial with J&J; Boeing fell on a report that a 777X engine fix failed validation; Meta and Microsoft slipped on outage reports. 10-year yield ~4.87–4.90%.",
+  "category": "Equities / tech",
+  "assets": "ORCL, Nasdaq 100, S&P 500, BMY, BA",
+  "bias": "Neutral",
+  "bias_detail": "Oracle's AI-capex message tonight drives tech futures and risk sentiment",
+  "impact": "Medium"
+ },
+ {
+  "id": "n6",
+  "rank": 6,
+  "headline": "Oil steadies after Friday's slide; Hormuz and Houthi claims keep headline risk alive",
+  "details": "WTI traded about $78 (+1.1%) after falling 5.8% on Friday to its lowest since August. Weekend claims of mines hitting tankers in the Strait of Hormuz (denied by the US military) and Houthi strikes on Saudi oil infrastructure remain unconfirmed.",
+  "category": "Commodities / geopolitics",
+  "assets": "WTI, Brent, XLE, airlines, CAD",
+  "bias": "Neutral",
+  "bias_detail": "Oil: a confirmed Hormuz incident would push it sharply higher",
+  "impact": "Medium"
+ },
+ {
+  "id": "n7",
+  "rank": 7,
+  "headline": "G20 summit in Miami; Trump hosts Xi on Tuesday as the trade truce nears its 10 Jan expiry",
+  "details": "Leaders meet 14–15 Dec. A senior US official said not to expect announcements from Tuesday's dinner.",
+  "category": "Geopolitics / trade",
+  "assets": "S&P 500, Nasdaq, CNH, AUD, copper, crypto",
+  "bias": "Neutral",
+  "bias_detail": "Risk sentiment: an extension would help, a breakdown would hurt equities and crypto",
+  "impact": "Medium"
+ },
+ {
+  "id": "n8",
+  "rank": 8,
+  "headline": "Gold falls about 1.1–1.4% to ~$3,675–3,705",
+  "details": "Gold futures dropped with a firm dollar and high real yields after last week's Fed hike.",
+  "category": "Commodities",
+  "assets": "Gold, miners",
+  "bias": "Bearish",
+  "bias_detail": "Gold short term",
+  "impact": "Low"
+ },
+ {
+  "id": "n9",
+  "rank": 9,
+  "headline": "Pi Network reverses after its ~20% DataLab jump",
+  "details": "PI is −11.5% over 24h (CoinGecko 20:20 CET) after rising ~20% on the Pi DataLab beta launch.",
+  "category": "Crypto",
+  "assets": "PI",
+  "bias": "Bearish",
+  "bias_detail": "PI short term",
+  "impact": "Low"
+ },
+ {
+  "id": "n10",
+  "rank": 10,
+  "headline": "Token unlocks this week: Starknet Tue, Arbitrum Wed",
+  "details": "Starknet unlocks 127M STRK (~$4.9M) on 15 Dec and Arbitrum 92.65M ARB (~$9.4M) on 16 Dec.",
+  "category": "Crypto",
+  "assets": "STRK, ARB",
+  "bias": "Bearish",
+  "bias_detail": "STRK and ARB supply overhang, small in value",
+  "impact": "Low"
+ }
+]

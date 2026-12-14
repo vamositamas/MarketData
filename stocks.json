@@ -1,0 +1,107 @@
+[
+ {
+  "ticker": "META",
+  "company": "Meta Platforms",
+  "sector": "Communication Services",
+  "change_pct": 5.85,
+  "reason": "Muse AI assistant expanded to the EU and Stifel started coverage at Buy."
+ },
+ {
+  "ticker": "NFLX",
+  "company": "Netflix",
+  "sector": "Communication Services",
+  "change_pct": 3.17,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "MTCH",
+  "company": "Match Group",
+  "sector": "Communication Services",
+  "change_pct": 3.06,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "TKO",
+  "company": "TKO Group",
+  "sector": "Communication Services",
+  "change_pct": 2.97,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "TTWO",
+  "company": "Take-Two Interactive",
+  "sector": "Communication Services",
+  "change_pct": 2.73,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "AVGO",
+  "company": "Broadcom",
+  "sector": "Technology",
+  "change_pct": 8.72,
+  "reason": "Upbeat AI-chip outlook after fiscal Q4 beat (AI chip sales +245% y/y) revived the semiconductor trade."
+ },
+ {
+  "ticker": "TER",
+  "company": "Teradyne",
+  "sector": "Technology",
+  "change_pct": 6.78,
+  "reason": "Semiconductor-equipment names rebounded with the Broadcom-led chip rally."
+ },
+ {
+  "ticker": "MU",
+  "company": "Micron Technology",
+  "sector": "Technology",
+  "change_pct": 6.62,
+  "reason": "Rose with the broad semiconductor rebound led by Broadcom; reports earnings Thu 17 Dec."
+ },
+ {
+  "ticker": "MPWR",
+  "company": "Monolithic Power Systems",
+  "sector": "Technology",
+  "change_pct": 5.56,
+  "reason": "Chip stocks rebounded with the Broadcom-led rally."
+ },
+ {
+  "ticker": "AMAT",
+  "company": "Applied Materials",
+  "sector": "Technology",
+  "change_pct": 4.37,
+  "reason": "Semiconductor-equipment names rebounded with the Broadcom-led chip rally."
+ },
+ {
+  "ticker": "EBAY",
+  "company": "eBay",
+  "sector": "Consumer Discretionary",
+  "change_pct": 4.14,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "DASH",
+  "company": "DoorDash",
+  "sector": "Consumer Discretionary",
+  "change_pct": 3.6,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "KMX",
+  "company": "CarMax",
+  "sector": "Consumer Discretionary",
+  "change_pct": 3.58,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "EXPE",
+  "company": "Expedia",
+  "sector": "Consumer Discretionary",
+  "change_pct": 3.17,
+  "reason": "Travel names rose as oil fell about 6% and airlines rallied (United +10.8%)."
+ },
+ {
+  "ticker": "ABNB",
+  "company": "Airbnb",
+  "sector": "Consumer Discretionary",
+  "change_pct": 3.01,
+  "reason": "Travel names rose as oil fell about 6% and airlines rallied."
+ }
+]

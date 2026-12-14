@@ -1,0 +1,17 @@
+{
+ "updated_at": "2026-12-14T19:27:07Z",
+ "report_date": "2026-12-14",
+ "files": [
+  "meta.json",
+  "watch.json",
+  "crypto.json",
+  "sectors.json",
+  "stocks.json",
+  "news.json",
+  "calendar.json",
+  "trades.json",
+  "picks.json",
+  "results.json",
+  "lessons.json"
+ ]
+}

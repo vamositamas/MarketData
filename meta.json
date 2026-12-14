@@ -1,0 +1,14 @@
+[
+ {
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-14T20:23:00+01:00",
+  "summary": "Evening re-run (20:23 CET). Crypto weaker into the evening: BTC $46,728 (−2.5% 24h), ETH $1,447 (−1.9%), Fear & Greed 6. All 9 morning orders were cancelled unfilled (TP1 traded first). New pivot-fade sell limits from the current price: top pick AVAX 5.952, runner-up SOL 59.40, plus DOGE, ADA, ETH, XRP, BTC, LINK; BNB Watch only; no streaks; Pattern E inactive. Canada CPI 2.4% (fcst 2.6%). Next: Oracle earnings tonight, US PPI Tue 14:30 (alert set). Previous US session Fri 11 Dec: S&P 500 +0.28%, Nasdaq 100 +1.28%. Crypto data CoinGecko 20:20 CET.",
+  "prev_session": "2026-12-11",
+  "btc_price": 46728,
+  "btc_change_pct": -2.47,
+  "eth_price": 1446.95,
+  "eth_change_pct": -1.91,
+  "spx_change_pct": 0.28,
+  "ndx_change_pct": 1.28
+ }
+]
