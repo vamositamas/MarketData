@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-15-bt",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-15",
+  "last_reviewed": "2026-12-15",
+  "lesson": "Backtest of 15 Dec: patterns A, B, B-ID, C and E on S&P 500, Nasdaq 100 and gold. Only gold E passes.",
+  "evidence": "Hourly futures Jul 2024–Dec 2026 (06:00 CET entries, same rules and fees as crypto): S&P 500 A shorts −0.07R, A longs +0.04R, B +0.25R (27 trades), B-ID +0.20R, C −0.21R, E −0.10R; Nasdaq 100 A shorts −0.10R, A longs −0.11R, B +0.34R (31), B-ID +0.28R, C +0.21R (33), E −0.12R; gold futures A −0.44R/−0.20R, B −0.01R, B-ID −0.05R, C −0.18R, E +0.23R (20). 20-year daily check (2006–2026): the index Thursday same-day short below the 50-day EMA lost (S&P −0.08R, 292 trades; Nasdaq −0.01R, 278) and was positive only in 2025–26, so the 2-year result is recent luck. Gold E with its own 50-day EMA filter: gold futures 2006–2026 +0.19R per trade (160 trades, 49% won, positive in 4 of 5 five-year periods), 36/36 neighbouring settings positive; PAXG/USDT 2020–2026 +0.11R at 06:00 CET entries (49 trades), +0.04 to +0.08R on daily settings, 36/36 positive. Small but consistent edge.",
+  "rule": "Gold (PAXG) is added to Pattern E with gold's own trend filter (close above its 50-day EMA instead of BTC's), conviction Medium, sharing the 5 E slots at 0.5% risk. Bybit prices come from Binance PAXGUSDT data and Coinbase from PAXG-USD; OKX has no USDC gold pair. The S&P 500 and Nasdaq 100 get no trade ideas: no pattern passed. They remain market context only.",
+  "applied_today": "No gold signal on 15 Dec: PAXG closed 14 Dec at 3,646, below its 20-day high (3,829) and 50-day EMA (3,804).",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-15",
   "type": "Review",
   "status": "Active",
