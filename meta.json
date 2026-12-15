@@ -1,14 +1,14 @@
 [
  {
-  "report_date": "2026-12-14",
-  "generated_at": "2026-12-14T21:28:02+01:00",
-  "summary": "Second evening re-run (21:28 CET). The slide continued: BTC $46,564 (−2.9% 24h), ETH $1,438 (−2.7%), Fear & Greed 6. Five of the 20:23 sell limits (AVAX, SOL, ADA, XRP, BTC) were cancelled unfilled as their TP1 traded first; DOGE, ETH, LINK and BNB (Watch only) stay live until Tue 20:23 (ETH cancelled on Coinbase). New pivot-fade sell limits: AVAX 5.851 (runner-up) and SOL 58.44; top pick stays DOGE 0.04887. BTC, XRP and ADA have no valid pivot setup (price below S2). No streaks; Pattern E inactive. Next: Oracle earnings ~22:05 tonight, US PPI Tue 14:30 (alert set). Previous US session Fri 11 Dec: S&P 500 +0.28%, Nasdaq 100 +1.28%. Crypto data CoinGecko 21:26 CET.",
-  "prev_session": "2026-12-11",
-  "btc_price": 46564,
-  "btc_change_pct": -2.91,
-  "eth_price": 1437.75,
-  "eth_change_pct": -2.68,
-  "spx_change_pct": 0.28,
-  "ndx_change_pct": 1.28
+  "report_date": "2026-12-15",
+  "generated_at": "2026-12-15T06:51:29+01:00",
+  "summary": "No backtested setup today; nothing to trade. Crypto slid again overnight: BTC $44,434 (-6.1% 24h), ETH $1,375 (-6.7%), Fear & Greed 5. Monday's wide range puts the 3rd pivot level 7–12% above price on every core coin (beyond the 6% rule), there is no 5-day streak, and Pattern E is inactive (BTC far below its 50-day EMA). All six remaining 14 Dec pivot sell limits were cancelled unfilled as TP1 traded first. US Mon 14 Dec: S&P 500 −1.15%, Nasdaq 100 −1.37%, utilities led; Oracle beat after the close. Today: UK jobs 08:00, NBH 14:00, US PPI 14:30 (High, alert set). Crypto data CoinGecko 06:40 CET.",
+  "prev_session": "2026-12-14",
+  "btc_price": 44434,
+  "btc_change_pct": -6.09,
+  "eth_price": 1374.68,
+  "eth_change_pct": -6.73,
+  "spx_change_pct": -1.15,
+  "ndx_change_pct": -1.37
  }
 ]

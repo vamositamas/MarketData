@@ -1,102 +1,102 @@
 [
  {
-  "ticker": "CRO",
-  "name": "Cronos",
-  "type": "Gainer",
-  "rank": 1,
-  "price_usd": 0.03643102,
-  "change_24h_pct": 10.93,
-  "mc_rank": 41,
-  "reason": "No clear catalyst"
- },
- {
   "ticker": "M",
   "name": "MemeCore",
   "type": "Gainer",
+  "rank": 1,
+  "price_usd": 0.605178,
+  "change_24h_pct": 7.87,
+  "mc_rank": 52,
+  "reason": "No clear catalyst; held up while the market fell"
+ },
+ {
+  "ticker": "CRO",
+  "name": "Cronos",
+  "type": "Gainer",
   "rank": 2,
-  "price_usd": 0.583216,
-  "change_24h_pct": 3.92,
-  "mc_rank": 55,
-  "reason": "No clear catalyst"
+  "price_usd": 0.03437466,
+  "change_24h_pct": 4.69,
+  "mc_rank": 42,
+  "reason": "No clear catalyst; held up while the market fell"
  },
  {
   "ticker": "XDC",
   "name": "XDC Network",
   "type": "Gainer",
   "rank": 3,
-  "price_usd": 0.02471746,
-  "change_24h_pct": 2.91,
-  "mc_rank": 95,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "BDX",
-  "name": "Beldex",
-  "type": "Gainer",
-  "rank": 4,
-  "price_usd": 0.070716,
-  "change_24h_pct": 1.85,
-  "mc_rank": 87,
-  "reason": "No clear catalyst"
+  "price_usd": 0.02437305,
+  "change_24h_pct": 2.57,
+  "mc_rank": 94,
+  "reason": "No clear catalyst; held up while the market fell"
  },
  {
   "ticker": "XMR",
   "name": "Monero",
   "type": "Gainer",
-  "rank": 5,
-  "price_usd": 353.66,
-  "change_24h_pct": 1.54,
+  "rank": 4,
+  "price_usd": 356.24,
+  "change_24h_pct": 1.9,
   "mc_rank": 15,
-  "reason": "No clear catalyst"
+  "reason": "No clear catalyst; held up while the market fell"
+ },
+ {
+  "ticker": "TRX",
+  "name": "TRON",
+  "type": "Gainer",
+  "rank": 5,
+  "price_usd": 0.27717,
+  "change_24h_pct": -0.06,
+  "mc_rank": 9,
+  "reason": "Smallest decline: only 4 coins in the top 100 rose over 24h"
  },
  {
   "ticker": "KCS",
   "name": "KuCoin",
   "type": "Loser",
   "rank": 1,
-  "price_usd": 3.81,
-  "change_24h_pct": -11.19,
-  "mc_rank": 89,
-  "reason": "No clear catalyst"
+  "price_usd": 3.34,
+  "change_24h_pct": -19.31,
+  "mc_rank": 98,
+  "reason": "Led the crypto decliners in the broad risk-off (Tokenpost: −17.5% snapshot); no token-specific catalyst reported"
  },
  {
   "ticker": "PI",
   "name": "Pi Network",
   "type": "Loser",
   "rank": 2,
-  "price_usd": 0.056862,
-  "change_24h_pct": -8.91,
-  "mc_rank": 79,
-  "reason": "Gave back part of the ~20% jump on the Pi DataLab beta launch"
+  "price_usd": 0.053419,
+  "change_24h_pct": -18.51,
+  "mc_rank": 81,
+  "reason": "Gave back last week's ~20% DataLab-driven jump as the market slid"
  },
  {
   "ticker": "ZEC",
   "name": "Zcash",
   "type": "Loser",
   "rank": 3,
-  "price_usd": 666.25,
-  "change_24h_pct": -8.84,
+  "price_usd": 630.62,
+  "change_24h_pct": -11.65,
   "mc_rank": 11,
-  "reason": "No clear catalyst"
+  "reason": "Fell about 11% over 20 hours with the broad crypto sell-off and long liquidations"
  },
  {
-  "ticker": "MNT",
-  "name": "Mantle",
+  "ticker": "KAS",
+  "name": "Kaspa",
   "type": "Loser",
   "rank": 4,
-  "price_usd": 0.217348,
-  "change_24h_pct": -7.19,
-  "mc_rank": 74,
-  "reason": "No clear catalyst; extends a ~21% 7-day slide"
+  "price_usd": 0.02186871,
+  "change_24h_pct": -10.92,
+  "mc_rank": 82,
+  "reason": "No clear catalyst; broad risk-off (BTC −6%)"
  },
  {
-  "ticker": "BTW",
-  "name": "Bitway",
+  "ticker": "NIGHT",
+  "name": "Midnight",
   "type": "Loser",
   "rank": 5,
-  "price_usd": 4.2,
-  "change_24h_pct": -7.09,
-  "mc_rank": 25,
-  "reason": "No clear catalyst"
+  "price_usd": 0.03465401,
+  "change_24h_pct": -10.13,
+  "mc_rank": 85,
+  "reason": "No clear catalyst; broad risk-off (BTC −6%)"
  }
 ]

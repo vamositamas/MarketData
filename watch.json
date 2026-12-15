@@ -1,18 +1,22 @@
 [
  {
   "rank": 1,
-  "text": "Tonight and tomorrow: Oracle earnings ~22:05 CET (AI-capex test for tech and risk sentiment); China Nov activity data Tue 03:00; US PPI Tue 15 Dec 14:30 CET (High — alert already set for 13:30); Trump–Xi G20 dinner Tue. Today's High-impact releases are done: Canada CPI came in at 2.4% vs 2.6% expected."
+  "text": "High-impact today: UK ILO unemployment 08:00 CET (fcst 4.6%; the alert could not be set from this run) and US PPI m/m 14:30 CET (fcst −0.2%, prev 0.3%; alert at 13:30 already set). Also NBH rate decision 14:00 (hold at 5.50% expected), Fed's Bowman 16:00 and Williams 19:15, Trump–Xi at the G20."
  },
  {
   "rank": 2,
-  "text": "Orders: five of the 20:23 sell limits were cancelled unfilled (TP1 traded first as the slide continued): AVAX, SOL, ADA, XRP, BTC. Still live until Tue 15 Dec 20:23: DOGE 0.04887 (top pick), ETH 1492.44 (cancelled on Coinbase), LINK 7.312, BNB 457 Watch only. New until Tue 15 Dec 21:28: AVAX 5.851 (runner-up), SOL 58.44. Combined pivot-short risk ≤ 2% (~0.4% each for five orders). No open positions; Pattern E 0 of 5 slots used."
+  "text": "No backtested setup today: the 3rd pivot level above price is 7–12% away on all 9 core coins (6% limit), no long setups, no 5-day streak. Nothing to trade; do not move entries closer."
  },
  {
   "rank": 3,
-  "text": "Pattern E inactive: BTC closed 13 Dec at 47,601, far below its 50-day EMA (~63,300). All 9 core coins are below their 50-day EMA, so Thursday 17 Dec is set up for Pattern B/B-ID shorts (planned list comes in Wednesday's report; ECB and BoE decide that day)."
+  "text": "Orders and positions: all six 14 Dec pivot sell limits (DOGE, ETH, LINK, BNB Watch only, AVAX, SOL) were cancelled unfilled on all three exchanges (TP1 traded first). No open positions; Pattern E 0 of 5 slots used."
  },
  {
   "rank": 4,
-  "text": "Biggest risk: a short squeeze from extreme fear (Fear & Greed 6, Binance BTC open interest at a 15-month low) or a soft PPI would rally coins straight into the pivot sell limits and their stops together (L12)."
+  "text": "Pattern E inactive: BTC closed 14 Dec at 45,740, far below its 50-day EMA (~60,727). All 9 core coins stay below their 50-day EMA, so Thu 17 Dec is lining up as a Pattern B/B-ID short day (planned list in Wednesday's report)."
+ },
+ {
+  "rank": 5,
+  "text": "Biggest risk: a hot PPI extending the slide, or a squeeze from extreme fear (Fear & Greed 5) after Oracle's beat lifts tech futures."
  }
 ]

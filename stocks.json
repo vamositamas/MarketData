@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "META",
-  "company": "Meta Platforms",
-  "sector": "Communication Services",
-  "change_pct": 5.85,
-  "reason": "Muse AI assistant expanded to the EU and Stifel started coverage at Buy."
+  "ticker": "PCG",
+  "company": "PG&E Corporation",
+  "sector": "Utilities",
+  "change_pct": 6.18,
+  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
  },
  {
-  "ticker": "NFLX",
-  "company": "Netflix",
-  "sector": "Communication Services",
-  "change_pct": 3.17,
-  "reason": "No clear catalyst"
+  "ticker": "CEG",
+  "company": "Constellation Energy Corporation",
+  "sector": "Utilities",
+  "change_pct": 4.32,
+  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
  },
  {
-  "ticker": "MTCH",
-  "company": "Match Group",
-  "sector": "Communication Services",
-  "change_pct": 3.06,
-  "reason": "No clear catalyst"
+  "ticker": "EIX",
+  "company": "Edison International",
+  "sector": "Utilities",
+  "change_pct": 3.73,
+  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
  },
  {
-  "ticker": "TKO",
-  "company": "TKO Group",
-  "sector": "Communication Services",
-  "change_pct": 2.97,
-  "reason": "No clear catalyst"
+  "ticker": "NRG",
+  "company": "NRG Energy, Inc.",
+  "sector": "Utilities",
+  "change_pct": 3.18,
+  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
  },
  {
-  "ticker": "TTWO",
-  "company": "Take-Two Interactive",
-  "sector": "Communication Services",
-  "change_pct": 2.73,
-  "reason": "No clear catalyst"
+  "ticker": "XEL",
+  "company": "Xcel Energy Inc.",
+  "sector": "Utilities",
+  "change_pct": 1.95,
+  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
  },
  {
-  "ticker": "AVGO",
-  "company": "Broadcom",
-  "sector": "Technology",
-  "change_pct": 8.72,
-  "reason": "Upbeat AI-chip outlook after fiscal Q4 beat (AI chip sales +245% y/y) revived the semiconductor trade."
- },
- {
-  "ticker": "TER",
-  "company": "Teradyne",
-  "sector": "Technology",
-  "change_pct": 6.78,
-  "reason": "Semiconductor-equipment names rebounded with the Broadcom-led chip rally."
- },
- {
-  "ticker": "MU",
-  "company": "Micron Technology",
-  "sector": "Technology",
-  "change_pct": 6.62,
-  "reason": "Rose with the broad semiconductor rebound led by Broadcom; reports earnings Thu 17 Dec."
- },
- {
-  "ticker": "MPWR",
-  "company": "Monolithic Power Systems",
-  "sector": "Technology",
-  "change_pct": 5.56,
-  "reason": "Chip stocks rebounded with the Broadcom-led rally."
- },
- {
-  "ticker": "AMAT",
-  "company": "Applied Materials",
-  "sector": "Technology",
-  "change_pct": 4.37,
-  "reason": "Semiconductor-equipment names rebounded with the Broadcom-led chip rally."
- },
- {
-  "ticker": "EBAY",
-  "company": "eBay",
+  "ticker": "TSLA",
+  "company": "Tesla, Inc.",
   "sector": "Consumer Discretionary",
-  "change_pct": 4.14,
-  "reason": "No clear catalyst"
+  "change_pct": 3.84,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
  },
  {
-  "ticker": "DASH",
-  "company": "DoorDash",
+  "ticker": "TJX",
+  "company": "The TJX Companies, Inc.",
   "sector": "Consumer Discretionary",
-  "change_pct": 3.6,
-  "reason": "No clear catalyst"
+  "change_pct": 2.4,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
  },
  {
-  "ticker": "KMX",
-  "company": "CarMax",
+  "ticker": "SBUX",
+  "company": "Starbucks Corporation",
   "sector": "Consumer Discretionary",
-  "change_pct": 3.58,
-  "reason": "No clear catalyst"
+  "change_pct": 1.63,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
  },
  {
-  "ticker": "EXPE",
-  "company": "Expedia",
+  "ticker": "ROST",
+  "company": "Ross Stores, Inc.",
   "sector": "Consumer Discretionary",
-  "change_pct": 3.17,
-  "reason": "Travel names rose as oil fell about 6% and airlines rallied (United +10.8%)."
+  "change_pct": 1.38,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
  },
  {
-  "ticker": "ABNB",
-  "company": "Airbnb",
+  "ticker": "MCD",
+  "company": "McDonald's Corporation",
   "sector": "Consumer Discretionary",
-  "change_pct": 3.01,
-  "reason": "Travel names rose as oil fell about 6% and airlines rallied."
+  "change_pct": 1.32,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+ },
+ {
+  "ticker": "ARE",
+  "company": "Alexandria Real Estate Equities, Inc.",
+  "sector": "Real Estate",
+  "change_pct": 3.32,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+ },
+ {
+  "ticker": "MAA",
+  "company": "Mid-America Apartment Communities, Inc.",
+  "sector": "Real Estate",
+  "change_pct": 2.06,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+ },
+ {
+  "ticker": "ESS",
+  "company": "Essex Property Trust, Inc.",
+  "sector": "Real Estate",
+  "change_pct": 1.97,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+ },
+ {
+  "ticker": "CPT",
+  "company": "Camden Property Trust",
+  "sector": "Real Estate",
+  "change_pct": 1.59,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+ },
+ {
+  "ticker": "UDR",
+  "company": "UDR, Inc.",
+  "sector": "Real Estate",
+  "change_pct": 1.53,
+  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
  }
 ]
