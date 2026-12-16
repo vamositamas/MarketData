@@ -1,14 +1,14 @@
 [
  {
-  "report_date": "2026-12-15",
-  "generated_at": "2026-12-15T06:51:29+01:00",
-  "summary": "No backtested setup today; nothing to trade. Crypto slid again overnight: BTC $44,434 (-6.1% 24h), ETH $1,375 (-6.7%), Fear & Greed 5. Monday's wide range puts the 3rd pivot level 7–12% above price on every core coin (beyond the 6% rule), there is no 5-day streak, and Pattern E is inactive (BTC far below its 50-day EMA). All six remaining 14 Dec pivot sell limits were cancelled unfilled as TP1 traded first. US Mon 14 Dec: S&P 500 −1.15%, Nasdaq 100 −1.37%, utilities led; Oracle beat after the close. Today: UK jobs 08:00, NBH 14:00, US PPI 14:30 (High, alert set). Crypto data CoinGecko 06:40 CET.",
-  "prev_session": "2026-12-14",
-  "btc_price": 44434,
-  "btc_change_pct": -6.09,
-  "eth_price": 1374.68,
-  "eth_change_pct": -6.73,
-  "spx_change_pct": -1.15,
-  "ndx_change_pct": -1.37
+  "report_date": "2026-12-16",
+  "generated_at": "2026-12-16T06:49:02+01:00",
+  "summary": "No tradable backtested setup today; nothing to trade. Crypto bounced from Tuesday's low (BTC ~$43.6k) to $44,935 (+1.2% 24h), ETH $1,409 (+2.6%); Fear & Greed 5. No pivot-fade short qualifies (fewer than 4 levels above price), four pivot-fade longs (AVAX, SOL, XRP, DOGE) are Watch only (Lesson L7), no 5-day streak, Pattern E inactive (BTC far below its 50-day EMA) and gold E inactive (PAXG below its 20-day high). Thu 17 Dec is a Pattern B/B-ID short day: all 9 core coins are below their 50-day EMA; provisional orders listed. US Tue 15 Dec: S&P 500 −1.30%, Nasdaq 100 −0.86%, Dow −786 pts after a hot core PPI (+0.4% vs 0.2%) lifted January hike odds to ~83%; Oracle +9.9%, Nvidia −3.6%. Today: UK CPI 08:00 and US retail sales 14:30 (High, alerts set), flash PMIs. Crypto data CoinGecko 06:41 CET.",
+  "prev_session": "2026-12-15",
+  "btc_price": 44935,
+  "btc_change_pct": 1.22,
+  "eth_price": 1408.99,
+  "eth_change_pct": 2.6,
+  "spx_change_pct": -1.3,
+  "ndx_change_pct": -0.86
  }
 ]

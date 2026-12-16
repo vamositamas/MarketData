@@ -1,102 +1,102 @@
 [
  {
-  "ticker": "M",
-  "name": "MemeCore",
+  "ticker": "PEARL",
+  "name": "Pearl",
   "type": "Gainer",
   "rank": 1,
-  "price_usd": 0.605178,
-  "change_24h_pct": 7.87,
-  "mc_rank": 52,
-  "reason": "No clear catalyst; held up while the market fell"
+  "price_usd": 1.63,
+  "change_24h_pct": 13.81,
+  "mc_rank": 79,
+  "reason": "No clear catalyst found."
  },
  {
-  "ticker": "CRO",
-  "name": "Cronos",
+  "ticker": "TRUMP",
+  "name": "Official Trump",
   "type": "Gainer",
   "rank": 2,
-  "price_usd": 0.03437466,
-  "change_24h_pct": 4.69,
-  "mc_rank": 42,
-  "reason": "No clear catalyst; held up while the market fell"
+  "price_usd": 0.817701,
+  "change_24h_pct": 13.53,
+  "mc_rank": 120,
+  "reason": "No clear catalyst found (no dated news for 15–16 Dec)."
  },
  {
-  "ticker": "XDC",
-  "name": "XDC Network",
+  "ticker": "VVV",
+  "name": "Venice Token",
   "type": "Gainer",
   "rank": 3,
-  "price_usd": 0.02437305,
-  "change_24h_pct": 2.57,
-  "mc_rank": 94,
-  "reason": "No clear catalyst; held up while the market fell"
+  "price_usd": 24.02,
+  "change_24h_pct": 13.08,
+  "mc_rank": 59,
+  "reason": "No clear catalyst found; rebound after reversing from $27 on 11 Dec."
  },
  {
-  "ticker": "XMR",
-  "name": "Monero",
+  "ticker": "STRK",
+  "name": "Starknet",
   "type": "Gainer",
   "rank": 4,
-  "price_usd": 356.24,
-  "change_24h_pct": 1.9,
-  "mc_rank": 15,
-  "reason": "No clear catalyst; held up while the market fell"
+  "price_usd": 0.04289454,
+  "change_24h_pct": 10.68,
+  "mc_rank": 106,
+  "reason": "No clear catalyst; rose despite a scheduled 3.15% supply unlock on 15 Dec (~$4.8M, per KuCoin)."
  },
  {
-  "ticker": "TRX",
-  "name": "TRON",
+  "ticker": "DRV",
+  "name": "Derive",
   "type": "Gainer",
   "rank": 5,
-  "price_usd": 0.27717,
-  "change_24h_pct": -0.06,
-  "mc_rank": 9,
-  "reason": "Smallest decline: only 4 coins in the top 100 rose over 24h"
+  "price_usd": 0.319883,
+  "change_24h_pct": 9.7,
+  "mc_rank": 109,
+  "reason": "No clear catalyst found."
  },
  {
   "ticker": "KCS",
   "name": "KuCoin",
   "type": "Loser",
   "rank": 1,
-  "price_usd": 3.34,
-  "change_24h_pct": -19.31,
-  "mc_rank": 98,
-  "reason": "Led the crypto decliners in the broad risk-off (Tokenpost: −17.5% snapshot); no token-specific catalyst reported"
+  "price_usd": 2.87,
+  "change_24h_pct": -13.98,
+  "mc_rank": 100,
+  "reason": "No clear catalyst found."
  },
  {
-  "ticker": "PI",
-  "name": "Pi Network",
+  "ticker": "BTW",
+  "name": "Bitway",
   "type": "Loser",
   "rank": 2,
-  "price_usd": 0.053419,
-  "change_24h_pct": -18.51,
-  "mc_rank": 81,
-  "reason": "Gave back last week's ~20% DataLab-driven jump as the market slid"
+  "price_usd": 3.49,
+  "change_24h_pct": -12.76,
+  "mc_rank": 29,
+  "reason": "No clear catalyst found."
  },
  {
-  "ticker": "ZEC",
-  "name": "Zcash",
+  "ticker": "M",
+  "name": "MemeCore",
   "type": "Loser",
   "rank": 3,
-  "price_usd": 630.62,
-  "change_24h_pct": -11.65,
-  "mc_rank": 11,
-  "reason": "Fell about 11% over 20 hours with the broad crypto sell-off and long liquidations"
+  "price_usd": 0.545688,
+  "change_24h_pct": -9.92,
+  "mc_rank": 56,
+  "reason": "No clear catalyst found."
  },
  {
-  "ticker": "KAS",
-  "name": "Kaspa",
+  "ticker": "PIEVERSE",
+  "name": "Pieverse",
   "type": "Loser",
   "rank": 4,
-  "price_usd": 0.02186871,
-  "change_24h_pct": -10.92,
-  "mc_rank": 82,
-  "reason": "No clear catalyst; broad risk-off (BTC −6%)"
+  "price_usd": 4.36,
+  "change_24h_pct": -9.67,
+  "mc_rank": 58,
+  "reason": "No clear catalyst found."
  },
  {
-  "ticker": "NIGHT",
-  "name": "Midnight",
+  "ticker": "MNT",
+  "name": "Mantle",
   "type": "Loser",
   "rank": 5,
-  "price_usd": 0.03465401,
-  "change_24h_pct": -10.13,
-  "mc_rank": 85,
-  "reason": "No clear catalyst; broad risk-off (BTC −6%)"
+  "price_usd": 0.202564,
+  "change_24h_pct": -6.18,
+  "mc_rank": 78,
+  "reason": "No clear catalyst found."
  }
 ]

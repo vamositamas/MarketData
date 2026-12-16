@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "PCG",
-  "company": "PG&E Corporation",
-  "sector": "Utilities",
-  "change_pct": 6.18,
-  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
+  "ticker": "EQIX",
+  "company": "Equinix, Inc.",
+  "sector": "Real Estate",
+  "change_pct": 4.27,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "CEG",
-  "company": "Constellation Energy Corporation",
-  "sector": "Utilities",
-  "change_pct": 4.32,
-  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
+  "ticker": "IRM",
+  "company": "Iron Mountain Incorporated",
+  "sector": "Real Estate",
+  "change_pct": 3.6,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "EIX",
-  "company": "Edison International",
-  "sector": "Utilities",
-  "change_pct": 3.73,
-  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
+  "ticker": "DLR",
+  "company": "Digital Realty Trust, Inc.",
+  "sector": "Real Estate",
+  "change_pct": 2.43,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "NRG",
-  "company": "NRG Energy, Inc.",
-  "sector": "Utilities",
-  "change_pct": 3.18,
-  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
- },
- {
-  "ticker": "XEL",
-  "company": "Xcel Energy Inc.",
-  "sector": "Utilities",
-  "change_pct": 1.95,
-  "reason": "No clear catalyst found; utilities were the best sector as investors moved to defensives"
- },
- {
-  "ticker": "TSLA",
-  "company": "Tesla, Inc.",
-  "sector": "Consumer Discretionary",
-  "change_pct": 3.84,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
- },
- {
-  "ticker": "TJX",
-  "company": "The TJX Companies, Inc.",
-  "sector": "Consumer Discretionary",
-  "change_pct": 2.4,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
- },
- {
-  "ticker": "SBUX",
-  "company": "Starbucks Corporation",
-  "sector": "Consumer Discretionary",
-  "change_pct": 1.63,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
- },
- {
-  "ticker": "ROST",
-  "company": "Ross Stores, Inc.",
-  "sector": "Consumer Discretionary",
-  "change_pct": 1.38,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
- },
- {
-  "ticker": "MCD",
-  "company": "McDonald's Corporation",
-  "sector": "Consumer Discretionary",
-  "change_pct": 1.32,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+  "ticker": "SBAC",
+  "company": "SBA Communications Corporation",
+  "sector": "Real Estate",
+  "change_pct": 1.98,
+  "reason": "No clear catalyst"
  },
  {
   "ticker": "ARE",
   "company": "Alexandria Real Estate Equities, Inc.",
   "sector": "Real Estate",
-  "change_pct": 3.32,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+  "change_pct": 1.21,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "MAA",
-  "company": "Mid-America Apartment Communities, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 2.06,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+  "ticker": "CEG",
+  "company": "Constellation Energy Corporation",
+  "sector": "Utilities",
+  "change_pct": 2.79,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "ESS",
-  "company": "Essex Property Trust, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 1.97,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+  "ticker": "PCG",
+  "company": "PG&E Corporation",
+  "sector": "Utilities",
+  "change_pct": 2.36,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "CPT",
-  "company": "Camden Property Trust",
-  "sector": "Real Estate",
-  "change_pct": 1.59,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+  "ticker": "VST",
+  "company": "Vistra Corp.",
+  "sector": "Utilities",
+  "change_pct": 1.43,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "UDR",
-  "company": "UDR, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 1.53,
-  "reason": "No clear catalyst found; one of the few gainers on a −1.15% S&P 500 day"
+  "ticker": "PNW",
+  "company": "Pinnacle West Capital Corporation",
+  "sector": "Utilities",
+  "change_pct": 1.35,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "NRG",
+  "company": "NRG Energy, Inc.",
+  "sector": "Utilities",
+  "change_pct": 1.09,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "TKO",
+  "company": "TKO Group Holdings, Inc.",
+  "sector": "Communication Services",
+  "change_pct": 0.88,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "LYV",
+  "company": "Live Nation Entertainment, Inc.",
+  "sector": "Communication Services",
+  "change_pct": -0.19,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "META",
+  "company": "Meta Platforms, Inc.",
+  "sector": "Communication Services",
+  "change_pct": -0.22,
+  "reason": "Slightly lower; Oracle said Meta and Google signed part of $42bn in new cloud contracts (no direct Meta catalyst)."
+ },
+ {
+  "ticker": "FOXA",
+  "company": "Fox Corporation",
+  "sector": "Communication Services",
+  "change_pct": -0.39,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "NWS",
+  "company": "News Corporation",
+  "sector": "Communication Services",
+  "change_pct": -0.51,
+  "reason": "No clear catalyst"
  }
 ]

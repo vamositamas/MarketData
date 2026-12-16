@@ -1,22 +1,22 @@
 [
  {
   "rank": 1,
-  "text": "High-impact today: UK ILO unemployment 08:00 CET (fcst 4.6%; the alert could not be set from this run) and US PPI m/m 14:30 CET (fcst −0.2%, prev 0.3%; alert at 13:30 already set). Also NBH rate decision 14:00 (hold at 5.50% expected), Fed's Bowman 16:00 and Williams 19:15, Trump–Xi at the G20."
+  "text": "High-impact today: UK CPI y/y (Nov) 08:00 CET (fcst 3.7%, prev 3.6%; alert 07:00) and US retail sales m/m (Nov) 14:30 CET (fcst 0.0%, prev 0.2%; alert 13:30). Also flash PMIs (France 09:15, Germany 09:30, Eurozone 10:00, UK 10:30, US 15:45), Fed's Bowman 15:00. Biggest risk: strong US data adding to January Fed-hike odds (~83% after Tuesday's hot core PPI) and another leg down in crypto; Australia jobs follow at 01:30 Thu."
  },
  {
   "rank": 2,
-  "text": "No backtested setup today: the 3rd pivot level above price is 7–12% away on all 9 core coins (6% limit), no long setups, no 5-day streak. Nothing to trade; do not move entries closer."
+  "text": "No tradable setup today: no pivot-fade short qualifies (fewer than 4 pivot levels above price on all core coins), four 3rd-level pivot buys are Watch only (AVAX 5.291 and SOL 53.36 blocked by Lesson L7; XRP 0.7151 and DOGE 0.04269 have negative backtests), no 5-day streak (longest 3 red days). Entries are not moved closer."
  },
  {
   "rank": 3,
-  "text": "Orders and positions: all six 14 Dec pivot sell limits (DOGE, ETH, LINK, BNB Watch only, AVAX, SOL) were cancelled unfilled on all three exchanges (TP1 traded first). No open positions; Pattern E 0 of 5 slots used."
+  "text": "Tomorrow (Thu 17 Dec) is a Thursday-short day: all 9 core coins (BTC, ETH, SOL, XRP, BNB, DOGE, ADA, LINK, AVAX) closed 15 Dec below their 50-day EMA (BTC 44,306 vs ~62,157). Planned: sell at market 06:00 CET, either B (24h) or B-ID (same-day, close 23:00) per coin, total risk ≤1%. BoE 13:00 and ECB 14:15 decide Thursday (alerts already set); not a US CPI/NFP/FOMC day."
  },
  {
   "rank": 4,
-  "text": "Pattern E inactive: BTC closed 14 Dec at 45,740, far below its 50-day EMA (~60,727). All 9 core coins stay below their 50-day EMA, so Thu 17 Dec is lining up as a Pattern B/B-ID short day (planned list in Wednesday's report)."
+  "text": "Open positions and orders: none (all earlier ideas are final; no open orders). Pattern E: 0 of 5 slots used."
  },
  {
   "rank": 5,
-  "text": "Biggest risk: a hot PPI extending the slide, or a squeeze from extreme fear (Fear & Greed 5) after Oracle's beat lifts tech futures."
+  "text": "Pattern E inactive: BTC closed 15 Dec at 44,306, far below its 50-day EMA (~62,157). Gold E inactive: PAXG closed 3,680.5, below its 20-day high 3,828.6 and its 50-day EMA (~3,821)."
  }
 ]
