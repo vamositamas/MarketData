@@ -30,7 +30,9 @@
   "okx_entry": 44945.0,
   "okx_stop": 48174.0,
   "okx_target1": 41716.0,
-  "okx_target2": 38488.0
+  "okx_target2": 38488.0,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 2,
@@ -63,7 +65,9 @@
   "okx_entry": 1410.13,
   "okx_stop": 1509.46,
   "okx_target1": 1310.8,
-  "okx_target2": 1211.47
+  "okx_target2": 1211.47,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 3,
@@ -96,7 +100,9 @@
   "okx_entry": 55.96,
   "okx_stop": 60.18,
   "okx_target1": 51.74,
-  "okx_target2": 47.53
+  "okx_target2": 47.53,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 4,
@@ -129,7 +135,9 @@
   "okx_entry": 0.7462,
   "okx_stop": 0.796,
   "okx_target1": 0.6964,
-  "okx_target2": 0.6465
+  "okx_target2": 0.6465,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 5,
@@ -162,7 +170,9 @@
   "okx_entry": 435.2,
   "okx_stop": 462.1,
   "okx_target1": 408.3,
-  "okx_target2": 381.4
+  "okx_target2": 381.4,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 6,
@@ -195,7 +205,9 @@
   "okx_entry": 0.04485,
   "okx_stop": 0.04819,
   "okx_target1": 0.04151,
-  "okx_target2": 0.03818
+  "okx_target2": 0.03818,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 7,
@@ -228,7 +240,9 @@
   "okx_entry": 0.1216,
   "okx_stop": 0.1303,
   "okx_target1": 0.1129,
-  "okx_target2": 0.1043
+  "okx_target2": 0.1043,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 8,
@@ -261,7 +275,9 @@
   "okx_entry": 7.033,
   "okx_stop": 7.552,
   "okx_target1": 6.514,
-  "okx_target2": 5.995
+  "okx_target2": 5.995,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 9,
@@ -294,7 +310,9 @@
   "okx_entry": 5.625,
   "okx_stop": 6.012,
   "okx_target1": 5.238,
-  "okx_target2": 4.851
+  "okx_target2": 4.851,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 10,
@@ -327,7 +345,9 @@
   "okx_entry": 44945.0,
   "okx_stop": 48174.0,
   "okx_target1": 41716.0,
-  "okx_target2": 41716.0
+  "okx_target2": 41716.0,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 11,
@@ -360,7 +380,9 @@
   "okx_entry": 1410.13,
   "okx_stop": 1509.46,
   "okx_target1": 1310.8,
-  "okx_target2": 1310.8
+  "okx_target2": 1310.8,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 12,
@@ -393,7 +415,9 @@
   "okx_entry": 55.96,
   "okx_stop": 60.18,
   "okx_target1": 51.74,
-  "okx_target2": 51.74
+  "okx_target2": 51.74,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 13,
@@ -426,7 +450,9 @@
   "okx_entry": 0.7462,
   "okx_stop": 0.796,
   "okx_target1": 0.6964,
-  "okx_target2": 0.6964
+  "okx_target2": 0.6964,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 14,
@@ -459,7 +485,9 @@
   "okx_entry": 435.2,
   "okx_stop": 462.1,
   "okx_target1": 408.3,
-  "okx_target2": 408.3
+  "okx_target2": 408.3,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 15,
@@ -492,7 +520,9 @@
   "okx_entry": 0.04485,
   "okx_stop": 0.04819,
   "okx_target1": 0.04151,
-  "okx_target2": 0.04151
+  "okx_target2": 0.04151,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 16,
@@ -525,7 +555,9 @@
   "okx_entry": 0.1216,
   "okx_stop": 0.1303,
   "okx_target1": 0.1129,
-  "okx_target2": 0.1129
+  "okx_target2": 0.1129,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 17,
@@ -558,7 +590,9 @@
   "okx_entry": 7.033,
   "okx_stop": 7.552,
   "okx_target1": 6.514,
-  "okx_target2": 6.514
+  "okx_target2": 6.514,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 18,
@@ -591,7 +625,9 @@
   "okx_entry": 5.625,
   "okx_stop": 6.012,
   "okx_target1": 5.238,
-  "okx_target2": 5.238
+  "okx_target2": 5.238,
+  "when": "planned",
+  "tracked": false
  },
  {
   "rank": 19,
@@ -624,7 +660,9 @@
   "okx_entry": 5.392,
   "okx_stop": 5.095,
   "okx_target1": 5.747,
-  "okx_target2": 5.85
+  "okx_target2": 5.85,
+  "when": "today",
+  "tracked": true
  },
  {
   "rank": 20,
@@ -657,7 +695,9 @@
   "okx_entry": 53.35,
   "okx_stop": 49.95,
   "okx_target1": 56.1,
-  "okx_target2": 57.39
+  "okx_target2": 57.39,
+  "when": "today",
+  "tracked": true
  },
  {
   "rank": 21,
@@ -690,7 +730,9 @@
   "okx_entry": 0.7148,
   "okx_stop": 0.6731,
   "okx_target1": 0.7578,
-  "okx_target2": 0.7746
+  "okx_target2": 0.7746,
+  "when": "today",
+  "tracked": true
  },
  {
   "rank": 22,
@@ -723,6 +765,8 @@
   "okx_entry": 0.0426,
   "okx_stop": 0.03963,
   "okx_target1": 0.04541,
-  "okx_target2": 0.04672
+  "okx_target2": 0.04672,
+  "when": "today",
+  "tracked": true
  }
 ]
