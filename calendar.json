@@ -85,7 +85,7 @@
   "forecast": "194K",
   "previous": "193K",
   "alert_time_cet": "13:30",
-  "alert_status": "Scheduled"
+  "alert_status": "Alert failed"
  },
  {
   "id": "c9",
@@ -96,7 +96,7 @@
   "forecast": "12.0",
   "previous": "6.3",
   "alert_time_cet": "13:30",
-  "alert_status": "Scheduled"
+  "alert_status": "Alert failed"
  },
  {
   "id": "c10",
