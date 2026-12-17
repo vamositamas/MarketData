@@ -1,102 +1,102 @@
 [
  {
-  "ticker": "PEARL",
-  "name": "Pearl",
+  "ticker": "LIT",
+  "name": "Lighter",
   "type": "Gainer",
   "rank": 1,
-  "price_usd": 1.63,
-  "change_24h_pct": 13.81,
-  "mc_rank": 79,
-  "reason": "No clear catalyst found."
+  "price_usd": 2.45,
+  "change_24h_pct": 13.34,
+  "mc_rank": 84,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "TRUMP",
-  "name": "Official Trump",
+  "ticker": "ENA",
+  "name": "Ethena",
   "type": "Gainer",
   "rank": 2,
-  "price_usd": 0.817701,
-  "change_24h_pct": 13.53,
-  "mc_rank": 120,
-  "reason": "No clear catalyst found (no dated news for 15–16 Dec)."
+  "price_usd": 0.108596,
+  "change_24h_pct": 11.91,
+  "mc_rank": 51,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "VVV",
-  "name": "Venice Token",
+  "ticker": "PUMP",
+  "name": "Pump.fun",
   "type": "Gainer",
   "rank": 3,
-  "price_usd": 24.02,
-  "change_24h_pct": 13.08,
-  "mc_rank": 59,
-  "reason": "No clear catalyst found; rebound after reversing from $27 on 11 Dec."
+  "price_usd": 0.00253877,
+  "change_24h_pct": 9.21,
+  "mc_rank": 67,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "STRK",
-  "name": "Starknet",
+  "ticker": "ZRO",
+  "name": "LayerZero",
   "type": "Gainer",
   "rank": 4,
-  "price_usd": 0.04289454,
-  "change_24h_pct": 10.68,
-  "mc_rank": 106,
-  "reason": "No clear catalyst; rose despite a scheduled 3.15% supply unlock on 15 Dec (~$4.8M, per KuCoin)."
+  "price_usd": 0.658784,
+  "change_24h_pct": 7.62,
+  "mc_rank": 99,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "DRV",
-  "name": "Derive",
+  "ticker": "PEPE",
+  "name": "Pepe",
   "type": "Gainer",
   "rank": 5,
-  "price_usd": 0.319883,
-  "change_24h_pct": 9.7,
-  "mc_rank": 109,
-  "reason": "No clear catalyst found."
+  "price_usd": 3.8e-06,
+  "change_24h_pct": 7.33,
+  "mc_rank": 47,
+  "reason": "No clear catalyst; meme coins bounced with the broader altcoin rebound."
  },
  {
-  "ticker": "KCS",
-  "name": "KuCoin",
+  "ticker": "LTC",
+  "name": "Litecoin",
   "type": "Loser",
   "rank": 1,
-  "price_usd": 2.87,
-  "change_24h_pct": -13.98,
-  "mc_rank": 100,
-  "reason": "No clear catalyst found."
- },
- {
-  "ticker": "BTW",
-  "name": "Bitway",
-  "type": "Loser",
-  "rank": 2,
-  "price_usd": 3.49,
-  "change_24h_pct": -12.76,
-  "mc_rank": 29,
-  "reason": "No clear catalyst found."
+  "price_usd": 40.02,
+  "change_24h_pct": -6.38,
+  "mc_rank": 23,
+  "reason": "No clear catalyst"
  },
  {
   "ticker": "M",
   "name": "MemeCore",
   "type": "Loser",
-  "rank": 3,
-  "price_usd": 0.545688,
-  "change_24h_pct": -9.92,
-  "mc_rank": 56,
-  "reason": "No clear catalyst found."
- },
- {
-  "ticker": "PIEVERSE",
-  "name": "Pieverse",
-  "type": "Loser",
-  "rank": 4,
-  "price_usd": 4.36,
-  "change_24h_pct": -9.67,
-  "mc_rank": 58,
-  "reason": "No clear catalyst found."
+  "rank": 2,
+  "price_usd": 0.513346,
+  "change_24h_pct": -5.9,
+  "mc_rank": 60,
+  "reason": "No clear catalyst"
  },
  {
   "ticker": "MNT",
   "name": "Mantle",
   "type": "Loser",
+  "rank": 3,
+  "price_usd": 0.195987,
+  "change_24h_pct": -3.29,
+  "mc_rank": 79,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "LEO",
+  "name": "LEO Token",
+  "type": "Loser",
+  "rank": 4,
+  "price_usd": 9.17,
+  "change_24h_pct": -3.23,
+  "mc_rank": 12,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "HBAR",
+  "name": "Hedera",
+  "type": "Loser",
   "rank": 5,
-  "price_usd": 0.202564,
-  "change_24h_pct": -6.18,
-  "mc_rank": 78,
-  "reason": "No clear catalyst found."
+  "price_usd": 0.04468474,
+  "change_24h_pct": -2.4,
+  "mc_rank": 40,
+  "reason": "No clear catalyst"
  }
 ]

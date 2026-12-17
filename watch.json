@@ -1,22 +1,18 @@
 [
  {
   "rank": 1,
-  "text": "High-impact today: UK CPI y/y (Nov) 08:00 CET (fcst 3.7%, prev 3.6%; alert 07:00) and US retail sales m/m (Nov) 14:30 CET (fcst 0.0%, prev 0.2%; alert 13:30). Also flash PMIs (France 09:15, Germany 09:30, Eurozone 10:00, UK 10:30, US 15:45), Fed's Bowman 15:00. Biggest risk: strong US data adding to January Fed-hike odds (~83% after Tuesday's hot core PPI) and another leg down in crypto; Australia jobs follow at 01:30 Thu."
+  "text": "High-impact today: BoE rate decision 13:00 CET (4.00%; poll leans hold, markets ~80% hike; alert 12:00), ECB decision 14:15 CET (exp. +25bp to 2.75%; alert 13:15; Lagarde's last press conference 14:45), US jobless claims (fcst 194K, prev 193K) and Philly Fed (fcst 12.0, prev 6.3) 14:30 CET (alert 13:30). Biggest risk: a hawkish surprise or strong US data lifting the dollar (already at a cycle high) and Fed January-hike odds (>80%), or a short squeeze from deeply oversold crypto. BoJ (exp. hike to 1.50%) and Japan CPI follow Friday; Micron reports after the US close."
  },
  {
   "rank": 2,
-  "text": "No tradable setup today: no pivot-fade short qualifies (fewer than 4 pivot levels above price on all core coins), four 3rd-level pivot buys are Watch only (AVAX 5.291 and SOL 53.36 blocked by Lesson L7; XRP 0.7151 and DOGE 0.04269 have negative backtests), no 5-day streak (longest 3 red days). Entries are not moved closer."
+  "text": "Thursday short day: all 9 core coins closed 16 Dec below their 50-day EMA, so 9 Pattern B shorts (24h, close Fri 18 Dec 06:00) and 9 same-day B-ID shorts (close 23:00 CET) were sold at the 06:00 CET open (BTC 45,018, ETH 1,397.03). One correlated bet: take B or B-ID per coin, never both, total risk ≤1%. Not a CPI/NFP/FOMC day, so full size within the cap."
  },
  {
   "rank": 3,
-  "text": "Tomorrow (Thu 17 Dec) is a Thursday-short day: all 9 core coins (BTC, ETH, SOL, XRP, BNB, DOGE, ADA, LINK, AVAX) closed 15 Dec below their 50-day EMA (BTC 44,306 vs ~62,157). Planned: sell at market 06:00 CET, either B (24h) or B-ID (same-day, close 23:00) per coin, total risk ≤1%. BoE 13:00 and ECB 14:15 decide Thursday (alerts already set); not a US CPI/NFP/FOMC day."
+  "text": "Open from earlier reports: 16 Dec Watch-only pivot buys DOGE 0.04269 (filled 16:00 CET on all three exchanges, +0.82R unrealised, TP1 0.04546) and XRP 0.7151 (missed on Bybit by 0.01%; filled on Coinbase/OKX, ~+0.75R) run until Fri 18 Dec 06:49. SOL and AVAX buys were cancelled (TP1 first). New Watch-only pivot buys: AVAX 5.522 and ADA 0.1175. Pattern E: 0 of 5 slots used."
  },
  {
   "rank": 4,
-  "text": "Open positions and orders: none (all earlier ideas are final; no open orders). Pattern E: 0 of 5 slots used."
- },
- {
-  "rank": 5,
-  "text": "Pattern E inactive: BTC closed 15 Dec at 44,306, far below its 50-day EMA (~62,157). Gold E inactive: PAXG closed 3,680.5, below its 20-day high 3,828.6 and its 50-day EMA (~3,821)."
+  "text": "Pattern E inactive: BTC closed 16 Dec at 44,038, far below its 50-day EMA 59,450. Gold E inactive: PAXG closed 3,646.8, below its 20-day high 3,828.6 and its 50-day EMA 3,793.4. No 5-day colour streak (longest 4 red days on BTC and BNB), so no Pattern C trade; no pivot-fade short (fewer than 4 levels above price)."
  }
 ]

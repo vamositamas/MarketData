@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "EQIX",
-  "company": "Equinix, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 4.27,
-  "reason": "No clear catalyst"
+  "ticker": "JBL",
+  "company": "Jabil Inc.",
+  "sector": "Technology",
+  "change_pct": 20.99,
+  "reason": "No clear catalyst found in the sources read."
  },
  {
-  "ticker": "IRM",
-  "company": "Iron Mountain Incorporated",
-  "sector": "Real Estate",
-  "change_pct": 3.6,
-  "reason": "No clear catalyst"
+  "ticker": "STX",
+  "company": "Seagate Technology Holdings plc",
+  "sector": "Technology",
+  "change_pct": 11.14,
+  "reason": "Storage/memory rally alongside Micron (+~9%, $8.5bn Apple chip deal, results due Thu); no company-specific news found."
  },
  {
-  "ticker": "DLR",
-  "company": "Digital Realty Trust, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 2.43,
-  "reason": "No clear catalyst"
+  "ticker": "WDC",
+  "company": "Western Digital Corporation",
+  "sector": "Technology",
+  "change_pct": 11.06,
+  "reason": "Storage/memory rally alongside Micron; no company-specific news found."
  },
  {
-  "ticker": "SBAC",
-  "company": "SBA Communications Corporation",
-  "sector": "Real Estate",
-  "change_pct": 1.98,
-  "reason": "No clear catalyst"
+  "ticker": "AMD",
+  "company": "Advanced Micro Devices, Inc.",
+  "sector": "Technology",
+  "change_pct": 9.3,
+  "reason": "Chip rally on reports that the US and China agreed to cooperate in the chip sector after the Trump–Xi G20 dinner; AMD +8% cited by Yahoo Finance."
  },
  {
-  "ticker": "ARE",
-  "company": "Alexandria Real Estate Equities, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 1.21,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "CEG",
-  "company": "Constellation Energy Corporation",
-  "sector": "Utilities",
-  "change_pct": 2.79,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "PCG",
-  "company": "PG&E Corporation",
-  "sector": "Utilities",
-  "change_pct": 2.36,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "VST",
-  "company": "Vistra Corp.",
-  "sector": "Utilities",
-  "change_pct": 1.43,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "PNW",
-  "company": "Pinnacle West Capital Corporation",
-  "sector": "Utilities",
-  "change_pct": 1.35,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "NRG",
-  "company": "NRG Energy, Inc.",
-  "sector": "Utilities",
-  "change_pct": 1.09,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "TKO",
-  "company": "TKO Group Holdings, Inc.",
-  "sector": "Communication Services",
-  "change_pct": 0.88,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "LYV",
-  "company": "Live Nation Entertainment, Inc.",
-  "sector": "Communication Services",
-  "change_pct": -0.19,
-  "reason": "No clear catalyst"
+  "ticker": "SMCI",
+  "company": "Super Micro Computer, Inc.",
+  "sector": "Technology",
+  "change_pct": 9.25,
+  "reason": "AI-hardware rebound with Nvidia (+3.4%) and the chip sector; no company-specific news found."
  },
  {
   "ticker": "META",
   "company": "Meta Platforms, Inc.",
   "sector": "Communication Services",
-  "change_pct": -0.22,
-  "reason": "Slightly lower; Oracle said Meta and Google signed part of $42bn in new cloud contracts (no direct Meta catalyst)."
+  "change_pct": 3.07,
+  "reason": "Rose with the AI/tech rebound; no company-specific news found."
  },
  {
-  "ticker": "FOXA",
-  "company": "Fox Corporation",
+  "ticker": "NFLX",
+  "company": "Netflix, Inc.",
   "sector": "Communication Services",
-  "change_pct": -0.39,
+  "change_pct": 1.76,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "NWS",
-  "company": "News Corporation",
+  "ticker": "GOOGL",
+  "company": "Alphabet Inc.",
   "sector": "Communication Services",
-  "change_pct": -0.51,
+  "change_pct": 1.31,
+  "reason": "Rose with the tech rebound; Google agreed to pay a $1bn FTC settlement (Yahoo Finance)."
+ },
+ {
+  "ticker": "MTCH",
+  "company": "Match Group, Inc.",
+  "sector": "Communication Services",
+  "change_pct": 0.7,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "T",
+  "company": "AT&T Inc.",
+  "sector": "Communication Services",
+  "change_pct": 0.58,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "GS",
+  "company": "The Goldman Sachs Group, Inc.",
+  "sector": "Financials",
+  "change_pct": 2.48,
+  "reason": "Broad risk-on rebound; no company-specific news found."
+ },
+ {
+  "ticker": "BLK",
+  "company": "BlackRock, Inc.",
+  "sector": "Financials",
+  "change_pct": 2.02,
+  "reason": "Broad risk-on rebound; no company-specific news found."
+ },
+ {
+  "ticker": "SPGI",
+  "company": "S&P Global Inc.",
+  "sector": "Financials",
+  "change_pct": 1.99,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "MS",
+  "company": "Morgan Stanley",
+  "sector": "Financials",
+  "change_pct": 1.97,
+  "reason": "Broad risk-on rebound; no company-specific news found."
+ },
+ {
+  "ticker": "MCO",
+  "company": "Moody's Corporation",
+  "sector": "Financials",
+  "change_pct": 1.92,
   "reason": "No clear catalyst"
  }
 ]
