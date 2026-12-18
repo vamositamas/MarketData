@@ -143,6 +143,19 @@
   "contradicted": 0
  },
  {
+  "id": "L14",
+  "type": "Lesson",
+  "status": "Active",
+  "since": "2026-12-18",
+  "last_reviewed": "2026-12-18",
+  "lesson": "Proposed (needs re-backtest): Thursday shorts may do worse when US stock futures rose overnight.",
+  "evidence": "18 Dec test, 9 core coins, Jul 2024–Dec 2026, Pattern B: S&P 500 futures (ES) from Wed 21:00 to Thu 06:00 CET up more than 0.3%: −0.08R per trade (117 trades, 44% won) vs flat +0.31R (388, 73% won) and down +0.07R (99). Only about 13 Thursdays had a rise above 0.3%, too few to trust. Oversold filters were tested too and would hurt (more than 20% below the 50-day EMA +0.23R; after a 15%+ weekly fall +0.41R).",
+  "rule": "Observation only, never a filter: each Thursday report records the ES overnight move. Each Friday, confirmed +1 if (futures up >0.3% and that Thursday's net B result < 0) or (not up >0.3% and net > 0), else contradicted +1. Review with the user after 20 Thursdays.",
+  "applied_today": "Starts with Thu 24 Dec.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "L13",
   "type": "Lesson",
   "status": "Active",
@@ -332,8 +345,8 @@
   "last_reviewed": "2026-12-18",
   "lesson": "Short on Thursdays, but only in downtrends.",
   "evidence": "535 trades: +0.215R per trade in downtrends (below the 50-day EMA), about 0R in uptrends; other weekdays about 0R. BTC +0.30R, ETH +0.25R. Live 10 Dec (first Thursday): all 9 shorts closed at the 24h limit in profit, net +3.65R (BTC +0.55R, ETH +0.22R); none reached TP1 (1 ATR, about 7–8% away).",
-  "rule": "On Thursdays, sell at market at 06:00 CET each coin whose previous close is below its 50-day EMA: SL +1 ATR14, TP1 -1 ATR (close 50%), TP2 -2 ATR, close the rest after 24h. Keep total risk across coins at 1% or less (they are one correlated bet); use half size on CPI/FOMC days.",
-  "applied_today": "Not a Thursday: no Pattern B today. 17 Dec live check: 9 shorts, 2 small wins (BTC +0.10R, BNB +0.02R), 7 losses, net −3.31R on Bybit as the broad risk-on rally lifted every coin; the ≤1% total-risk cap kept the damage near −0.37% of the account.",
+  "rule": "On Thursdays, sell at market at 06:00 CET each core coin whose previous close is below its 50-day EMA: SL +1 ATR14, TP1 −1 ATR (close 50%, SL to entry), TP2 −2 ATR, close the rest after 24h. This is the only Thursday version offered (user decision 18 Dec 2026). All Thursday shorts are one correlated bet: total risk across them at most 1% of the account, so each coin risks 1% ÷ number of coins (about 0.11% with 9 coins); half that on US CPI/NFP/FOMC days.",
+  "applied_today": "17 Dec: B −3.31R (same-day version −6.20R); a bad Thursday (8th worst of 101 in the Jun 2024–Dec 2026 backtest) caused by a market-wide rally after entry.",
   "confirmed": 12,
   "contradicted": 7
  },
@@ -353,13 +366,13 @@
  {
   "id": "L10",
   "type": "Lesson",
-  "status": "Active",
+  "status": "Retired",
   "since": "2026-12-09",
   "last_reviewed": "2026-12-18",
   "lesson": "Thursday same-day short (B-ID)",
-  "evidence": "9 Dec backtest, 48 coins, Jun 2024–Dec 2026: +0.114R per trade (choosing +0.117R, unseen test +0.104R), 61.6% won, 126 Thursdays 60% won, 44/47 coins positive; BTC +0.22R, ETH +0.17R; all 18 neighbouring settings positive; negative in 2026 Q2–Q3. Live 10 Dec: all 9 same-day shorts closed at 23:00 in profit, net +2.73R (BTC +0.38R); none reached the 1-ATR target.",
-  "rule": "On Thursdays, for each core coin below its 50-day EMA: sell at market at 06:00 CET, SL entry + 1 ATR14, TP entry − 1 ATR14 (all out), close the rest at 23:00 CET. Same bet as Pattern B: one version per coin, total B+B-ID risk ≤ 1%, half size on CPI/NFP/FOMC days.",
-  "applied_today": "Not a Thursday: no B-ID today. 17 Dec: 0 of 9 same-day shorts won (net −6.20R Bybit, −6.18R Coinbase, −6.17R OKX); with the ≤1% cap that is about −0.69% of the account. Live B-ID now 18 trades, avg −0.19R vs backtest +0.11R (below 30 trades, no formal flag yet).",
+  "evidence": "9 Dec backtest, 48 coins, Jun 2024–Dec 2026: +0.114R per trade (choosing +0.117R, unseen test +0.104R), 61.6% won, 126 Thursdays 60% won, 44/47 coins positive; BTC +0.22R, ETH +0.17R; all 18 neighbouring settings positive; negative in 2026 Q2–Q3. Live 10 Dec: all 9 same-day shorts closed at 23:00 in profit, net +2.73R (BTC +0.38R); none reached the 1-ATR target. Live 17 Dec: −6.20R (9 shorts closed at 23:00 during the BTC/Nasdaq rally) vs −3.31R for the 24h version. Live total over 2 Thursdays: −3.47R vs +0.34R for B.",
+  "rule": "Retired by user decision 18 Dec 2026: the B and B-ID shorts are the same bet, so only the 24h short (Pattern B) is offered and tracked from now on. Earlier B-ID rows stay in the track record.",
+  "applied_today": "No new same-day shorts.",
   "confirmed": 9,
   "contradicted": 9
  },
