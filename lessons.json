@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-18-tests",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-18",
+  "last_reviewed": "2026-12-18",
+  "lesson": "Improvement tests of 18 Dec: score check, Fed-day filter, funding filter, pivot distance rule.",
+  "evidence": "Binance hourly data, 9 core coins, Jun 2024–Dec 2026, current rules and fees. 1) Score re-applied to 4,983 backtest ideas: 9 or more +0.156R per filled trade (736 fills), 7–9 +0.079R (498), 5–7 −0.082R (54), below 5 +0.023R (222, mostly watch-only longs). Within pivot-fade shorts only the conviction part predicts results (2 pts −0.06R, 4 pts +0.07R, 6 pts +0.13R; partly in-sample); R:R points (1 vs 2: +0.06 vs +0.07R) and distance points (+0.065 vs +0.067R) do not, distance only changes the fill rate. 2) Fed decision (21 FOMC dates) inside the window: pivot shorts +0.34R (15) vs +0.05R, streak fade +0.51R (25) vs +0.05R; Thursday shorts the day after a Fed decision +0.10R (17 Thursdays) vs +0.17R. No filter justified. CPI and jobs-report dates before Nov 2026 were not available from BLS pages, so not tested. 3) Funding rate before Thursday shorts: clearly negative (< −0.01%) +0.27R (19 trades), slightly negative +0.10R (159), normal +0.15R (418), high +0.32R (37). No squeeze filter justified. 5) Pivot-fade short distance: within 1.0 ATR +0.122R per fill (221 fills, net +26.9R) vs current 6% rule +0.066R (231, +15.2R); better in 4 of 5 half-years, 8/9 coins positive; beyond 1 ATR −0.14 to −0.31R. LINK pivot shorts negative under both rules (−0.21R / −0.31R).",
+  "rule": "Proposed (needs user decision): pivot-fade distance rule 'entry within 1.0 x ATR14 of price' instead of 6%; LINK pivot-fade shorts Watch only. No news or funding filter. Score formula unchanged.",
+  "applied_today": "Nothing changed in the rules yet.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-18-exit",
   "type": "Review",
   "status": "Active",
