@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "JBL",
-  "company": "Jabil Inc.",
+  "ticker": "NVDA",
+  "company": "NVIDIA",
   "sector": "Technology",
-  "change_pct": 20.99,
-  "reason": "No clear catalyst found in the sources read."
- },
- {
-  "ticker": "STX",
-  "company": "Seagate Technology Holdings plc",
-  "sector": "Technology",
-  "change_pct": 11.14,
-  "reason": "Storage/memory rally alongside Micron (+~9%, $8.5bn Apple chip deal, results due Thu); no company-specific news found."
- },
- {
-  "ticker": "WDC",
-  "company": "Western Digital Corporation",
-  "sector": "Technology",
-  "change_pct": 11.06,
-  "reason": "Storage/memory rally alongside Micron; no company-specific news found."
+  "change_pct": 11.75,
+  "reason": "Reports that Anthropic is in talks to buy about $17bn of Nvidia hardware, plus export-restriction developments after Commerce Secretary Lutnick's Senate hearing."
  },
  {
   "ticker": "AMD",
-  "company": "Advanced Micro Devices, Inc.",
+  "company": "Advanced Micro Devices",
   "sector": "Technology",
-  "change_pct": 9.3,
-  "reason": "Chip rally on reports that the US and China agreed to cooperate in the chip sector after the Trump–Xi G20 dinner; AMD +8% cited by Yahoo Finance."
+  "change_pct": 11.6,
+  "reason": "No stock-specific catalyst found in the sources read; rose with Thursday's chip-led rally."
+ },
+ {
+  "ticker": "MPWR",
+  "company": "Monolithic Power Systems",
+  "sector": "Technology",
+  "change_pct": 11.38,
+  "reason": "No stock-specific catalyst found in the sources read; rose with Thursday's chip-led rally."
+ },
+ {
+  "ticker": "STX",
+  "company": "Seagate Technology",
+  "sector": "Technology",
+  "change_pct": 11.14,
+  "reason": "No stock-specific catalyst found in the sources read; rose with Thursday's chip-led rally."
  },
  {
   "ticker": "SMCI",
-  "company": "Super Micro Computer, Inc.",
+  "company": "Super Micro Computer",
   "sector": "Technology",
-  "change_pct": 9.25,
-  "reason": "AI-hardware rebound with Nvidia (+3.4%) and the chip sector; no company-specific news found."
+  "change_pct": 10.42,
+  "reason": "No stock-specific catalyst found in the sources read; rose with Thursday's chip-led rally."
  },
  {
-  "ticker": "META",
-  "company": "Meta Platforms, Inc.",
-  "sector": "Communication Services",
-  "change_pct": 3.07,
-  "reason": "Rose with the AI/tech rebound; no company-specific news found."
+  "ticker": "TPL",
+  "company": "Texas Pacific Land",
+  "sector": "Energy",
+  "change_pct": 5.41,
+  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
  },
  {
-  "ticker": "NFLX",
-  "company": "Netflix, Inc.",
-  "sector": "Communication Services",
-  "change_pct": 1.76,
+  "ticker": "VLO",
+  "company": "Valero Energy",
+  "sector": "Energy",
+  "change_pct": 4.2,
+  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
+ },
+ {
+  "ticker": "MPC",
+  "company": "Marathon Petroleum",
+  "sector": "Energy",
+  "change_pct": 3.68,
+  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
+ },
+ {
+  "ticker": "SLB",
+  "company": "SLB",
+  "sector": "Energy",
+  "change_pct": 3.6,
+  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
+ },
+ {
+  "ticker": "OKE",
+  "company": "ONEOK",
+  "sector": "Energy",
+  "change_pct": 3.54,
+  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
+ },
+ {
+  "ticker": "PWR",
+  "company": "Quanta Services",
+  "sector": "Industrials",
+  "change_pct": 7.67,
+  "reason": "No stock-specific catalyst found in the sources read; AI-infrastructure names rallied with chips."
+ },
+ {
+  "ticker": "AXON",
+  "company": "Axon Enterprise",
+  "sector": "Industrials",
+  "change_pct": 5.96,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "GOOGL",
-  "company": "Alphabet Inc.",
-  "sector": "Communication Services",
-  "change_pct": 1.31,
-  "reason": "Rose with the tech rebound; Google agreed to pay a $1bn FTC settlement (Yahoo Finance)."
+  "ticker": "ETN",
+  "company": "Eaton",
+  "sector": "Industrials",
+  "change_pct": 5.22,
+  "reason": "No stock-specific catalyst found in the sources read; AI-infrastructure names rallied with chips."
  },
  {
-  "ticker": "MTCH",
-  "company": "Match Group, Inc.",
-  "sector": "Communication Services",
-  "change_pct": 0.7,
-  "reason": "No clear catalyst"
+  "ticker": "VRT",
+  "company": "Vertiv",
+  "sector": "Industrials",
+  "change_pct": 5.08,
+  "reason": "No stock-specific catalyst found in the sources read; AI-infrastructure names rallied with chips."
  },
  {
-  "ticker": "T",
-  "company": "AT&T Inc.",
-  "sector": "Communication Services",
-  "change_pct": 0.58,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "GS",
-  "company": "The Goldman Sachs Group, Inc.",
-  "sector": "Financials",
-  "change_pct": 2.48,
-  "reason": "Broad risk-on rebound; no company-specific news found."
- },
- {
-  "ticker": "BLK",
-  "company": "BlackRock, Inc.",
-  "sector": "Financials",
-  "change_pct": 2.02,
-  "reason": "Broad risk-on rebound; no company-specific news found."
- },
- {
-  "ticker": "SPGI",
-  "company": "S&P Global Inc.",
-  "sector": "Financials",
-  "change_pct": 1.99,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "MS",
-  "company": "Morgan Stanley",
-  "sector": "Financials",
-  "change_pct": 1.97,
-  "reason": "Broad risk-on rebound; no company-specific news found."
- },
- {
-  "ticker": "MCO",
-  "company": "Moody's Corporation",
-  "sector": "Financials",
-  "change_pct": 1.92,
-  "reason": "No clear catalyst"
+  "ticker": "GEV",
+  "company": "GE Vernova",
+  "sector": "Industrials",
+  "change_pct": 4.97,
+  "reason": "No stock-specific catalyst found in the sources read; AI-infrastructure names rallied with chips."
  }
 ]

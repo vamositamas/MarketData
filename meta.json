@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-17",
-  "generated_at": "2026-12-17T06:48:07+01:00",
-  "summary": "Thursday short day: all 9 core coins are below their 50-day EMA, so 9 Pattern B shorts (24h) and 9 same-day B-ID shorts were sold at the 06:00 CET open — Top pick BTC Pattern B short 45,018 (SL 48,204, TP1 41,831, TP2 38,645), Runner-up ETH 1,397.03; take B or B-ID per coin, total risk ≤1%. Two Watch-only pivot buys (AVAX 5.522, ADA 0.1175); Pattern E and gold E inactive; no streak. BTC $45,032 (+0.2% 24h) after a dip below $43k on Wednesday; ETH $1,400.54 (-0.6%). US Wed 16 Dec: S&P 500 +1.17%, Nasdaq 100 +2.04% on a chip-led rebound (AMD +9.3%, NVDA +3.4%); retail sales flat as expected. Today: BoE 13:00, ECB 14:15 (exp. +25bp), US claims and Philly Fed 14:30 CET (High). Crypto data CoinGecko 06:40 CET.",
-  "prev_session": "2026-12-16",
-  "btc_price": 45032,
-  "btc_change_pct": 0.2,
-  "eth_price": 1400.54,
-  "eth_change_pct": -0.59,
-  "spx_change_pct": 1.17,
-  "ndx_change_pct": 2.04,
-  "today_orders": 20,
-  "today_tradable": 18,
-  "today_watch_only": 2,
+  "report_date": "2026-12-18",
+  "generated_at": "2026-12-18T06:48:24+01:00",
+  "summary": "Friday: no tradable backtested setup — the only signal is a Watch-only BNB pivot short (sell limit 456.4, SL 478.1, TP1 427, TP2 418.4; L13). No streak; Pattern E and gold E inactive. Yesterday's Thursday shorts were run over by the Nvidia-led rally (B −3.31R, B-ID −6.20R on Bybit; 3 of 19 Bybit fills won, incl. the 16 Dec DOGE pivot buy at TP2). BTC $44,791 (-0.7% 24h), ETH $1,431.86 (+2.0%). US Thu 17 Dec: S&P 500 +3.19%, Nasdaq 100 +4.39% (NVDA +11.75%). BoJ hiked to 1.50% overnight. Today: UK retail sales 08:00, Canada retail sales 14:30 CET (High). Crypto data CoinGecko 06:41 CET.",
+  "prev_session": "2026-12-17",
+  "btc_price": 44791,
+  "btc_change_pct": -0.69,
+  "eth_price": 1431.86,
+  "eth_change_pct": 1.96,
+  "spx_change_pct": 3.19,
+  "ndx_change_pct": 4.39,
+  "today_orders": 1,
+  "today_tradable": 0,
+  "today_watch_only": 1,
   "planned_orders": 0
  }
 ]
