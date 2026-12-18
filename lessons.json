@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-18-apply",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-18",
+  "last_reviewed": "2026-12-18",
+  "lesson": "Rule changes of 18 Dec (user decision): pivot fade within 1 ATR, LINK pivot shorts Watch only, 2% total open-risk cap, monthly re-check.",
+  "evidence": "Based on the 18 Dec improvement tests (R-2026-12-18-tests).",
+  "rule": "L6 distance rule changed from 6% to 1.0 x ATR14; L13 extended to LINK; L12 now caps total open risk at 2%; a monthly scheduled re-check of all patterns runs on the 1st of each month.",
+  "applied_today": "Takes effect from the next morning report (Mon 21 Dec).",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-18-tests",
   "type": "Review",
   "status": "Active",
@@ -174,9 +187,9 @@
   "status": "Active",
   "since": "2026-12-10",
   "last_reviewed": "2026-12-18",
-  "lesson": "BNB pivot-fade shorts lose money; keep them Watch only.",
-  "evidence": "10 Dec 2026 re-test of the pivot fade (3rd level, Jan 2025–Dec 2026): BNB shorts −0.20R per filled trade on Binance (19 fills), −0.14R on Coinbase (11 fills, Coinbase BNB data from Sep 2025) and −0.30R on OKX (17 fills, Sep 2025 onward); the only core coin negative on all three exchanges. The original 8 Dec backtest had +0.05R. Small samples, so not proven.",
-  "rule": "User decision 10 Dec 2026: BNB pivot-fade shorts get direction \"Wait\" (Watch only) with full prices for reference. Other BNB patterns (Thursday shorts, streak fade, breakout) are unaffected. Revisit after a re-backtest or 30 live Watch-only replays.",
+  "lesson": "BNB and LINK pivot-fade shorts lose money; keep them Watch only.",
+  "evidence": "10 Dec 2026 re-test of the pivot fade (3rd level, Jan 2025–Dec 2026): BNB shorts −0.20R per filled trade on Binance (19 fills), −0.14R on Coinbase (11 fills, Coinbase BNB data from Sep 2025) and −0.30R on OKX (17 fills, Sep 2025 onward); the only core coin negative on all three exchanges. The original 8 Dec backtest had +0.05R. Small samples, so not proven. LINK: 18 Dec test −0.21R per fill under the 1-ATR rule and −0.31R under the 6% rule (9 coins, Jun 2024–Dec 2026); original 8 Dec backtest only +0.04R.",
+  "rule": "User decisions 10 Dec (BNB) and 18 Dec 2026 (LINK): BNB and LINK pivot-fade shorts get direction \"Wait\" (Watch only), conviction Low, with full prices for reference; still replayed and tracked. Other patterns on these coins are unaffected. Only the user can lift this.",
   "applied_today": "BNB R2 sell limit 456.4 qualifies and is published as Watch only (Low conviction), with full prices on all three exchanges.",
   "confirmed": 0,
   "contradicted": 0
@@ -187,9 +200,9 @@
   "status": "Active",
   "since": "2026-12-10",
   "last_reviewed": "2026-12-18",
-  "lesson": "Pivot-fade shorts fill together on broad rallies; treat them as one bet.",
+  "lesson": "Ideas fill together and act as one bet; cap total open risk.",
   "evidence": "On 9 Dec five pivot-fade sell limits (2026-12-09-f1 ADA, f2 SOL, f3 DOGE, f4 ETH, f5 XRP) all filled within two hours (14:00–15:00 CET) during the same rally. All five are still open (unrealised +0.04R to +0.51R at 06:00 CET), so the outcome is not yet known. Outcome 11 Dec: all 5 filled 9 Dec pivot shorts finished on the same side (all positive), net +4.69R, confirming they behave as one bet.",
-  "rule": "Risk-sizing only (no formula change): keep the combined risk of all open pivot-fade shorts at 2% or less; while that cap is used, new pivot-fade shorts are Watch only.",
+  "rule": "User decision 18 Dec 2026: total risk of all open positions, resting orders and today's tradable ideas is at most 2% of the account (pivot fade 0.5% each, Thursday shorts 1% in total, streak fade 0.5%, breakout 0.5% each). If today's ideas would exceed it, the lowest-scored new ideas get the verdict \"Skip today (2% risk cap)\". Pivot-fade shorts together stay at most 2% as before.",
   "applied_today": "Only one pivot short (BNB, Watch only), so the 2% cap is not in use.",
   "confirmed": 1,
   "contradicted": 0
@@ -331,8 +344,8 @@
   "since": "2026-12-08",
   "last_reviewed": "2026-12-18",
   "lesson": "Fade the 3rd pivot level; don't buy or sell the 1st.",
-  "evidence": "Backtest of 400 trades: +0.083R per trade, profit factor 1.27, unseen period +0.142R; near-price first-level retests lost -0.05 to -0.13R per trade. Live 8 Dec (old-style near-price retests, 3 fills): BTC 2026-12-08-t1 +1.48R, ETH t2 +1.30R, SOL t3 −1.04R = +1.74R, against the backtest's losing verdict; 3 trades is far below the 30-trade bar, so the rule stands. Live 11 Dec: 9 Dec pivot-fade shorts f1 ADA +1.15R, f2 SOL +1.14R, f3 DOGE +0.95R, f4 ETH +0.57R, f5 XRP +0.88R (net +4.69R).",
-  "rule": "Sell limit at the 3rd classic-pivot level above the 06:00 price (buy limit at the 3rd below), only within 6%. SL = next level + 0.5 x ATR14. TP1 = first level on the other side of price, TP2 = the next. Take 50% at TP1, then SL to entry; hold up to 48h; the order is valid for 24h.",
+  "evidence": "Backtest of 400 trades: +0.083R per trade, profit factor 1.27, unseen period +0.142R; near-price first-level retests lost -0.05 to -0.13R per trade. Live 8 Dec (old-style near-price retests, 3 fills): BTC 2026-12-08-t1 +1.48R, ETH t2 +1.30R, SOL t3 −1.04R = +1.74R, against the backtest's losing verdict; 3 trades is far below the 30-trade bar, so the rule stands. Live 11 Dec: 9 Dec pivot-fade shorts f1 ADA +1.15R, f2 SOL +1.14R, f3 DOGE +0.95R, f4 ETH +0.57R, f5 XRP +0.88R (net +4.69R). 18 Dec test (9 coins, Jun 2024–Dec 2026): entries within 1.0 ATR +0.122R per fill (221 fills) vs within 6% +0.066R (231); beyond 1 ATR −0.14 to −0.31R; better in 4 of 5 half-years.",
+  "rule": "Sell limit at the 3rd classic-pivot level above the 06:00 price (buy limit at the 3rd below), only if the entry is within 1.0 x ATR14 of the price (user decision 18 Dec 2026; was 6%). SL = next level + 0.5 x ATR14. TP1 = first level on the other side of price, TP2 = the next. Take 50% at TP1, then SL to entry; hold up to 48h; the order is valid for 24h.",
   "applied_today": "Only BNB R2 sell 456.4 qualifies (3rd level, 5.4% away); every other 3rd-level entry is more than 6% away or has too few levels. Entries not moved closer.",
   "confirmed": 7,
   "contradicted": 1
