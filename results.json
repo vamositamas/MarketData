@@ -36,7 +36,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-04-t2",
@@ -75,7 +77,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-04-t3",
@@ -114,7 +118,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-04-t4",
@@ -153,7 +159,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-04-t5",
@@ -192,7 +200,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-04-t6",
@@ -231,7 +241,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-04-t7",
@@ -270,7 +282,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-07-t1",
@@ -309,7 +323,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-07-t2",
@@ -348,7 +364,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-07-t3",
@@ -387,7 +405,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-07-t4",
@@ -426,7 +446,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-07-t5",
@@ -465,7 +487,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-08-f1",
@@ -504,7 +528,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-08-f2",
@@ -543,7 +569,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-08-t1",
@@ -582,7 +610,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-08-t2",
@@ -621,7 +651,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-08-t3",
@@ -660,7 +692,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-08-t4",
@@ -699,7 +733,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-08-t5",
@@ -738,7 +774,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-08-t6",
@@ -777,7 +815,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-09-f1",
@@ -816,7 +856,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 9.1,
+  "verdict": "Top pick"
  },
  {
   "id": "2026-12-09-f2",
@@ -855,7 +897,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 9.0,
+  "verdict": "Runner-up"
  },
  {
   "id": "2026-12-09-f3",
@@ -894,7 +938,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 8.8,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-09-f4",
@@ -933,7 +979,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 7.1,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-09-f5",
@@ -972,7 +1020,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 6.9,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-09-f6",
@@ -1011,7 +1061,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 5.1,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-09-f7",
@@ -1050,7 +1102,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 3.1,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-09-f8",
@@ -1089,7 +1143,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-09-f9",
@@ -1128,7 +1184,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-09-f10",
@@ -1167,7 +1225,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-09-f11",
@@ -1206,7 +1266,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-09-f12",
@@ -1245,7 +1307,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-10-b1",
@@ -1284,7 +1348,9 @@
   "okx_result_r": 0.55,
   "okx_exit_price": 46662.0,
   "okx_result_pct": 4.38,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Top pick"
  },
  {
   "id": "2026-12-10-b2",
@@ -1323,7 +1389,9 @@
   "okx_result_r": 0.22,
   "okx_exit_price": 1451.69,
   "okx_result_pct": 1.86,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Runner-up"
  },
  {
   "id": "2026-12-10-b3",
@@ -1362,7 +1430,9 @@
   "okx_result_r": 0.58,
   "okx_exit_price": 57.84,
   "okx_result_pct": 4.95,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-b4",
@@ -1401,7 +1471,9 @@
   "okx_result_r": 0.49,
   "okx_exit_price": 0.7839,
   "okx_result_pct": 3.75,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-b5",
@@ -1440,7 +1512,9 @@
   "okx_result_r": 0.24,
   "okx_exit_price": 441.9,
   "okx_result_pct": 1.85,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-b6",
@@ -1479,7 +1553,9 @@
   "okx_result_r": 0.33,
   "okx_exit_price": 0.04737,
   "okx_result_pct": 2.81,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-b7",
@@ -1518,7 +1594,9 @@
   "okx_result_r": 0.46,
   "okx_exit_price": 0.1252,
   "okx_result_pct": 3.69,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-b8",
@@ -1557,7 +1635,9 @@
   "okx_result_r": 0.52,
   "okx_exit_price": 7.11,
   "okx_result_pct": 4.35,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-b9",
@@ -1596,7 +1676,9 @@
   "okx_result_r": 0.28,
   "okx_exit_price": 5.62,
   "okx_result_pct": 2.35,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-d1",
@@ -1635,7 +1717,9 @@
   "okx_result_r": 0.37,
   "okx_exit_price": 47341.0,
   "okx_result_pct": 2.99,
-  "counted": false
+  "counted": false,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-d2",
@@ -1674,7 +1758,9 @@
   "okx_result_r": 0.15,
   "okx_exit_price": 1459.98,
   "okx_result_pct": 1.3,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-d3",
@@ -1713,7 +1799,9 @@
   "okx_result_r": 0.4,
   "okx_exit_price": 58.72,
   "okx_result_pct": 3.5,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-d4",
@@ -1752,7 +1840,9 @@
   "okx_result_r": 0.41,
   "okx_exit_price": 0.7885,
   "okx_result_pct": 3.18,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-d5",
@@ -1791,7 +1881,9 @@
   "okx_result_r": 0.22,
   "okx_exit_price": 442.5,
   "okx_result_pct": 1.71,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-d6",
@@ -1830,7 +1922,9 @@
   "okx_result_r": 0.29,
   "okx_exit_price": 0.04752,
   "okx_result_pct": 2.5,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-d7",
@@ -1869,7 +1963,9 @@
   "okx_result_r": 0.43,
   "okx_exit_price": 0.1255,
   "okx_result_pct": 3.46,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-d8",
@@ -1908,7 +2004,9 @@
   "okx_result_r": 0.29,
   "okx_exit_price": 7.25,
   "okx_result_pct": 2.46,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-d9",
@@ -1947,7 +2045,9 @@
   "okx_result_r": 0.23,
   "okx_exit_price": 5.644,
   "okx_result_pct": 1.93,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-10-c1",
@@ -1986,7 +2086,9 @@
   "okx_result_r": 0.48,
   "okx_exit_price": 0.7847,
   "okx_result_pct": 3.65,
-  "counted": true
+  "counted": true,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-11-f1",
@@ -2025,7 +2127,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f3",
@@ -2064,7 +2168,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f6",
@@ -2103,7 +2209,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f7",
@@ -2142,7 +2250,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f2",
@@ -2181,7 +2291,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f4",
@@ -2220,7 +2332,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f1",
@@ -2259,7 +2373,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f5",
@@ -2298,7 +2414,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f9",
@@ -2337,7 +2455,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f8",
@@ -2376,7 +2496,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": null,
+  "verdict": null
  },
  {
   "id": "2026-12-14-f10",
@@ -2415,7 +2537,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 9.0,
+  "verdict": "Top pick"
  },
  {
   "id": "2026-12-14-f11",
@@ -2454,7 +2578,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 8.9,
+  "verdict": "Runner-up"
  },
  {
   "id": "2026-12-14-f12",
@@ -2493,7 +2619,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 8.9,
+  "verdict": "Top pick"
  },
  {
   "id": "2026-12-14-f13",
@@ -2532,7 +2660,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 8.8,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-14-f14",
@@ -2571,7 +2701,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 6.8,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-14-f15",
@@ -2610,7 +2742,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 6.8,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-14-f16",
@@ -2649,7 +2783,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 6.7,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-14-f17",
@@ -2688,7 +2824,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 4.8,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-14-f18",
@@ -2727,7 +2865,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 2.8,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-14-f20",
@@ -2766,7 +2906,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 8.8,
+  "verdict": "Runner-up"
  },
  {
   "id": "2026-12-14-f19",
@@ -2805,7 +2947,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 8.7,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-16-f4",
@@ -2844,7 +2988,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 3.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-16-f1",
@@ -2883,7 +3029,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 2.8,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-16-f2",
@@ -2922,7 +3070,9 @@
   "okx_result_r": 1.22,
   "okx_exit_price": 0.7746,
   "okx_result_pct": 7.19,
-  "counted": true
+  "counted": true,
+  "score": 1.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-16-f3",
@@ -2961,7 +3111,9 @@
   "okx_result_r": 1.16,
   "okx_exit_price": 0.04672,
   "okx_result_pct": 8.13,
-  "counted": true
+  "counted": true,
+  "score": 0.9,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-b1",
@@ -3000,7 +3152,9 @@
   "okx_result_r": 0.11,
   "okx_exit_price": 44586.2,
   "okx_result_pct": 0.86,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Top pick"
  },
  {
   "id": "2026-12-17-b2",
@@ -3039,7 +3193,9 @@
   "okx_result_r": -1.01,
   "okx_exit_price": 1495.9,
   "okx_result_pct": -7.18,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Runner-up"
  },
  {
   "id": "2026-12-17-b3",
@@ -3078,7 +3234,9 @@
   "okx_result_r": -0.01,
   "okx_exit_price": 55.45,
   "okx_result_pct": 0.05,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-b4",
@@ -3117,7 +3275,9 @@
   "okx_result_r": -0.39,
   "okx_exit_price": 0.7611,
   "okx_result_pct": -2.44,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-b5",
@@ -3156,7 +3316,9 @@
   "okx_result_r": 0.02,
   "okx_exit_price": 432.34,
   "okx_result_pct": 0.24,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-b6",
@@ -3195,7 +3357,9 @@
   "okx_result_r": -0.2,
   "okx_exit_price": 0.04559,
   "okx_result_pct": -1.38,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-b7",
@@ -3234,7 +3398,9 @@
   "okx_result_r": -1.01,
   "okx_exit_price": 0.1309,
   "okx_result_pct": -6.94,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-b8",
@@ -3273,7 +3439,9 @@
   "okx_result_r": -0.51,
   "okx_exit_price": 7.513,
   "okx_result_pct": -3.51,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-b9",
@@ -3312,7 +3480,9 @@
   "okx_result_r": -0.24,
   "okx_exit_price": 5.891,
   "okx_result_pct": -1.48,
-  "counted": true
+  "counted": true,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-d1",
@@ -3351,7 +3521,9 @@
   "okx_result_r": -0.31,
   "okx_exit_price": 45933.2,
   "okx_result_pct": -2.14,
-  "counted": false
+  "counted": false,
+  "score": 10.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-d2",
@@ -3390,7 +3562,9 @@
   "okx_result_r": -1.01,
   "okx_exit_price": 1495.9,
   "okx_result_pct": -7.18,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-d3",
@@ -3429,7 +3603,9 @@
   "okx_result_r": -0.58,
   "okx_exit_price": 57.84,
   "okx_result_pct": -4.25,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-d4",
@@ -3468,7 +3644,9 @@
   "okx_result_r": -0.76,
   "okx_exit_price": 0.7792,
   "okx_result_pct": -4.87,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-d5",
@@ -3507,7 +3685,9 @@
   "okx_result_r": -0.48,
   "okx_exit_price": 445.59,
   "okx_result_pct": -2.81,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-d6",
@@ -3546,7 +3726,9 @@
   "okx_result_r": -0.65,
   "okx_exit_price": 0.04707,
   "okx_result_pct": -4.67,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-d7",
@@ -3585,7 +3767,9 @@
   "okx_result_r": -1.01,
   "okx_exit_price": 0.1309,
   "okx_result_pct": -6.94,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-d8",
@@ -3624,7 +3808,9 @@
   "okx_result_r": -0.79,
   "okx_exit_price": 7.652,
   "okx_result_pct": -5.43,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-d9",
@@ -3663,7 +3849,9 @@
   "okx_result_r": -0.58,
   "okx_exit_price": 6.02,
   "okx_result_pct": -3.7,
-  "counted": false
+  "counted": false,
+  "score": 8.0,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-f2",
@@ -3702,7 +3890,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 2.9,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-17-f1",
@@ -3741,7 +3931,9 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 1.1,
+  "verdict": "Watch only"
  },
  {
   "id": "2026-12-18-f1",
@@ -3780,6 +3972,8 @@
   "okx_result_r": null,
   "okx_exit_price": null,
   "okx_result_pct": null,
-  "counted": true
+  "counted": true,
+  "score": 3.4,
+  "verdict": "Watch only"
  }
 ]
