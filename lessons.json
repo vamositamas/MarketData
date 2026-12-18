@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-18-exit",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-18",
+  "last_reviewed": "2026-12-18",
+  "lesson": "Exit-rule test of 18 Dec: keep closing at the time limit (user decision).",
+  "evidence": "Backtest on Binance hourly prices, 9 core coins, Jun 2024–Dec 2026, fees included; average R per trade for current rule (close at time limit) / hold until TP or SL / break-even after the time limit: A shorts +0.07 / +0.11 / +0.08; A longs +0.01 / +0.03 / +0.02; B +0.16 / +0.22 / +0.14; B-ID +0.15 / +0.20 / +0.13; C +0.08 / +0.03 / +0.07; E (47 coins, daily, 2020–2026) +0.48 / n/a / +0.48. Break-even rule: of 201 Thursday shorts below zero at the time limit, 133 came back to entry (0R) but 68 hit the full stop (−1R). Hold-until-TP/SL on B: full −1R stops rose from 35 to 254 of 660 trades, holds up to 42 days, worst half-year (2024 H2) −0.25R vs −0.06R, return-to-variability 0.21 vs 0.29; C clearly worse.",
+  "rule": "No change: every pattern keeps its time-limit exit at market, even slightly below zero. The track record counts time-limit closes separately from stop-outs (Time limit + / −).",
+  "applied_today": "Dashboard track record now shows Target hit, Stopped out, Time limit + and Time limit − instead of In profit / At a loss.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-18",
   "type": "Review",
   "status": "Active",
