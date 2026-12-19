@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-19-momentum",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-19",
+  "last_reviewed": "2026-12-19",
+  "lesson": "Cross-coin momentum test of 19 Dec: not added; it overlaps with Pattern E and made no money in 2026.",
+  "evidence": "Weekly rebalance (Monday open to next Monday open), 47 E coins on Binance daily data, 0.1% fee per side; settings chosen on Mar 2020–Dec 2023, checked on 2024–25, one final test on 2026. Best 2020–23 setting: long the 8 strongest coins over 28 days, only while BTC is above its 50-day EMA (Sharpe 2.16; 46/48 settings positive). 2024–25: +1.12% per week vs +0.80% for holding all coins (max drawdown 60%). 2026: +0.01% per week, total −16.9%, mostly in cash because of the BTC filter, vs −0.39% per week (−31%) for holding all coins. Long-short versions were inconsistent (2026 between −0.66% and +0.24% per week). Today's coin list flatters the past (coins that died are missing). The BTC trend filter does most of the work, the same filter Pattern E already uses.",
+  "rule": "No change: momentum is not added as a separate pattern. Pattern E (20-day breakout with the BTC filter) already covers this kind of trade.",
+  "applied_today": "Nothing changed.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-19-chronos",
   "type": "Review",
   "status": "Active",
