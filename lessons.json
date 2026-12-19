@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-19-calendar",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-19",
+  "last_reviewed": "2026-12-19",
+  "lesson": "Weekend and month-end test of 19 Dec: no new calendar pattern; only the Thursday drop is consistent.",
+  "evidence": "Daily open-to-close moves in ATR, 9 core coins, 2020–2023 / 2024–25 / 2026: Thursday −0.003 / −0.029 / −0.176 (in downtrends −0.033 / −0.078 / −0.267), the existing Pattern B; every other weekday flips sign between periods (e.g. Tuesday +0.052 / −0.067 / −0.074, Saturday +0.093 / +0.068 / −0.031). Turn of the month: last 2 days +0.079 / −0.093 / −0.055 (flipped after 2023). Weekend no different from weekdays. Trade tests (06:00 CET market entry, SL/TP 1 ATR, 24h, Jun 2024–Dec 2026): Saturday long −0.012R (1,116 trades), Monday long −0.059R, Monday long in downtrends −0.009R, month-end short +0.101R on only 28 month-ends (252 trades) with the opposite sign in 2020–23.",
+  "rule": "No change: no weekend, weekday or month-end pattern is added.",
+  "applied_today": "Nothing changed.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-19-thu47",
   "type": "Review",
   "status": "Active",
