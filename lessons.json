@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-19-thu47",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-19",
+  "last_reviewed": "2026-12-19",
+  "lesson": "Thursday short on more coins, test of 19 Dec: keep the 9 core coins.",
+  "evidence": "Pattern B rules on Binance hourly data, Jun 2024–Dec 2026, 1% total risk split equally over each Thursday's coins. 9 core coins: +0.159R per trade (660), +0.134% of the account per Thursday, total +13.5%, max drawdown 2.2%. 39 coins also listed on Coinbase USD and OKX USDC: +0.109R per trade (2,738), +0.082% per Thursday, total +9.7%, max drawdown 3.2%. All 47 coins: +0.102R, +0.072% per Thursday, total +8.6%. Worse in both Jun 2024–Dec 2025 (+0.111% vs +0.094%/+0.081% per Thursday) and 2026 (+0.164% vs +0.065%/+0.060%). 35 of the 37 extra coins were positive per trade but weaker than the core 9, and they move together, so spreading the same 1% adds no safety.",
+  "rule": "No change: Thursday shorts stay on the 9 core coins.",
+  "applied_today": "Nothing changed.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-19-momentum",
   "type": "Review",
   "status": "Active",
