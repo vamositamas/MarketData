@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-19-chronos",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-19",
+  "last_reviewed": "2026-12-19",
+  "lesson": "Chronos-Bolt forecast filter test of 19 Dec: rejected, the effect flips between periods.",
+  "evidence": "amazon/chronos-bolt-small on daily Binance closes (up to 512 days of context) forecast each signal's direction over its holding period (pivot fade 2 days, Thursday short 1, streak fade 3); kept only signals where the forecast agreed with the trade. Same 9 core coins and signals as the ML test. Jul–Dec 2025 (230 trades): all +0.154R per trade, forecast agrees +0.135R, disagrees +0.176R (filter worse; random filters beat it 66% of the time). 2026 (540 trades): all +0.195R (net +105.2R), agrees +0.232R (net +72.8R), disagrees +0.143R (random filters beat it 7% of the time). By pattern in 2026 it helped only Thursday shorts (+0.26R vs +0.04R) and hurt pivot fades (+0.28R vs +0.51R) and streak fades (+0.09R vs +0.14R); in 2025 H2 it hurt Thursday shorts (+0.18R vs +0.27R). Kronos could not be tested (its code is only on GitHub, outside this session's access).",
+  "rule": "No change. Forecast models stay out of the rules: the effect is not consistent across periods or patterns, and filtering always lowered the net result.",
+  "applied_today": "Nothing changed.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-19-ml",
   "type": "Review",
   "status": "Active",
