@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2026-12-19-ml",
+  "type": "Review",
+  "status": "Active",
+  "since": "2026-12-19",
+  "last_reviewed": "2026-12-19",
+  "lesson": "Machine-learning filter test of 19 Dec: rejected, it made results worse on unseen data.",
+  "evidence": "XGBoost classifier predicting which signals close above zero, from entry-time features (distance in ATR, distance from 50-day EMA, ATR %, 7-day and 1-day return, yesterday's range, streak, funding, BTC trend and 7-day return, weekday, pattern). Signals: pivot-fade shorts within 1 ATR (no BNB/LINK), Thursday shorts, streak fades; 9 core coins, Binance hourly. Trained Jun 2024–Jun 2025 (463 trades); on Jul–Dec 2025 (230) dropping the model's worst 40% raised the average from +0.15R to +0.29R. Retrained to Dec 2025 and tested once on 2026 (540 trades, unseen): all trades +0.195R per trade (net +105.2R) vs kept by the filter +0.131R (net +47.4R); the dropped trades earned +0.327R. Random filters of the same size beat it in 100% of 500 tries. Classic overfitting.",
+  "rule": "No change. Machine-learning filters stay out of the rules unless a future test beats the plain rules on unseen data.",
+  "applied_today": "Nothing changed.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2026-12-18-apply",
   "type": "Review",
   "status": "Active",
