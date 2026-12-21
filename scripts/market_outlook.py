@@ -178,7 +178,7 @@ try:
       'effect':'Stablecoin supply grew over 7 days: new dollars entering crypto, a liquidity tailwind.' if tot[-1]>tot[-8] else 'Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind.'})
 except Exception as e: print('stable fail',e)
 oiv=OI['BTC']
-if oiv[0]: macro.append({'factor':'BTC_OI','label':'BTC futures open interest (OKX)','as_of':now.strftime('%Y-%m-%d'),'level':round(oiv[0]/1e9,2),'unit':'$bn','chg_1d':None,'chg_5d':round(oiv[1],1),'chg_unit':'% (7d)','corr_btc_30d':None,
+if oiv[0]: macro.append({'factor':'BTC_OI','label':'BTC futures open interest','as_of':now.strftime('%Y-%m-%d'),'level':round(oiv[0]/1e9,2),'unit':'$bn','chg_1d':None,'chg_5d':round(oiv[1],1),'chg_unit':'% (7d)','corr_btc_30d':None,
   'effect':'Leverage is building (open interest up over 7 days): moves can be sharper, both ways.' if oiv[1]>0 else 'Leverage is being cut (open interest down over 7 days): less fuel for squeezes.'})
 R={'rows':rows,'prices':prices,'corr':corr,'macro':macro}
 
