@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "NVDA",
-  "company": "NVIDIA",
-  "sector": "Technology",
-  "change_pct": 11.75,
-  "reason": "Reports that Anthropic is in talks to buy about $17bn of Nvidia hardware, plus export-restriction developments after Commerce Secretary Lutnick's Senate hearing."
- },
- {
-  "ticker": "AMD",
-  "company": "Advanced Micro Devices",
-  "sector": "Technology",
-  "change_pct": 11.6,
-  "reason": "No stock-specific catalyst found in the sources read; rose with Thursday's chip-led rally."
- },
- {
-  "ticker": "MPWR",
-  "company": "Monolithic Power Systems",
-  "sector": "Technology",
-  "change_pct": 11.38,
-  "reason": "No stock-specific catalyst found in the sources read; rose with Thursday's chip-led rally."
- },
- {
-  "ticker": "STX",
-  "company": "Seagate Technology",
-  "sector": "Technology",
-  "change_pct": 11.14,
-  "reason": "No stock-specific catalyst found in the sources read; rose with Thursday's chip-led rally."
- },
- {
-  "ticker": "SMCI",
-  "company": "Super Micro Computer",
-  "sector": "Technology",
-  "change_pct": 10.42,
-  "reason": "No stock-specific catalyst found in the sources read; rose with Thursday's chip-led rally."
- },
- {
-  "ticker": "TPL",
-  "company": "Texas Pacific Land",
-  "sector": "Energy",
-  "change_pct": 5.41,
-  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
- },
- {
-  "ticker": "VLO",
-  "company": "Valero Energy",
-  "sector": "Energy",
-  "change_pct": 4.2,
-  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
- },
- {
-  "ticker": "MPC",
-  "company": "Marathon Petroleum",
-  "sector": "Energy",
-  "change_pct": 3.68,
-  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
- },
- {
-  "ticker": "SLB",
-  "company": "SLB",
-  "sector": "Energy",
-  "change_pct": 3.6,
-  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
- },
- {
-  "ticker": "OKE",
-  "company": "ONEOK",
-  "sector": "Energy",
-  "change_pct": 3.54,
-  "reason": "Oil rose ~2.9% (WTI ~$81.5) on reported attacks on at least five tankers in the Persian Gulf/Strait of Hormuz."
- },
- {
-  "ticker": "PWR",
-  "company": "Quanta Services",
-  "sector": "Industrials",
-  "change_pct": 7.67,
-  "reason": "No stock-specific catalyst found in the sources read; AI-infrastructure names rallied with chips."
- },
- {
-  "ticker": "AXON",
-  "company": "Axon Enterprise",
-  "sector": "Industrials",
-  "change_pct": 5.96,
+  "ticker": "CHTR",
+  "company": "Charter Communications, Inc.",
+  "sector": "Communication Services",
+  "change_pct": 6.22,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "ETN",
-  "company": "Eaton",
-  "sector": "Industrials",
-  "change_pct": 5.22,
-  "reason": "No stock-specific catalyst found in the sources read; AI-infrastructure names rallied with chips."
+  "ticker": "TMUS",
+  "company": "T-Mobile US, Inc.",
+  "sector": "Communication Services",
+  "change_pct": 5.42,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "VRT",
-  "company": "Vertiv",
-  "sector": "Industrials",
-  "change_pct": 5.08,
-  "reason": "No stock-specific catalyst found in the sources read; AI-infrastructure names rallied with chips."
+  "ticker": "CMCSA",
+  "company": "Comcast Corporation",
+  "sector": "Communication Services",
+  "change_pct": 4.23,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "GEV",
-  "company": "GE Vernova",
-  "sector": "Industrials",
-  "change_pct": 4.97,
-  "reason": "No stock-specific catalyst found in the sources read; AI-infrastructure names rallied with chips."
+  "ticker": "T",
+  "company": "AT&T Inc.",
+  "sector": "Communication Services",
+  "change_pct": 3.78,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "VZ",
+  "company": "Verizon Communications Inc.",
+  "sector": "Communication Services",
+  "change_pct": 3.38,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "SLB",
+  "company": "SLB N.V.",
+  "sector": "Energy",
+  "change_pct": 3.25,
+  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
+ },
+ {
+  "ticker": "BKR",
+  "company": "Baker Hughes Company",
+  "sector": "Energy",
+  "change_pct": 3.19,
+  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
+ },
+ {
+  "ticker": "APA",
+  "company": "APA Corporation",
+  "sector": "Energy",
+  "change_pct": 2.91,
+  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
+ },
+ {
+  "ticker": "VLO",
+  "company": "Valero Energy Corporation",
+  "sector": "Energy",
+  "change_pct": 2.84,
+  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
+ },
+ {
+  "ticker": "XOM",
+  "company": "ExxonMobil Holdings Corporation",
+  "sector": "Energy",
+  "change_pct": 2.78,
+  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
+ },
+ {
+  "ticker": "KMX",
+  "company": "CarMax, Inc.",
+  "sector": "Consumer Discretionary",
+  "change_pct": 7.03,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "NCLH",
+  "company": "Norwegian Cruise Line Holdings Ltd.",
+  "sector": "Consumer Discretionary",
+  "change_pct": 6.96,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "CCL",
+  "company": "Carnival Corporation Ltd.",
+  "sector": "Consumer Discretionary",
+  "change_pct": 6.51,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "DRI",
+  "company": "Darden Restaurants, Inc.",
+  "sector": "Consumer Discretionary",
+  "change_pct": 5.99,
+  "reason": "Extended its post-earnings rally toward a record high (Finviz headline)."
+ },
+ {
+  "ticker": "RCL",
+  "company": "Royal Caribbean Cruises Ltd.",
+  "sector": "Consumer Discretionary",
+  "change_pct": 5.91,
+  "reason": "No clear catalyst"
  }
 ]

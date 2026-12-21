@@ -1,18 +1,22 @@
 [
  {
   "rank": 1,
-  "text": "High-impact today: UK retail sales 08:00 CET (fcst −0.1% m/m, prev 0.7%) and Canada retail sales 14:30 (fcst −1.5%, prev 0.8%); BoJ press conference 07:30 after the hike to 1.50%; US Michigan sentiment final 16:00 (Medium, fcst 55.7). The 1-hour alerts could not be scheduled from this run (07:00 and 13:30). Biggest risk: global yields — the US 10-year is near 5% with the BoJ, ECB and Fed speakers all hawkish — and whether Thursday's Nvidia-led surge survives Micron's results."
+  "text": "No High-impact release today, so no alerts: only Eurozone consumer confidence (flash) at 16:00 (Medium); the PBoC rate fixing at 02:15 is already out. The week's big event is Wed 23 Dec 14:30 (US Q3 GDP final, November PCE, durable goods) in holiday-thin markets; US stocks close early Thu 24 Dec and most markets are shut Fri 25 Dec."
  },
  {
   "rank": 2,
-  "text": "Open positions/orders: none. The 17 Dec Thursday shorts are all closed (B −3.31R, B-ID −6.20R on Bybit); the 16 Dec DOGE and XRP pivot buys hit TP2. Pattern E slots used: 0 of 5. Today's only order is the Watch-only BNB sell limit 456.4 (L13)."
+  "text": "Today's orders: 5 pivot-fade sell limits 2.9–6.8% above price (Top pick AVAX 6.253, Runner-up ADA 0.1381, SOL 63.03 and ETH 1579.27 Watch-only verdict but tradable; BTC 47,344 skipped by the 2% cap), plus BNB and LINK Watch only (L13). They fill only on a sharp bounce and would fill together in one squeeze (L12)."
  },
  {
   "rank": 3,
-  "text": "Pattern E inactive: BTC closed 17 Dec at 44,843, about 24% below its 50-day EMA (~59,000). Gold E inactive: PAXG closed 3,673.4, below its 20-day high 3,828.6 and its 50-day EMA 3,788.6."
+  "text": "Open positions and orders from earlier reports: none (the 18 Dec BNB watch-only short never filled). Pattern E slots used: 0 of 5. Total risk if today's 4 tradable orders fill: 2.0% of the 2% cap."
  },
  {
   "rank": 4,
-  "text": "Crypto: BTC $44,791 (−0.7% 24h) gave back most of Thursday's ~4.8% tech-led bounce; all 9 core coins stay far below their 50-day EMAs. Next Thursday-short day is Thu 24 Dec (preview on Wed 23 Dec) — Christmas-eve liquidity will be thin."
+  "text": "Pattern E inactive: BTC closed 46,443 below its 50-day EMA 59,670. Gold E inactive: PAXG closed 3,652.9, below its 20-day high 3,828.6 and its 50-day EMA 3,778.0."
+ },
+ {
+  "rank": 5,
+  "text": "Biggest risk: crypto sentiment is in extreme fear (index 14) after ~$0.9B of spot BTC ETF outflows last week and a 23,000 BTC dormant-wallet move; a short squeeze, or an oil/Middle East headline, could whip through the pivot levels."
  }
 ]

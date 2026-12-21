@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-18",
-  "generated_at": "2026-12-18T06:48:24+01:00",
-  "summary": "Friday: no tradable backtested setup — the only signal is a Watch-only BNB pivot short (sell limit 456.4, SL 478.1, TP1 427, TP2 418.4; L13). No streak; Pattern E and gold E inactive. Yesterday's Thursday shorts were run over by the Nvidia-led rally (B −3.31R, B-ID −6.20R on Bybit; 3 of 19 Bybit fills won, incl. the 16 Dec DOGE pivot buy at TP2). BTC $44,791 (-0.7% 24h), ETH $1,431.86 (+2.0%). US Thu 17 Dec: S&P 500 +3.19%, Nasdaq 100 +4.39% (NVDA +11.75%). BoJ hiked to 1.50% overnight. Today: UK retail sales 08:00, Canada retail sales 14:30 CET (High). Crypto data CoinGecko 06:41 CET.",
-  "prev_session": "2026-12-17",
-  "btc_price": 44791,
-  "btc_change_pct": -0.69,
-  "eth_price": 1431.86,
-  "eth_change_pct": 1.96,
-  "spx_change_pct": 3.19,
-  "ndx_change_pct": 4.39,
-  "today_orders": 1,
-  "today_tradable": 0,
-  "today_watch_only": 1,
+  "report_date": "2026-12-21",
+  "generated_at": "2026-12-21T06:46:18+01:00",
+  "summary": "Monday: 5 pivot-fade sell limits from the backtested rules — Top pick AVAX 6.253 (SL 6.537, TP1 5.874, TP2 5.765), Runner-up ADA 0.1381 — plus SOL and ETH; BTC's short skipped by the 2% risk cap; BNB and LINK Watch only. No streak; Pattern E and gold E inactive (BTC and PAXG below their trend filters). Friday's BNB watch-only short never filled. BTC $45,594 (-1.7% 24h), ETH $1,507.60 (-2.3%). US Fri 18 Dec: S&P 500 +1.46%, Nasdaq 100 +1.53%. No High-impact releases today. Crypto data CoinGecko 06:42 CET.",
+  "prev_session": "2026-12-18",
+  "btc_price": 45594,
+  "btc_change_pct": -1.68,
+  "eth_price": 1507.6,
+  "eth_change_pct": -2.29,
+  "spx_change_pct": 1.46,
+  "ndx_change_pct": 1.53,
+  "today_orders": 7,
+  "today_tradable": 5,
+  "today_watch_only": 2,
   "planned_orders": 0
  }
 ]
