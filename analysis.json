@@ -1,8 +1,8 @@
 {
  "meta": {
-  "report_date": "2026-12-21",
-  "generated_at": "2026-12-21T09:30:16+01:00",
-  "summary": "11 of 12 markets are in a downtrend; only the Nasdaq 100 is mixed. Crypto still moves as one block with BTC (correlations 0.79–0.92) and with tech stocks (0.39–0.67), while gold barely tracks BTC (0.09). Liquidity is soft: spot BTC ETFs lost $902M last week, stablecoin supply shrank 0.9% in 7 days and the US 10-year yield is near 5%. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin.",
+  "report_date": "2026-12-22",
+  "generated_at": "2026-12-22T07:08:40+01:00",
+  "summary": "Of the 12 markets, 11 in a downtrend, 1 mixed. Altcoins move with BTC (30-day correlations 0.79–0.92) and with the Nasdaq 100 (0.39–0.65); gold's correlation with BTC is 0.10. Liquidity is tight: the 10-year Treasury yield is above 5%, the dollar index is near 106 and futures price an ~80-85% chance of a January Fed hike, while spot bitcoin ETFs have seen about $1.7B of December outflows; holiday trading should thin liquidity from midweek [AP, Newsquawk, TFTC]. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec.",
   "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes."
  },
  "assets": [
@@ -10,375 +10,375 @@
    "asset": "BTC",
    "name": "Bitcoin",
    "group": "Crypto",
-   "as_of": "2026-12-20",
-   "price": 46443.0,
-   "chg_1d_pct": -1.35,
-   "chg_7d_pct": -2.43,
-   "chg_30d_pct": -21.22,
+   "as_of": "2026-12-21",
+   "price": 45048.0,
+   "chg_1d_pct": -3.0,
+   "chg_7d_pct": -1.51,
+   "chg_30d_pct": -25.19,
    "trend": "Downtrend",
-   "ema20": 49056.0,
-   "ema50": 57472.0,
-   "dist_ema50_pct": -19.19,
-   "rsi14": 36.5,
-   "atr_pct": 6.26,
+   "ema20": 48674.0,
+   "ema50": 56985.0,
+   "dist_ema50_pct": -20.95,
+   "rsi14": 33.8,
+   "atr_pct": 6.31,
    "p_up_1d": 52,
-   "range_1d_low": 45525.0,
-   "range_1d_high": 47178.0,
+   "range_1d_low": 44146.0,
+   "range_1d_high": 45760.0,
    "p_up_7d": 47,
-   "range_7d_low": 43749.0,
-   "range_7d_high": 48400.0,
+   "range_7d_low": 42434.0,
+   "range_7d_high": 46946.0,
    "horizon_days": 7,
-   "similar_days": 355,
+   "similar_days": 356,
    "base_up_7d": 49,
    "lean_7d": "No clear edge",
    "corr_btc_30d": 1.0,
    "beta_btc_30d": 1.0,
-   "corr_ndx_30d": 0.51,
+   "corr_ndx_30d": 0.5,
    "rel_vs_btc_7d_pct": null,
-   "funding_8h_pct": 0.0068,
-   "oi_usd": 2171366813.4041,
-   "oi_chg_7d_pct": -2.9,
-   "drivers": "US spot bitcoin ETFs lost $902M in the week to 18 Dec (Farside data via AltcoinBuzz). Bitcoin broke above $46.4k on Friday night as about $400M of shorts were liquidated, peaked near $47.4k, then slipped back below $46k on Sunday. A quantum-signature debate followed an OpenAI paper (joint OpenAI–Anthropic statement: 'not an immediate threat'). Fear & Greed index 13 (extreme fear).",
-   "analysis": "Bitcoin is in a downtrend: price is 19.2% below its 50-day average and the 20-day average is below the 50-day. It moved -2.4% over 7 days and -21.2% over 30 days (RSI 36). Its 30-day correlation with the Nasdaq 100 is 0.51, so tech stocks still matter. Funding is neutral at 0.0068% per 8h; open interest -2.9% in 7 days. In similar past conditions (355 days), it closed higher 7 days later 47% of the time (all days: 49%); typical 7-day range $43,749–$48,400. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "funding_8h_pct": 0.0033,
+   "oi_usd": 2145725220.5459,
+   "oi_chg_7d_pct": 0.5,
+   "drivers": "Fell about 2-3% on 21 Dec to near $45k after a weekend short squeeze above $47k faded; sentiment at Extreme Fear amid tighter global rates (ECB and BoJ hikes), a strong dollar and post-quantum security worries [Au79 Macro, CoinStats]. Spot BTC ETFs had about -$902M last week, with a small +$12.6M inflow on 18 Dec [SoSoValue/TFTC].",
+   "analysis": "Bitcoin is in a downtrend: price is 20.9% below its 50-day average and the 20-day average is below the 50-day. It moved -1.5% over 7 days and -25.2% over 30 days (RSI 34). Its 30-day correlation with the Nasdaq 100 is 0.50, so tech stocks still matter. Funding is neutral at 0.0033% per 8h; open interest +0.5% in 7 days. In similar past conditions (356 days), it closed higher 7 days later 47% of the time (all days: 49%); typical 7-day range $42,434–$46,946. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "ETH",
    "name": "Ethereum",
    "group": "Crypto",
-   "as_of": "2026-12-20",
-   "price": 1542.0,
-   "chg_1d_pct": -1.43,
-   "chg_7d_pct": 4.88,
-   "chg_30d_pct": -5.02,
+   "as_of": "2026-12-21",
+   "price": 1487.0,
+   "chg_1d_pct": -3.51,
+   "chg_7d_pct": 7.43,
+   "chg_30d_pct": -11.76,
    "trend": "Downtrend",
-   "ema20": 1513.0,
-   "ema50": 1717.0,
-   "dist_ema50_pct": -10.19,
-   "rsi14": 48.6,
-   "atr_pct": 6.58,
+   "ema20": 1511.0,
+   "ema50": 1708.0,
+   "dist_ema50_pct": -12.89,
+   "rsi14": 44.4,
+   "atr_pct": 6.74,
    "p_up_1d": 49,
-   "range_1d_low": 1501.0,
-   "range_1d_high": 1573.0,
+   "range_1d_low": 1448.0,
+   "range_1d_high": 1518.0,
    "p_up_7d": 57,
-   "range_7d_low": 1428.0,
-   "range_7d_high": 1628.0,
+   "range_7d_low": 1378.0,
+   "range_7d_high": 1574.0,
    "horizon_days": 7,
    "similar_days": 176,
-   "base_up_7d": 46,
+   "base_up_7d": 47,
    "lean_7d": "Leans up",
    "corr_btc_30d": 0.88,
-   "beta_btc_30d": 0.79,
-   "corr_ndx_30d": 0.62,
-   "rel_vs_btc_7d_pct": 7.31,
-   "funding_8h_pct": 0.0039,
-   "oi_usd": 1343102888.4153,
-   "oi_chg_7d_pct": 8.1,
-   "drivers": "Ether jumped about 10% on Saturday, mostly on short liquidations (headline: 85% of $160M liquidations were shorts). ETH/BTC is above every weekly close since January; ETH ETFs took in about $48M last week. Hegota upgrade spec freeze is targeted for 29 Dec.",
-   "analysis": "Ethereum is in a downtrend: price is 10.2% below its 50-day average and the 20-day average is below the 50-day. It moved +4.9% over 7 days and -5.0% over 30 days (RSI 49). It follows BTC closely (30-day correlation 0.88, beta 0.79: about 0.8% per 1% BTC move) and beat BTC by 7.3 points over 7 days. Funding is neutral at 0.0039% per 8h; open interest +8.1% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 46%); typical 7-day range $1,428–$1,628. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "beta_btc_30d": 0.78,
+   "corr_ndx_30d": 0.61,
+   "rel_vs_btc_7d_pct": 8.94,
+   "funding_8h_pct": 0.0061,
+   "oi_usd": 1239322533.2197,
+   "oi_chg_7d_pct": 1.9,
+   "drivers": "Slipped below $1,500 with the market; spot ETH ETFs took in about $34M on 18 Dec and roughly $48M for the week [Au79 Macro, CoinStats]. Bitmine's holdings reached about 6.1M ETH, ~5% of supply [Decrypt via Au79 Macro].",
+   "analysis": "Ethereum is in a downtrend: price is 12.9% below its 50-day average and the 20-day average is below the 50-day. It moved +7.4% over 7 days and -11.8% over 30 days (RSI 44). It follows BTC closely (30-day correlation 0.88, beta 0.78: about 0.8% per 1% BTC move) and beat BTC by 8.9 points over 7 days. Funding is neutral at 0.0061% per 8h; open interest +1.9% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,378–$1,574. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "SOL",
    "name": "Solana",
    "group": "Crypto",
-   "as_of": "2026-12-20",
-   "price": 59.5,
-   "chg_1d_pct": -1.33,
-   "chg_7d_pct": 3.53,
-   "chg_30d_pct": -13.62,
+   "as_of": "2026-12-21",
+   "price": 58.03,
+   "chg_1d_pct": -2.47,
+   "chg_7d_pct": 3.85,
+   "chg_30d_pct": -17.47,
    "trend": "Downtrend",
-   "ema20": 60.7,
-   "ema50": 70.63,
-   "dist_ema50_pct": -15.76,
-   "rsi14": 42.4,
-   "atr_pct": 6.78,
-   "p_up_1d": 47,
-   "range_1d_low": 57.77,
-   "range_1d_high": 61.08,
+   "ema20": 60.44,
+   "ema50": 70.14,
+   "dist_ema50_pct": -17.27,
+   "rsi14": 39.8,
+   "atr_pct": 6.85,
+   "p_up_1d": 46,
+   "range_1d_low": 56.34,
+   "range_1d_high": 59.57,
    "p_up_7d": 46,
-   "range_7d_low": 54.47,
-   "range_7d_high": 63.14,
+   "range_7d_low": 53.13,
+   "range_7d_high": 61.58,
    "horizon_days": 7,
    "similar_days": 167,
    "base_up_7d": 46,
    "lean_7d": "No clear edge",
    "corr_btc_30d": 0.86,
    "beta_btc_30d": 0.84,
-   "corr_ndx_30d": 0.58,
-   "rel_vs_btc_7d_pct": 5.97,
-   "funding_8h_pct": 0.0074,
-   "oi_usd": 193229348.127,
-   "oi_chg_7d_pct": 3.0,
-   "drivers": "No coin-specific price catalyst found; Solana's roadmap targets faster finality and quantum-safe asset security in February. Moving with BTC and the Saturday short squeeze.",
-   "analysis": "Solana is in a downtrend: price is 15.8% below its 50-day average and the 20-day average is below the 50-day. It moved +3.5% over 7 days and -13.6% over 30 days (RSI 42). It follows BTC closely (30-day correlation 0.86, beta 0.84: about 0.8% per 1% BTC move) and beat BTC by 6.0 points over 7 days. Funding is neutral at 0.0074% per 8h; open interest +3.0% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $54.47–$63.14. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "corr_ndx_30d": 0.57,
+   "rel_vs_btc_7d_pct": 5.36,
+   "funding_8h_pct": 0.01,
+   "oi_usd": 193552842.9817,
+   "oi_chg_7d_pct": 4.3,
+   "drivers": "Near $58; SOL Strategies sold 70,000 SOL to repay debt and Solana DEX volume fell about 40% in the week to 18 Dec [Au79 Macro].",
+   "analysis": "Solana is in a downtrend: price is 17.3% below its 50-day average and the 20-day average is below the 50-day. It moved +3.9% over 7 days and -17.5% over 30 days (RSI 40). It follows BTC closely (30-day correlation 0.86, beta 0.84: about 0.8% per 1% BTC move) and beat BTC by 5.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +4.3% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $53.13–$61.58. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "XRP",
    "name": "XRP",
    "group": "Crypto",
-   "as_of": "2026-12-20",
-   "price": 0.7783,
-   "chg_1d_pct": -1.93,
-   "chg_7d_pct": -0.95,
-   "chg_30d_pct": -14.54,
+   "as_of": "2026-12-21",
+   "price": 0.7544,
+   "chg_1d_pct": -3.07,
+   "chg_7d_pct": 1.13,
+   "chg_30d_pct": -19.06,
    "trend": "Downtrend",
-   "ema20": 0.8052,
-   "ema50": 0.9284,
-   "dist_ema50_pct": -16.17,
-   "rsi14": 39.4,
-   "atr_pct": 6.0,
-   "p_up_1d": 50,
-   "range_1d_low": 0.7579,
-   "range_1d_high": 0.7935,
-   "p_up_7d": 51,
-   "range_7d_low": 0.7179,
-   "range_7d_high": 0.8095,
+   "ema20": 0.8004,
+   "ema50": 0.9216,
+   "dist_ema50_pct": -18.14,
+   "rsi14": 36.1,
+   "atr_pct": 6.08,
+   "p_up_1d": 44,
+   "range_1d_low": 0.7345,
+   "range_1d_high": 0.7691,
+   "p_up_7d": 35,
+   "range_7d_low": 0.6959,
+   "range_7d_high": 0.7847,
    "horizon_days": 7,
-   "similar_days": 444,
-   "base_up_7d": 43,
-   "lean_7d": "No clear edge",
+   "similar_days": 173,
+   "base_up_7d": 44,
+   "lean_7d": "Leans down",
    "corr_btc_30d": 0.92,
    "beta_btc_30d": 0.77,
    "corr_ndx_30d": 0.39,
-   "rel_vs_btc_7d_pct": 1.48,
-   "funding_8h_pct": 0.0029,
-   "oi_usd": 76309122.7487,
-   "oi_chg_7d_pct": 8.4,
-   "drivers": "No clear price catalyst. Flare's Core Vault locked 20M XRP (about $15.6M) in escrow over the weekend.",
-   "analysis": "XRP is in a downtrend: price is 16.2% below its 50-day average and the 20-day average is below the 50-day. It moved -0.9% over 7 days and -14.5% over 30 days (RSI 39). It follows BTC closely (30-day correlation 0.92, beta 0.77: about 0.8% per 1% BTC move) and beat BTC by 1.5 points over 7 days. Funding is neutral at 0.0029% per 8h; open interest +8.4% in 7 days. In similar past conditions (444 days), it closed higher 7 days later 51% of the time (all days: 43%); typical 7-day range $0.7179–$0.8095. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "rel_vs_btc_7d_pct": 2.64,
+   "funding_8h_pct": 0.0049,
+   "oi_usd": 73105504.869,
+   "oi_chg_7d_pct": 12.7,
+   "drivers": "Near $0.76; spot XRP ETFs saw record December outflows of about $36M in 1-14 Dec [Au79 Macro].",
+   "analysis": "XRP is in a downtrend: price is 18.1% below its 50-day average and the 20-day average is below the 50-day. It moved +1.1% over 7 days and -19.1% over 30 days (RSI 36). It follows BTC closely (30-day correlation 0.92, beta 0.77: about 0.8% per 1% BTC move) and beat BTC by 2.6 points over 7 days. Funding is neutral at 0.0049% per 8h; open interest +12.7% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.6959–$0.7847. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "BNB",
    "name": "BNB",
    "group": "Crypto",
-   "as_of": "2026-12-20",
-   "price": 451.3,
-   "chg_1d_pct": -0.7,
-   "chg_7d_pct": 0.47,
-   "chg_30d_pct": -16.56,
+   "as_of": "2026-12-21",
+   "price": 441.4,
+   "chg_1d_pct": -2.19,
+   "chg_7d_pct": 1.43,
+   "chg_30d_pct": -19.54,
    "trend": "Downtrend",
-   "ema20": 467.43,
-   "ema50": 537.08,
-   "dist_ema50_pct": -15.97,
-   "rsi14": 37.4,
+   "ema20": 464.95,
+   "ema50": 533.33,
+   "dist_ema50_pct": -17.24,
+   "rsi14": 34.8,
    "atr_pct": 5.33,
    "p_up_1d": 52,
-   "range_1d_low": 442.89,
-   "range_1d_high": 457.98,
+   "range_1d_low": 433.09,
+   "range_1d_high": 447.93,
    "p_up_7d": 53,
-   "range_7d_low": 427.47,
-   "range_7d_high": 470.08,
+   "range_7d_low": 418.09,
+   "range_7d_high": 459.76,
    "horizon_days": 7,
    "similar_days": 115,
    "base_up_7d": 49,
    "lean_7d": "No clear edge",
    "corr_btc_30d": 0.91,
-   "beta_btc_30d": 0.86,
-   "corr_ndx_30d": 0.51,
-   "rel_vs_btc_7d_pct": 2.9,
-   "funding_8h_pct": 0.0061,
-   "oi_usd": 34719008.443,
-   "oi_chg_7d_pct": 30.6,
-   "drivers": "No clear price catalyst. A MYTH trading vault on BNB Chain lost $777k to a manipulation attack (a token exploit, not BNB itself). OKX open interest in BNB futures is up about 31% in 7 days: leverage is building.",
-   "analysis": "BNB is in a downtrend: price is 16.0% below its 50-day average and the 20-day average is below the 50-day. It moved +0.5% over 7 days and -16.6% over 30 days (RSI 37). It follows BTC closely (30-day correlation 0.91, beta 0.86: about 0.9% per 1% BTC move) and beat BTC by 2.9 points over 7 days. Funding is neutral at 0.0061% per 8h; open interest +30.6% in 7 days. In similar past conditions (115 days), it closed higher 7 days later 53% of the time (all days: 49%); typical 7-day range $427.47–$470.08. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "beta_btc_30d": 0.87,
+   "corr_ndx_30d": 0.5,
+   "rel_vs_btc_7d_pct": 2.94,
+   "funding_8h_pct": 0.0053,
+   "oi_usd": 34405196.9412,
+   "oi_chg_7d_pct": 30.9,
+   "drivers": "No clear catalyst.",
+   "analysis": "BNB is in a downtrend: price is 17.2% below its 50-day average and the 20-day average is below the 50-day. It moved +1.4% over 7 days and -19.5% over 30 days (RSI 35). It follows BTC closely (30-day correlation 0.91, beta 0.87: about 0.9% per 1% BTC move) and beat BTC by 2.9 points over 7 days. Funding is neutral at 0.0053% per 8h; open interest +30.9% in 7 days. In similar past conditions (115 days), it closed higher 7 days later 53% of the time (all days: 49%); typical 7-day range $418.09–$459.76. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "DOGE",
    "name": "Dogecoin",
    "group": "Crypto",
-   "as_of": "2026-12-20",
-   "price": 0.04884,
-   "chg_1d_pct": -2.61,
-   "chg_7d_pct": 1.98,
-   "chg_30d_pct": -10.2,
+   "as_of": "2026-12-21",
+   "price": 0.04777,
+   "chg_1d_pct": -2.19,
+   "chg_7d_pct": 4.3,
+   "chg_30d_pct": -13.62,
    "trend": "Downtrend",
-   "ema20": 0.0495,
-   "ema50": 0.05705,
-   "dist_ema50_pct": -14.39,
-   "rsi14": 44.2,
-   "atr_pct": 6.76,
+   "ema20": 0.04934,
+   "ema50": 0.05668,
+   "dist_ema50_pct": -15.72,
+   "rsi14": 41.9,
+   "atr_pct": 6.7,
    "p_up_1d": 39,
-   "range_1d_low": 0.04739,
-   "range_1d_high": 0.04984,
+   "range_1d_low": 0.04635,
+   "range_1d_high": 0.04875,
    "p_up_7d": 43,
-   "range_7d_low": 0.04442,
-   "range_7d_high": 0.05134,
+   "range_7d_low": 0.04345,
+   "range_7d_high": 0.05021,
    "horizon_days": 7,
    "similar_days": 182,
    "base_up_7d": 42,
    "lean_7d": "Leans down",
    "corr_btc_30d": 0.86,
    "beta_btc_30d": 0.89,
-   "corr_ndx_30d": 0.59,
-   "rel_vs_btc_7d_pct": 4.42,
-   "funding_8h_pct": 0.0099,
-   "oi_usd": 56019887.2372,
-   "oi_chg_7d_pct": 7.6,
-   "drivers": "No clear catalyst; moving with BTC.",
-   "analysis": "Dogecoin is in a downtrend: price is 14.4% below its 50-day average and the 20-day average is below the 50-day. It moved +2.0% over 7 days and -10.2% over 30 days (RSI 44). It follows BTC closely (30-day correlation 0.86, beta 0.89: about 0.9% per 1% BTC move) and beat BTC by 4.4 points over 7 days. Funding is neutral at 0.0099% per 8h; open interest +7.6% in 7 days. In similar past conditions (182 days), it closed higher 7 days later 43% of the time (all days: 42%); typical 7-day range $0.0444–$0.0513. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "corr_ndx_30d": 0.58,
+   "rel_vs_btc_7d_pct": 5.82,
+   "funding_8h_pct": 0.0029,
+   "oi_usd": 54374488.1983,
+   "oi_chg_7d_pct": 8.0,
+   "drivers": "No clear catalyst.",
+   "analysis": "Dogecoin is in a downtrend: price is 15.7% below its 50-day average and the 20-day average is below the 50-day. It moved +4.3% over 7 days and -13.6% over 30 days (RSI 42). It follows BTC closely (30-day correlation 0.86, beta 0.89: about 0.9% per 1% BTC move) and beat BTC by 5.8 points over 7 days. Funding is neutral at 0.0029% per 8h; open interest +8.0% in 7 days. In similar past conditions (182 days), it closed higher 7 days later 43% of the time (all days: 42%); typical 7-day range $0.0435–$0.0502. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "ADA",
    "name": "Cardano",
    "group": "Crypto",
-   "as_of": "2026-12-20",
-   "price": 0.1325,
-   "chg_1d_pct": -0.82,
-   "chg_7d_pct": 7.11,
-   "chg_30d_pct": -7.41,
+   "as_of": "2026-12-21",
+   "price": 0.1261,
+   "chg_1d_pct": -4.83,
+   "chg_7d_pct": 7.14,
+   "chg_30d_pct": -12.67,
    "trend": "Downtrend",
-   "ema20": 0.1312,
-   "ema50": 0.1497,
-   "dist_ema50_pct": -11.48,
-   "rsi14": 46.9,
-   "atr_pct": 6.18,
+   "ema20": 0.1308,
+   "ema50": 0.1488,
+   "dist_ema50_pct": -15.23,
+   "rsi14": 40.9,
+   "atr_pct": 6.52,
    "p_up_1d": 40,
-   "range_1d_low": 0.1281,
-   "range_1d_high": 0.1364,
+   "range_1d_low": 0.1219,
+   "range_1d_high": 0.1298,
    "p_up_7d": 32,
-   "range_7d_low": 0.1192,
-   "range_7d_high": 0.1427,
+   "range_7d_low": 0.1134,
+   "range_7d_high": 0.1358,
    "horizon_days": 7,
    "similar_days": 195,
    "base_up_7d": 41,
    "lean_7d": "Leans down",
    "corr_btc_30d": 0.79,
-   "beta_btc_30d": 0.65,
-   "corr_ndx_30d": 0.57,
-   "rel_vs_btc_7d_pct": 9.55,
-   "funding_8h_pct": 0.01,
-   "oi_usd": 24596300.362,
-   "oi_chg_7d_pct": 11.4,
-   "drivers": "No clear catalyst; rose with the Saturday altcoin squeeze.",
-   "analysis": "Cardano is in a downtrend: price is 11.5% below its 50-day average and the 20-day average is below the 50-day. It moved +7.1% over 7 days and -7.4% over 30 days (RSI 47). It follows BTC closely (30-day correlation 0.79, beta 0.65: about 0.7% per 1% BTC move) and beat BTC by 9.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +11.4% in 7 days. In similar past conditions (195 days), it closed higher 7 days later 32% of the time (all days: 41%); typical 7-day range $0.1192–$0.1427. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "beta_btc_30d": 0.67,
+   "corr_ndx_30d": 0.56,
+   "rel_vs_btc_7d_pct": 8.65,
+   "funding_8h_pct": -0.0032,
+   "oi_usd": 23559092.914,
+   "oi_chg_7d_pct": 2.9,
+   "drivers": "No clear catalyst.",
+   "analysis": "Cardano is in a downtrend: price is 15.2% below its 50-day average and the 20-day average is below the 50-day. It moved +7.1% over 7 days and -12.7% over 30 days (RSI 41). It follows BTC closely (30-day correlation 0.79, beta 0.67: about 0.7% per 1% BTC move) and beat BTC by 8.7 points over 7 days. Funding is slightly negative (shorts pay) at -0.0032% per 8h; open interest +2.9% in 7 days. In similar past conditions (195 days), it closed higher 7 days later 32% of the time (all days: 41%); typical 7-day range $0.1134–$0.1358. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "LINK",
    "name": "Chainlink",
    "group": "Crypto",
-   "as_of": "2026-12-20",
-   "price": 7.863,
-   "chg_1d_pct": -0.57,
-   "chg_7d_pct": 9.06,
-   "chg_30d_pct": -7.98,
+   "as_of": "2026-12-21",
+   "price": 7.697,
+   "chg_1d_pct": -2.11,
+   "chg_7d_pct": 11.7,
+   "chg_30d_pct": -10.62,
    "trend": "Downtrend",
-   "ema20": 7.7517,
-   "ema50": 8.7735,
-   "dist_ema50_pct": -10.38,
-   "rsi14": 47.7,
-   "atr_pct": 6.28,
-   "p_up_1d": 48,
-   "range_1d_low": 7.6266,
-   "range_1d_high": 8.0622,
+   "ema20": 7.7465,
+   "ema50": 8.7313,
+   "dist_ema50_pct": -11.85,
+   "rsi14": 45.1,
+   "atr_pct": 6.25,
+   "p_up_1d": 47,
+   "range_1d_low": 7.4655,
+   "range_1d_high": 7.892,
    "p_up_7d": 41,
-   "range_7d_low": 7.2227,
-   "range_7d_high": 8.4745,
+   "range_7d_low": 7.0702,
+   "range_7d_high": 8.2992,
    "horizon_days": 7,
    "similar_days": 177,
    "base_up_7d": 44,
    "lean_7d": "Leans down",
    "corr_btc_30d": 0.8,
-   "beta_btc_30d": 0.66,
-   "corr_ndx_30d": 0.66,
-   "rel_vs_btc_7d_pct": 11.49,
-   "funding_8h_pct": 0.01,
-   "oi_usd": 21204991.6046,
-   "oi_chg_7d_pct": 8.2,
-   "drivers": "No clear catalyst; rose with the Saturday altcoin squeeze.",
-   "analysis": "Chainlink is in a downtrend: price is 10.4% below its 50-day average and the 20-day average is below the 50-day. It moved +9.1% over 7 days and -8.0% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.80, beta 0.66: about 0.7% per 1% BTC move) and beat BTC by 11.5 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +8.2% in 7 days. In similar past conditions (177 days), it closed higher 7 days later 41% of the time (all days: 44%); typical 7-day range $7.22–$8.47. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "beta_btc_30d": 0.67,
+   "corr_ndx_30d": 0.65,
+   "rel_vs_btc_7d_pct": 13.21,
+   "funding_8h_pct": 0.0045,
+   "oi_usd": 20707861.8855,
+   "oi_chg_7d_pct": 9.0,
+   "drivers": "Near $7.70 after touching $8.08 on 19 Dec; no coin-specific catalyst found [Au79 Macro].",
+   "analysis": "Chainlink is in a downtrend: price is 11.8% below its 50-day average and the 20-day average is below the 50-day. It moved +11.7% over 7 days and -10.6% over 30 days (RSI 45). It follows BTC closely (30-day correlation 0.80, beta 0.67: about 0.7% per 1% BTC move) and beat BTC by 13.2 points over 7 days. Funding is neutral at 0.0045% per 8h; open interest +9.0% in 7 days. In similar past conditions (177 days), it closed higher 7 days later 41% of the time (all days: 44%); typical 7-day range $7.07–$8.30. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "AVAX",
    "name": "Avalanche",
    "group": "Crypto",
-   "as_of": "2026-12-20",
-   "price": 5.982,
-   "chg_1d_pct": -2.65,
-   "chg_7d_pct": 4.05,
-   "chg_30d_pct": -8.27,
+   "as_of": "2026-12-21",
+   "price": 5.734,
+   "chg_1d_pct": -4.15,
+   "chg_7d_pct": 3.04,
+   "chg_30d_pct": -12.91,
    "trend": "Downtrend",
-   "ema20": 5.9846,
-   "ema50": 6.7276,
-   "dist_ema50_pct": -11.08,
-   "rsi14": 46.0,
-   "atr_pct": 5.91,
+   "ema20": 5.9607,
+   "ema50": 6.6886,
+   "dist_ema50_pct": -14.27,
+   "rsi14": 41.1,
+   "atr_pct": 6.1,
    "p_up_1d": 44,
-   "range_1d_low": 5.7988,
-   "range_1d_high": 6.135,
+   "range_1d_low": 5.5555,
+   "range_1d_high": 5.8806,
    "p_up_7d": 42,
-   "range_7d_low": 5.4564,
-   "range_7d_high": 6.3041,
+   "range_7d_low": 5.2302,
+   "range_7d_high": 6.0427,
    "horizon_days": 7,
    "similar_days": 202,
    "base_up_7d": 44,
    "lean_7d": "Leans down",
    "corr_btc_30d": 0.8,
-   "beta_btc_30d": 0.62,
-   "corr_ndx_30d": 0.67,
-   "rel_vs_btc_7d_pct": 6.49,
-   "funding_8h_pct": -0.0017,
-   "oi_usd": 9172825.538,
-   "oi_chg_7d_pct": 7.4,
-   "drivers": "No clear catalyst; moving with BTC and tech stocks.",
-   "analysis": "Avalanche is in a downtrend: price is 11.1% below its 50-day average and the 20-day average is below the 50-day. It moved +4.0% over 7 days and -8.3% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.80, beta 0.62: about 0.6% per 1% BTC move) and beat BTC by 6.5 points over 7 days. Funding is slightly negative (shorts pay) at -0.0017% per 8h; open interest +7.4% in 7 days. In similar past conditions (202 days), it closed higher 7 days later 42% of the time (all days: 44%); typical 7-day range $5.46–$6.30. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "beta_btc_30d": 0.63,
+   "corr_ndx_30d": 0.65,
+   "rel_vs_btc_7d_pct": 4.55,
+   "funding_8h_pct": -0.0026,
+   "oi_usd": 8800299.5154,
+   "oi_chg_7d_pct": 6.7,
+   "drivers": "Near $5.76; no coin-specific catalyst found beyond the broad crypto sell-off [Au79 Macro].",
+   "analysis": "Avalanche is in a downtrend: price is 14.3% below its 50-day average and the 20-day average is below the 50-day. It moved +3.0% over 7 days and -12.9% over 30 days (RSI 41). It follows BTC closely (30-day correlation 0.80, beta 0.63: about 0.6% per 1% BTC move) and beat BTC by 4.5 points over 7 days. Funding is slightly negative (shorts pay) at -0.0026% per 8h; open interest +6.7% in 7 days. In similar past conditions (202 days), it closed higher 7 days later 42% of the time (all days: 44%); typical 7-day range $5.23–$6.04. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "GOLD",
    "name": "Gold (PAXG)",
    "group": "Gold",
-   "as_of": "2026-12-20",
-   "price": 3652.9,
-   "chg_1d_pct": 0.44,
-   "chg_7d_pct": -1.68,
-   "chg_30d_pct": 3.2,
+   "as_of": "2026-12-21",
+   "price": 3607.2,
+   "chg_1d_pct": -1.25,
+   "chg_7d_pct": -1.07,
+   "chg_30d_pct": 1.47,
    "trend": "Downtrend",
-   "ema20": 3683.5,
-   "ema50": 3772.0,
-   "dist_ema50_pct": -3.16,
-   "rsi14": 45.3,
-   "atr_pct": 1.99,
+   "ema20": 3676.2,
+   "ema50": 3765.6,
+   "dist_ema50_pct": -4.21,
+   "rsi14": 41.4,
+   "atr_pct": 2.02,
    "p_up_1d": 48,
-   "range_1d_low": 3609.4,
-   "range_1d_high": 3698.5,
-   "p_up_7d": 56,
-   "range_7d_low": 3518.9,
-   "range_7d_high": 3772.6,
+   "range_1d_low": 3563.6,
+   "range_1d_high": 3652.2,
+   "p_up_7d": 55,
+   "range_7d_low": 3474.9,
+   "range_7d_high": 3725.3,
    "horizon_days": 7,
-   "similar_days": 235,
+   "similar_days": 236,
    "base_up_7d": 57,
    "lean_7d": "Leans up",
-   "corr_btc_30d": 0.09,
+   "corr_btc_30d": 0.1,
    "beta_btc_30d": 0.03,
    "corr_ndx_30d": 0.5,
    "rel_vs_btc_7d_pct": null,
    "funding_8h_pct": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Gold fell about 2% on Friday morning (Schwab: $3,656.90, −2.08%) as the US 10-year yield held near 5% and the dollar stayed firm, after the BoJ and ECB rate hikes.",
-   "analysis": "Gold (PAXG) is in a downtrend: price is 3.2% below its 50-day average and the 20-day average is below the 50-day. It moved -1.7% over 7 days and +3.2% over 30 days (RSI 45). It barely moves with BTC (30-day correlation 0.09), so it diversifies a crypto book. In similar past conditions (235 days), it closed higher 7 days later 56% of the time (all days: 57%); typical 7-day range $3,518.9–$3,772.6. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "drivers": "Fell about 1.2% on 21 Dec to near $3,635 after a second weekly loss, pressured by ~85% odds of a January Fed hike, the dollar near a 21-month high and ECB/BoJ tightening [FinanceFeeds, Vistap].",
+   "analysis": "Gold (PAXG) is in a downtrend: price is 4.2% below its 50-day average and the 20-day average is below the 50-day. It moved -1.1% over 7 days and +1.5% over 30 days (RSI 41). It barely moves with BTC (30-day correlation 0.10), so it diversifies a crypto book. In similar past conditions (236 days), it closed higher 7 days later 55% of the time (all days: 57%); typical 7-day range $3,474.9–$3,725.3. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "SPX",
    "name": "S&P 500",
    "group": "Stock index",
-   "as_of": "2026-12-18",
-   "price": 7301.3,
-   "chg_1d_pct": 1.46,
-   "chg_7d_pct": 3.33,
-   "chg_30d_pct": -0.3,
+   "as_of": "2026-12-21",
+   "price": 7349.2,
+   "chg_1d_pct": 0.66,
+   "chg_7d_pct": 5.22,
+   "chg_30d_pct": 2.42,
    "trend": "Downtrend",
-   "ema20": 7210.2,
-   "ema50": 7364.5,
-   "dist_ema50_pct": -0.86,
-   "rsi14": 52.0,
-   "atr_pct": 1.85,
+   "ema20": 7223.5,
+   "ema50": 7363.9,
+   "dist_ema50_pct": -0.2,
+   "rsi14": 53.9,
+   "atr_pct": 1.77,
    "p_up_1d": 54,
-   "range_1d_low": 7249.7,
-   "range_1d_high": 7359.6,
+   "range_1d_low": 7297.2,
+   "range_1d_high": 7407.8,
    "p_up_7d": 48,
-   "range_7d_low": 7172.4,
-   "range_7d_high": 7441.9,
+   "range_7d_low": 7219.8,
+   "range_7d_high": 7492.4,
    "horizon_days": 5,
-   "similar_days": 98,
+   "similar_days": 99,
    "base_up_7d": 58,
    "lean_7d": "No clear edge",
    "corr_btc_30d": 0.5,
@@ -388,53 +388,46 @@
    "funding_8h_pct": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Thursday's chip-led surge (+3.19%) was followed by a calmer Friday; Micron beat narrowly but fell about 5% early Friday. The Nasdaq-100 and S&P 500 rebalances take effect today. US PCE inflation, Q3 GDP and durable goods are due Wed 23 Dec 14:30 CET; early close Thu 24 Dec, closed Fri 25 Dec.",
-   "analysis": "S&P 500 is in a downtrend: price is 0.9% below its 50-day average and the 20-day average is below the 50-day. It moved +3.3% over 5 trading days and -0.3% over 30 days (RSI 52). Its 30-day correlation with BTC is 0.50. In similar past conditions (98 days), it closed higher 5 trading days later 48% of the time (all days: 58%); typical 5-session range 7,172.4–7,441.9. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "drivers": "Rose 0.66% to 7,349 on 21 Dec, a fourth straight gain, as AI stocks rebounded (Broadcom +2.4%) and GM jumped 7.4%, despite the 10-year yield closing at 5.01% [AP].",
+   "analysis": "S&P 500 is in a downtrend: price is 0.2% below its 50-day average and the 20-day average is below the 50-day. It moved +5.2% over 5 trading days and +2.4% over 30 days (RSI 54). Its 30-day correlation with BTC is 0.50. In similar past conditions (99 days), it closed higher 5 trading days later 48% of the time (all days: 58%); typical 5-session range 7,219.8–7,492.4. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   },
   {
    "asset": "NDX",
    "name": "Nasdaq 100",
    "group": "Stock index",
-   "as_of": "2026-12-18",
-   "price": 27826.8,
-   "chg_1d_pct": 1.53,
-   "chg_7d_pct": 5.75,
-   "chg_30d_pct": 2.62,
+   "as_of": "2026-12-21",
+   "price": 27897.9,
+   "chg_1d_pct": 0.26,
+   "chg_7d_pct": 7.5,
+   "chg_30d_pct": 5.21,
    "trend": "Mixed",
-   "ema20": 26871.4,
-   "ema50": 27615.4,
-   "dist_ema50_pct": 0.77,
-   "rsi14": 56.0,
-   "atr_pct": 2.6,
+   "ema20": 26969.2,
+   "ema50": 27626.5,
+   "dist_ema50_pct": 0.98,
+   "rsi14": 56.5,
+   "atr_pct": 2.5,
    "p_up_1d": 53,
-   "range_1d_low": 27448.5,
-   "range_1d_high": 28189.6,
+   "range_1d_low": 27518.7,
+   "range_1d_high": 28258.1,
    "p_up_7d": 58,
-   "range_7d_low": 27112.3,
-   "range_7d_high": 28748.9,
+   "range_7d_low": 27189.9,
+   "range_7d_high": 28860.2,
    "horizon_days": 5,
-   "similar_days": 574,
+   "similar_days": 572,
    "base_up_7d": 57,
    "lean_7d": "Leans up",
-   "corr_btc_30d": 0.51,
-   "beta_btc_30d": 0.3,
+   "corr_btc_30d": 0.5,
+   "beta_btc_30d": 0.29,
    "corr_ndx_30d": 1.0,
    "rel_vs_btc_7d_pct": null,
    "funding_8h_pct": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Anthropic joins the Nasdaq-100 in today's annual reconstitution (CoreWeave is removed). Micron beat narrowly but fell about 5% early Friday. US PCE inflation and Q3 GDP Wed 23 Dec 14:30 CET; early close Thu 24 Dec, closed Fri 25 Dec.",
-   "analysis": "Nasdaq 100 is mixed: price is +0.8% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +5.8% over 5 trading days and +2.6% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.51. In similar past conditions (574 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,112.3–28,748.9. Biggest event this week: US PCE inflation, final Q3 GDP and durable goods on Wed 23 Dec at 14:30 CET; Christmas holiday liquidity is thin."
+   "drivers": "Nasdaq Composite +0.5% on 21 Dec; Nvidia swung before closing +0.2% amid congressional scrutiny of chip exports to China, and Anthropic fell 4.2% on its first day in the Nasdaq 100 [AP].",
+   "analysis": "Nasdaq 100 is mixed: price is +1.0% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +7.5% over 5 trading days and +5.2% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.50. In similar past conditions (572 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,189.9–28,860.2. Biggest event: US November PCE inflation and Q3 GDP (final) on Wed 23 Dec at 14:30 CET; US markets close early Thu 24 Dec (19:00 CET) and are shut on 25 Dec."
   }
  ],
  "prices": [
-  {
-   "asset": "BTC",
-   "date": "2026-08-23",
-   "close": 77734.0,
-   "ema20": 68498.0,
-   "ema50": 66350.0
-  },
   {
    "asset": "BTC",
    "date": "2026-08-24",
@@ -1269,11 +1262,11 @@
    "ema50": 57472.0
   },
   {
-   "asset": "ETH",
-   "date": "2026-08-23",
-   "close": 2463.0,
-   "ema20": 2093.0,
-   "ema50": 1967.0
+   "asset": "BTC",
+   "date": "2026-12-21",
+   "close": 45048.0,
+   "ema20": 48674.0,
+   "ema50": 56985.0
   },
   {
    "asset": "ETH",
@@ -2109,11 +2102,11 @@
    "ema50": 1717.0
   },
   {
-   "asset": "SOL",
-   "date": "2026-08-23",
-   "close": 95.43,
-   "ema20": 81.81,
-   "ema50": 78.44
+   "asset": "ETH",
+   "date": "2026-12-21",
+   "close": 1487.0,
+   "ema20": 1511.0,
+   "ema50": 1708.0
   },
   {
    "asset": "SOL",
@@ -2949,11 +2942,11 @@
    "ema50": 70.63
   },
   {
-   "asset": "XRP",
-   "date": "2026-08-23",
-   "close": 1.5204,
-   "ema20": 1.1685,
-   "ema50": 1.1281
+   "asset": "SOL",
+   "date": "2026-12-21",
+   "close": 58.03,
+   "ema20": 60.44,
+   "ema50": 70.14
   },
   {
    "asset": "XRP",
@@ -3789,11 +3782,11 @@
    "ema50": 0.9284
   },
   {
-   "asset": "BNB",
-   "date": "2026-08-23",
-   "close": 702.37,
-   "ema20": 629.39,
-   "ema50": 607.13
+   "asset": "XRP",
+   "date": "2026-12-21",
+   "close": 0.7544,
+   "ema20": 0.8004,
+   "ema50": 0.9216
   },
   {
    "asset": "BNB",
@@ -4629,11 +4622,11 @@
    "ema50": 537.08
   },
   {
-   "asset": "DOGE",
-   "date": "2026-08-23",
-   "close": 0.09342,
-   "ema20": 0.07708,
-   "ema50": 0.0758
+   "asset": "BNB",
+   "date": "2026-12-21",
+   "close": 441.4,
+   "ema20": 464.95,
+   "ema50": 533.33
   },
   {
    "asset": "DOGE",
@@ -5469,11 +5462,11 @@
    "ema50": 0.05705
   },
   {
-   "asset": "ADA",
-   "date": "2026-08-23",
-   "close": 0.227,
-   "ema20": 0.1944,
-   "ema50": 0.1859
+   "asset": "DOGE",
+   "date": "2026-12-21",
+   "close": 0.04777,
+   "ema20": 0.04934,
+   "ema50": 0.05668
   },
   {
    "asset": "ADA",
@@ -6309,11 +6302,11 @@
    "ema50": 0.1497
   },
   {
-   "asset": "LINK",
-   "date": "2026-08-23",
-   "close": 11.54,
-   "ema20": 9.797,
-   "ema50": 9.0173
+   "asset": "ADA",
+   "date": "2026-12-21",
+   "close": 0.1261,
+   "ema20": 0.1308,
+   "ema50": 0.1488
   },
   {
    "asset": "LINK",
@@ -7149,11 +7142,11 @@
    "ema50": 8.7735
   },
   {
-   "asset": "AVAX",
-   "date": "2026-08-23",
-   "close": 7.609,
-   "ema20": 6.8242,
-   "ema50": 6.7627
+   "asset": "LINK",
+   "date": "2026-12-21",
+   "close": 7.697,
+   "ema20": 7.7465,
+   "ema50": 8.7313
   },
   {
    "asset": "AVAX",
@@ -7989,11 +7982,11 @@
    "ema50": 6.7276
   },
   {
-   "asset": "GOLD",
-   "date": "2026-08-23",
-   "close": 4615.4,
-   "ema20": 4400.1,
-   "ema50": 4286.8
+   "asset": "AVAX",
+   "date": "2026-12-21",
+   "close": 5.734,
+   "ema20": 5.9607,
+   "ema50": 6.6886
   },
   {
    "asset": "GOLD",
@@ -8829,11 +8822,11 @@
    "ema50": 3772.0
   },
   {
-   "asset": "SPX",
-   "date": "2026-07-01",
-   "close": 7483.2,
-   "ema20": 7433.9,
-   "ema50": 7337.3
+   "asset": "GOLD",
+   "date": "2026-12-21",
+   "close": 3607.2,
+   "ema20": 3676.2,
+   "ema50": 3765.6
   },
   {
    "asset": "SPX",
@@ -9669,11 +9662,11 @@
    "ema50": 7364.5
   },
   {
-   "asset": "NDX",
-   "date": "2026-07-01",
-   "close": 29809.1,
-   "ema20": 29663.1,
-   "ema50": 28860.5
+   "asset": "SPX",
+   "date": "2026-12-21",
+   "close": 7349.2,
+   "ema20": 7223.5,
+   "ema50": 7363.9
   },
   {
    "asset": "NDX",
@@ -10507,6 +10500,13 @@
    "close": 27826.8,
    "ema20": 26871.4,
    "ema50": 27615.4
+  },
+  {
+   "asset": "NDX",
+   "date": "2026-12-21",
+   "close": 27897.9,
+   "ema20": 26969.2,
+   "ema50": 27626.5
   }
  ],
  "correlations": [
@@ -10558,7 +10558,7 @@
   {
    "a": "BTC",
    "b": "GOLD",
-   "corr": 0.09
+   "corr": 0.1
   },
   {
    "a": "BTC",
@@ -10568,7 +10568,7 @@
   {
    "a": "BTC",
    "b": "NDX",
-   "corr": 0.51
+   "corr": 0.5
   },
   {
    "a": "ETH",
@@ -10598,7 +10598,7 @@
   {
    "a": "ETH",
    "b": "DOGE",
-   "corr": 0.9
+   "corr": 0.91
   },
   {
    "a": "ETH",
@@ -10608,27 +10608,27 @@
   {
    "a": "ETH",
    "b": "LINK",
-   "corr": 0.88
+   "corr": 0.89
   },
   {
    "a": "ETH",
    "b": "AVAX",
-   "corr": 0.84
+   "corr": 0.85
   },
   {
    "a": "ETH",
    "b": "GOLD",
-   "corr": 0.16
+   "corr": 0.18
   },
   {
    "a": "ETH",
    "b": "SPX",
-   "corr": 0.59
+   "corr": 0.58
   },
   {
    "a": "ETH",
    "b": "NDX",
-   "corr": 0.62
+   "corr": 0.61
   },
   {
    "a": "SOL",
@@ -10648,7 +10648,7 @@
   {
    "a": "SOL",
    "b": "XRP",
-   "corr": 0.88
+   "corr": 0.87
   },
   {
    "a": "SOL",
@@ -10663,7 +10663,7 @@
   {
    "a": "SOL",
    "b": "ADA",
-   "corr": 0.92
+   "corr": 0.91
   },
   {
    "a": "SOL",
@@ -10678,7 +10678,7 @@
   {
    "a": "SOL",
    "b": "GOLD",
-   "corr": 0.18
+   "corr": 0.19
   },
   {
    "a": "SOL",
@@ -10688,7 +10688,7 @@
   {
    "a": "SOL",
    "b": "NDX",
-   "corr": 0.58
+   "corr": 0.57
   },
   {
    "a": "XRP",
@@ -10703,7 +10703,7 @@
   {
    "a": "XRP",
    "b": "SOL",
-   "corr": 0.88
+   "corr": 0.87
   },
   {
    "a": "XRP",
@@ -10733,12 +10733,12 @@
   {
    "a": "XRP",
    "b": "AVAX",
-   "corr": 0.83
+   "corr": 0.84
   },
   {
    "a": "XRP",
    "b": "GOLD",
-   "corr": 0.04
+   "corr": 0.06
   },
   {
    "a": "XRP",
@@ -10783,7 +10783,7 @@
   {
    "a": "BNB",
    "b": "ADA",
-   "corr": 0.88
+   "corr": 0.87
   },
   {
    "a": "BNB",
@@ -10793,12 +10793,12 @@
   {
    "a": "BNB",
    "b": "AVAX",
-   "corr": 0.88
+   "corr": 0.87
   },
   {
    "a": "BNB",
    "b": "GOLD",
-   "corr": 0.01
+   "corr": 0.02
   },
   {
    "a": "BNB",
@@ -10808,7 +10808,7 @@
   {
    "a": "BNB",
    "b": "NDX",
-   "corr": 0.51
+   "corr": 0.5
   },
   {
    "a": "DOGE",
@@ -10818,7 +10818,7 @@
   {
    "a": "DOGE",
    "b": "ETH",
-   "corr": 0.9
+   "corr": 0.91
   },
   {
    "a": "DOGE",
@@ -10843,7 +10843,7 @@
   {
    "a": "DOGE",
    "b": "ADA",
-   "corr": 0.89
+   "corr": 0.88
   },
   {
    "a": "DOGE",
@@ -10858,7 +10858,7 @@
   {
    "a": "DOGE",
    "b": "GOLD",
-   "corr": 0.1
+   "corr": 0.11
   },
   {
    "a": "DOGE",
@@ -10868,7 +10868,7 @@
   {
    "a": "DOGE",
    "b": "NDX",
-   "corr": 0.59
+   "corr": 0.58
   },
   {
    "a": "ADA",
@@ -10883,7 +10883,7 @@
   {
    "a": "ADA",
    "b": "SOL",
-   "corr": 0.92
+   "corr": 0.91
   },
   {
    "a": "ADA",
@@ -10893,12 +10893,12 @@
   {
    "a": "ADA",
    "b": "BNB",
-   "corr": 0.88
+   "corr": 0.87
   },
   {
    "a": "ADA",
    "b": "DOGE",
-   "corr": 0.89
+   "corr": 0.88
   },
   {
    "a": "ADA",
@@ -10918,17 +10918,17 @@
   {
    "a": "ADA",
    "b": "GOLD",
-   "corr": 0.15
+   "corr": 0.18
   },
   {
    "a": "ADA",
    "b": "SPX",
-   "corr": 0.52
+   "corr": 0.51
   },
   {
    "a": "ADA",
    "b": "NDX",
-   "corr": 0.57
+   "corr": 0.56
   },
   {
    "a": "LINK",
@@ -10938,7 +10938,7 @@
   {
    "a": "LINK",
    "b": "ETH",
-   "corr": 0.88
+   "corr": 0.89
   },
   {
    "a": "LINK",
@@ -10978,17 +10978,17 @@
   {
    "a": "LINK",
    "b": "GOLD",
-   "corr": 0.24
+   "corr": 0.25
   },
   {
    "a": "LINK",
    "b": "SPX",
-   "corr": 0.64
+   "corr": 0.63
   },
   {
    "a": "LINK",
    "b": "NDX",
-   "corr": 0.66
+   "corr": 0.65
   },
   {
    "a": "AVAX",
@@ -10998,7 +10998,7 @@
   {
    "a": "AVAX",
    "b": "ETH",
-   "corr": 0.84
+   "corr": 0.85
   },
   {
    "a": "AVAX",
@@ -11008,12 +11008,12 @@
   {
    "a": "AVAX",
    "b": "XRP",
-   "corr": 0.83
+   "corr": 0.84
   },
   {
    "a": "AVAX",
    "b": "BNB",
-   "corr": 0.88
+   "corr": 0.87
   },
   {
    "a": "AVAX",
@@ -11038,62 +11038,62 @@
   {
    "a": "AVAX",
    "b": "GOLD",
-   "corr": 0.07
+   "corr": 0.1
   },
   {
    "a": "AVAX",
    "b": "SPX",
-   "corr": 0.63
+   "corr": 0.6
   },
   {
    "a": "AVAX",
    "b": "NDX",
-   "corr": 0.67
+   "corr": 0.65
   },
   {
    "a": "GOLD",
    "b": "BTC",
-   "corr": 0.09
-  },
-  {
-   "a": "GOLD",
-   "b": "ETH",
-   "corr": 0.16
-  },
-  {
-   "a": "GOLD",
-   "b": "SOL",
-   "corr": 0.18
-  },
-  {
-   "a": "GOLD",
-   "b": "XRP",
-   "corr": 0.04
-  },
-  {
-   "a": "GOLD",
-   "b": "BNB",
-   "corr": 0.01
-  },
-  {
-   "a": "GOLD",
-   "b": "DOGE",
    "corr": 0.1
   },
   {
    "a": "GOLD",
+   "b": "ETH",
+   "corr": 0.18
+  },
+  {
+   "a": "GOLD",
+   "b": "SOL",
+   "corr": 0.19
+  },
+  {
+   "a": "GOLD",
+   "b": "XRP",
+   "corr": 0.06
+  },
+  {
+   "a": "GOLD",
+   "b": "BNB",
+   "corr": 0.02
+  },
+  {
+   "a": "GOLD",
+   "b": "DOGE",
+   "corr": 0.11
+  },
+  {
+   "a": "GOLD",
    "b": "ADA",
-   "corr": 0.15
+   "corr": 0.18
   },
   {
    "a": "GOLD",
    "b": "LINK",
-   "corr": 0.24
+   "corr": 0.25
   },
   {
    "a": "GOLD",
    "b": "AVAX",
-   "corr": 0.07
+   "corr": 0.1
   },
   {
    "a": "GOLD",
@@ -11118,7 +11118,7 @@
   {
    "a": "SPX",
    "b": "ETH",
-   "corr": 0.59
+   "corr": 0.58
   },
   {
    "a": "SPX",
@@ -11143,17 +11143,17 @@
   {
    "a": "SPX",
    "b": "ADA",
-   "corr": 0.52
+   "corr": 0.51
   },
   {
    "a": "SPX",
    "b": "LINK",
-   "corr": 0.64
+   "corr": 0.63
   },
   {
    "a": "SPX",
    "b": "AVAX",
-   "corr": 0.63
+   "corr": 0.6
   },
   {
    "a": "SPX",
@@ -11173,17 +11173,17 @@
   {
    "a": "NDX",
    "b": "BTC",
-   "corr": 0.51
+   "corr": 0.5
   },
   {
    "a": "NDX",
    "b": "ETH",
-   "corr": 0.62
+   "corr": 0.61
   },
   {
    "a": "NDX",
    "b": "SOL",
-   "corr": 0.58
+   "corr": 0.57
   },
   {
    "a": "NDX",
@@ -11193,27 +11193,27 @@
   {
    "a": "NDX",
    "b": "BNB",
-   "corr": 0.51
+   "corr": 0.5
   },
   {
    "a": "NDX",
    "b": "DOGE",
-   "corr": 0.59
+   "corr": 0.58
   },
   {
    "a": "NDX",
    "b": "ADA",
-   "corr": 0.57
+   "corr": 0.56
   },
   {
    "a": "NDX",
    "b": "LINK",
-   "corr": 0.66
+   "corr": 0.65
   },
   {
    "a": "NDX",
    "b": "AVAX",
-   "corr": 0.67
+   "corr": 0.65
   },
   {
    "a": "NDX",
@@ -11235,59 +11235,59 @@
   {
    "factor": "US10Y",
    "label": "US 10-year Treasury yield",
-   "as_of": "2026-12-18",
-   "level": 4.979,
+   "as_of": "2026-12-21",
+   "level": 5.01,
    "unit": "%",
-   "chg_1d": 1,
-   "chg_5d": 10,
+   "chg_1d": 3,
+   "chg_5d": 15,
    "chg_unit": "bp",
-   "corr_btc_30d": 0.13,
+   "corr_btc_30d": 0.12,
    "effect": "Yields rose over 5 sessions: tighter money is usually a headwind for crypto, gold and growth stocks."
   },
   {
    "factor": "DXY",
    "label": "US dollar index",
-   "as_of": "2026-12-21",
-   "level": 106.4,
+   "as_of": "2026-12-22",
+   "level": 106.23,
    "unit": "idx",
-   "chg_1d": 0.1,
-   "chg_5d": 0.45,
+   "chg_1d": 0.07,
+   "chg_5d": 0.49,
    "chg_unit": "%",
-   "corr_btc_30d": -0.09,
+   "corr_btc_30d": -0.11,
    "effect": "The dollar firmed over 5 sessions: a stronger dollar usually weighs on crypto and gold."
   },
   {
    "factor": "VIX",
    "label": "VIX (stock volatility)",
-   "as_of": "2026-12-18",
-   "level": 17.39,
+   "as_of": "2026-12-21",
+   "level": 17.0,
    "unit": "idx",
-   "chg_1d": -14.67,
-   "chg_5d": -25.2,
+   "chg_1d": -2.24,
+   "chg_5d": -30.92,
    "chg_unit": "%",
-   "corr_btc_30d": -0.55,
+   "corr_btc_30d": -0.57,
    "effect": "Fear eased over 5 sessions: calmer stocks usually let crypto breathe."
   },
   {
    "factor": "NDX",
    "label": "Nasdaq 100",
-   "as_of": "2026-12-18",
-   "level": 27826.76,
+   "as_of": "2026-12-21",
+   "level": 27897.92,
    "unit": "idx",
-   "chg_1d": 1.53,
-   "chg_5d": 5.75,
+   "chg_1d": 0.26,
+   "chg_5d": 7.5,
    "chg_unit": "%",
-   "corr_btc_30d": 0.51,
+   "corr_btc_30d": 0.5,
    "effect": "Tech stocks rose over 5 sessions: crypto has traded with tech recently (see its correlation)."
   },
   {
    "factor": "WTI",
    "label": "WTI crude oil",
-   "as_of": "2026-12-21",
-   "level": 80.44,
+   "as_of": "2026-12-22",
+   "level": 81.38,
    "unit": "idx",
-   "chg_1d": -1.0,
-   "chg_5d": 3.77,
+   "chg_1d": -0.68,
+   "chg_5d": 6.97,
    "chg_unit": "%",
    "corr_btc_30d": 0.11,
    "effect": "Oil rose over 5 sessions: higher energy prices feed inflation worries and yields."
@@ -11295,11 +11295,11 @@
   {
    "factor": "GOLDF",
    "label": "Gold futures",
-   "as_of": "2026-12-21",
-   "level": 3663.0,
+   "as_of": "2026-12-22",
+   "level": 3623.0,
    "unit": "idx",
-   "chg_1d": -0.41,
-   "chg_5d": -0.72,
+   "chg_1d": -0.35,
+   "chg_5d": -3.08,
    "chg_unit": "%",
    "corr_btc_30d": 0.14,
    "effect": "Gold fell over 5 sessions: less haven demand or a firmer dollar."
@@ -11307,11 +11307,11 @@
   {
    "factor": "STABLE",
    "label": "Stablecoin supply (USDT + USDC)",
-   "as_of": "2026-12-21",
-   "level": 239.4,
+   "as_of": "2026-12-22",
+   "level": 239.2,
    "unit": "$bn",
-   "chg_1d": -0.03,
-   "chg_5d": -0.89,
+   "chg_1d": -0.12,
+   "chg_5d": -0.93,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -11319,14 +11319,14 @@
   {
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
-   "as_of": "2026-12-21",
-   "level": 2.17,
+   "as_of": "2026-12-22",
+   "level": 2.15,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": -2.9,
+   "chg_5d": 0.5,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
-   "effect": "Leverage is being cut (open interest down over 7 days): less fuel for squeezes."
+   "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
   }
  ],
  "forecasts": [
@@ -11344,15 +11344,15 @@
    "range_7d_low": 43749.0,
    "range_7d_high": 48400.0,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 45047.52,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.2704,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-ETH",
@@ -11368,15 +11368,15 @@
    "range_7d_low": 1428.0,
    "range_7d_high": 1628.0,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 1487.46,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.2401,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-SOL",
@@ -11392,15 +11392,15 @@
    "range_7d_low": 54.47,
    "range_7d_high": 63.14,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 58.03,
+   "up_1d": false,
+   "in_range_1d": true,
+   "brier_1d": 0.2209,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-XRP",
@@ -11416,15 +11416,15 @@
    "range_7d_low": 0.7179,
    "range_7d_high": 0.8095,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 0.7544,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.25,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-BNB",
@@ -11440,15 +11440,15 @@
    "range_7d_low": 427.47,
    "range_7d_high": 470.08,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 441.4,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.2704,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-DOGE",
@@ -11464,15 +11464,15 @@
    "range_7d_low": 0.04442,
    "range_7d_high": 0.05134,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 0.04777,
+   "up_1d": false,
+   "in_range_1d": true,
+   "brier_1d": 0.1521,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-ADA",
@@ -11488,15 +11488,15 @@
    "range_7d_low": 0.1192,
    "range_7d_high": 0.1427,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 0.1261,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.16,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-LINK",
@@ -11512,15 +11512,15 @@
    "range_7d_low": 7.2227,
    "range_7d_high": 8.4745,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 7.697,
+   "up_1d": false,
+   "in_range_1d": true,
+   "brier_1d": 0.2304,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-AVAX",
@@ -11536,15 +11536,15 @@
    "range_7d_low": 5.4564,
    "range_7d_high": 6.3041,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 5.734,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.1936,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-GOLD",
@@ -11560,15 +11560,15 @@
    "range_7d_low": 3518.9,
    "range_7d_high": 3772.6,
    "due_7d": "2026-12-27",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 3607.16,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.2304,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-SPX",
@@ -11584,15 +11584,15 @@
    "range_7d_low": 7172.4,
    "range_7d_high": 7441.9,
    "due_7d": "2026-12-28",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 7349.16015625,
+   "up_1d": true,
+   "in_range_1d": true,
+   "brier_1d": 0.2116,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-21-NDX",
@@ -11608,6 +11608,294 @@
    "range_7d_low": 27112.3,
    "range_7d_high": 28748.9,
    "due_7d": "2026-12-28",
+   "close_1d": 27897.919921875,
+   "up_1d": true,
+   "in_range_1d": true,
+   "brier_1d": 0.2209,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "1-day scored"
+  },
+  {
+   "id": "2026-12-22-BTC",
+   "made_on": "2026-12-22",
+   "asset": "BTC",
+   "base_date": "2026-12-21",
+   "base_price": 45048.0,
+   "p_up_1d": 52,
+   "range_1d_low": 44146.0,
+   "range_1d_high": 45760.0,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 47,
+   "range_7d_low": 42434.0,
+   "range_7d_high": 46946.0,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-ETH",
+   "made_on": "2026-12-22",
+   "asset": "ETH",
+   "base_date": "2026-12-21",
+   "base_price": 1487.0,
+   "p_up_1d": 49,
+   "range_1d_low": 1448.0,
+   "range_1d_high": 1518.0,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 57,
+   "range_7d_low": 1378.0,
+   "range_7d_high": 1574.0,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-SOL",
+   "made_on": "2026-12-22",
+   "asset": "SOL",
+   "base_date": "2026-12-21",
+   "base_price": 58.03,
+   "p_up_1d": 46,
+   "range_1d_low": 56.34,
+   "range_1d_high": 59.57,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 46,
+   "range_7d_low": 53.13,
+   "range_7d_high": 61.58,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-XRP",
+   "made_on": "2026-12-22",
+   "asset": "XRP",
+   "base_date": "2026-12-21",
+   "base_price": 0.7544,
+   "p_up_1d": 44,
+   "range_1d_low": 0.7345,
+   "range_1d_high": 0.7691,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 35,
+   "range_7d_low": 0.6959,
+   "range_7d_high": 0.7847,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-BNB",
+   "made_on": "2026-12-22",
+   "asset": "BNB",
+   "base_date": "2026-12-21",
+   "base_price": 441.4,
+   "p_up_1d": 52,
+   "range_1d_low": 433.09,
+   "range_1d_high": 447.93,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 53,
+   "range_7d_low": 418.09,
+   "range_7d_high": 459.76,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-DOGE",
+   "made_on": "2026-12-22",
+   "asset": "DOGE",
+   "base_date": "2026-12-21",
+   "base_price": 0.04777,
+   "p_up_1d": 39,
+   "range_1d_low": 0.04635,
+   "range_1d_high": 0.04875,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 43,
+   "range_7d_low": 0.04345,
+   "range_7d_high": 0.05021,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-ADA",
+   "made_on": "2026-12-22",
+   "asset": "ADA",
+   "base_date": "2026-12-21",
+   "base_price": 0.1261,
+   "p_up_1d": 40,
+   "range_1d_low": 0.1219,
+   "range_1d_high": 0.1298,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 32,
+   "range_7d_low": 0.1134,
+   "range_7d_high": 0.1358,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-LINK",
+   "made_on": "2026-12-22",
+   "asset": "LINK",
+   "base_date": "2026-12-21",
+   "base_price": 7.697,
+   "p_up_1d": 47,
+   "range_1d_low": 7.4655,
+   "range_1d_high": 7.892,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 41,
+   "range_7d_low": 7.0702,
+   "range_7d_high": 8.2992,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-AVAX",
+   "made_on": "2026-12-22",
+   "asset": "AVAX",
+   "base_date": "2026-12-21",
+   "base_price": 5.734,
+   "p_up_1d": 44,
+   "range_1d_low": 5.5555,
+   "range_1d_high": 5.8806,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 42,
+   "range_7d_low": 5.2302,
+   "range_7d_high": 6.0427,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-GOLD",
+   "made_on": "2026-12-22",
+   "asset": "GOLD",
+   "base_date": "2026-12-21",
+   "base_price": 3607.2,
+   "p_up_1d": 48,
+   "range_1d_low": 3563.6,
+   "range_1d_high": 3652.2,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 55,
+   "range_7d_low": 3474.9,
+   "range_7d_high": 3725.3,
+   "due_7d": "2026-12-28",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-SPX",
+   "made_on": "2026-12-22",
+   "asset": "SPX",
+   "base_date": "2026-12-21",
+   "base_price": 7349.2,
+   "p_up_1d": 54,
+   "range_1d_low": 7297.2,
+   "range_1d_high": 7407.8,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 48,
+   "range_7d_low": 7219.8,
+   "range_7d_high": 7492.4,
+   "due_7d": "2026-12-29",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-22-NDX",
+   "made_on": "2026-12-22",
+   "asset": "NDX",
+   "base_date": "2026-12-21",
+   "base_price": 27897.9,
+   "p_up_1d": 53,
+   "range_1d_low": 27518.7,
+   "range_1d_high": 28258.1,
+   "due_1d": "2026-12-22",
+   "p_up_7d": 58,
+   "range_7d_low": 27189.9,
+   "range_7d_high": 28860.2,
+   "due_7d": "2026-12-29",
    "close_1d": null,
    "up_1d": null,
    "in_range_1d": null,
