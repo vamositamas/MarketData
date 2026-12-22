@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "CHTR",
-  "company": "Charter Communications, Inc.",
+  "ticker": "RDDT",
+  "company": "Reddit",
   "sector": "Communication Services",
-  "change_pct": 6.22,
+  "change_pct": 5.19,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "TMUS",
-  "company": "T-Mobile US, Inc.",
+  "ticker": "FOXA",
+  "company": "Fox Corporation (Class A)",
   "sector": "Communication Services",
-  "change_pct": 5.42,
+  "change_pct": 4.88,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "CMCSA",
-  "company": "Comcast Corporation",
+  "ticker": "TKO",
+  "company": "TKO Group Holdings",
   "sector": "Communication Services",
-  "change_pct": 4.23,
+  "change_pct": 3.53,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "T",
-  "company": "AT&T Inc.",
+  "ticker": "GOOGL",
+  "company": "Alphabet Inc. (Class A)",
   "sector": "Communication Services",
-  "change_pct": 3.78,
+  "change_pct": 2.72,
+  "reason": "Alphabet finished higher as AI-linked megacaps led the S&P 500's fourth straight gain."
+ },
+ {
+  "ticker": "NFLX",
+  "company": "Netflix",
+  "sector": "Communication Services",
+  "change_pct": 2.5,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "VZ",
-  "company": "Verizon Communications Inc.",
-  "sector": "Communication Services",
-  "change_pct": 3.38,
-  "reason": "No clear catalyst"
+  "ticker": "DVN",
+  "company": "Devon Energy",
+  "sector": "Energy",
+  "change_pct": 2.76,
+  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
+ },
+ {
+  "ticker": "HAL",
+  "company": "Halliburton",
+  "sector": "Energy",
+  "change_pct": 2.24,
+  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
+ },
+ {
+  "ticker": "WMB",
+  "company": "Williams Companies",
+  "sector": "Energy",
+  "change_pct": 2.18,
+  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
  },
  {
   "ticker": "SLB",
-  "company": "SLB N.V.",
+  "company": "Schlumberger",
   "sector": "Energy",
-  "change_pct": 3.25,
-  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
+  "change_pct": 2.1,
+  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
  },
  {
-  "ticker": "BKR",
-  "company": "Baker Hughes Company",
+  "ticker": "COP",
+  "company": "ConocoPhillips",
   "sector": "Energy",
-  "change_pct": 3.19,
-  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
+  "change_pct": 1.97,
+  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
  },
  {
-  "ticker": "APA",
-  "company": "APA Corporation",
-  "sector": "Energy",
-  "change_pct": 2.91,
-  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
- },
- {
-  "ticker": "VLO",
-  "company": "Valero Energy Corporation",
-  "sector": "Energy",
-  "change_pct": 2.84,
-  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
- },
- {
-  "ticker": "XOM",
-  "company": "ExxonMobil Holdings Corporation",
-  "sector": "Energy",
-  "change_pct": 2.78,
-  "reason": "No clear company catalyst; sector led the S&P 500 as tanker attacks kept oil supply worries alive (WTI $81.5, +4.5% on the week)."
- },
- {
-  "ticker": "KMX",
-  "company": "CarMax, Inc.",
-  "sector": "Consumer Discretionary",
-  "change_pct": 7.03,
+  "ticker": "CPRT",
+  "company": "Copart",
+  "sector": "Industrials",
+  "change_pct": 3.47,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "NCLH",
-  "company": "Norwegian Cruise Line Holdings Ltd.",
-  "sector": "Consumer Discretionary",
-  "change_pct": 6.96,
+  "ticker": "LHX",
+  "company": "L3Harris",
+  "sector": "Industrials",
+  "change_pct": 3.14,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "CCL",
-  "company": "Carnival Corporation Ltd.",
-  "sector": "Consumer Discretionary",
-  "change_pct": 6.51,
+  "ticker": "BA",
+  "company": "Boeing",
+  "sector": "Industrials",
+  "change_pct": 3.1,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "DRI",
-  "company": "Darden Restaurants, Inc.",
-  "sector": "Consumer Discretionary",
-  "change_pct": 5.99,
-  "reason": "Extended its post-earnings rally toward a record high (Finviz headline)."
+  "ticker": "HII",
+  "company": "Huntington Ingalls Industries",
+  "sector": "Industrials",
+  "change_pct": 3.07,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "RCL",
-  "company": "Royal Caribbean Cruises Ltd.",
-  "sector": "Consumer Discretionary",
-  "change_pct": 5.91,
+  "ticker": "GE",
+  "company": "GE Aerospace",
+  "sector": "Industrials",
+  "change_pct": 2.88,
   "reason": "No clear catalyst"
  }
 ]

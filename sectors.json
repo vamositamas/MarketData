@@ -3,77 +3,77 @@
   "rank": 1,
   "etf": "XLC",
   "sector": "Communication Services",
-  "change_pct": 2.58,
+  "change_pct": 1.09,
   "top3": true
  },
  {
   "rank": 2,
   "etf": "XLE",
   "sector": "Energy",
-  "change_pct": 2.32,
+  "change_pct": 0.83,
   "top3": true
  },
  {
   "rank": 3,
-  "etf": "XLY",
-  "sector": "Consumer Discretionary",
-  "change_pct": 2.0,
+  "etf": "XLI",
+  "sector": "Industrials",
+  "change_pct": 0.46,
   "top3": true
  },
  {
   "rank": 4,
   "etf": "XLK",
   "sector": "Technology",
-  "change_pct": 1.69,
+  "change_pct": 0.19,
   "top3": false
  },
  {
   "rank": 5,
-  "etf": "XLI",
-  "sector": "Industrials",
-  "change_pct": 1.43,
+  "etf": "XLF",
+  "sector": "Financials",
+  "change_pct": 0.07,
   "top3": false
  },
  {
   "rank": 6,
-  "etf": "XLP",
-  "sector": "Consumer Staples",
-  "change_pct": 1.27,
+  "etf": "XLV",
+  "sector": "Health Care",
+  "change_pct": 0.01,
   "top3": false
  },
  {
   "rank": 7,
-  "etf": "XLF",
-  "sector": "Financials",
-  "change_pct": 1.22,
+  "etf": "XLY",
+  "sector": "Consumer Discretionary",
+  "change_pct": -0.11,
   "top3": false
  },
  {
   "rank": 8,
   "etf": "XLB",
   "sector": "Materials",
-  "change_pct": 1.01,
+  "change_pct": -0.22,
   "top3": false
  },
  {
   "rank": 9,
   "etf": "XLU",
   "sector": "Utilities",
-  "change_pct": 0.59,
+  "change_pct": -0.3,
   "top3": false
  },
  {
   "rank": 10,
   "etf": "XLRE",
   "sector": "Real Estate",
-  "change_pct": 0.2,
+  "change_pct": -0.81,
   "top3": false
  },
  {
   "rank": 11,
-  "etf": "XLV",
-  "sector": "Health Care",
-  "change_pct": 0.13,
+  "etf": "XLP",
+  "sector": "Consumer Staples",
+  "change_pct": -2.11,
   "top3": false
  }
 ]

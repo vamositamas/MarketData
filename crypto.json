@@ -1,62 +1,62 @@
 [
  {
-  "ticker": "STRK",
-  "name": "Starknet",
+  "ticker": "APEPE",
+  "name": "Ape and Pepe",
   "type": "Gainer",
   "rank": 1,
-  "price_usd": 0.053035,
-  "change_24h_pct": 14.45,
-  "mc_rank": 101,
-  "reason": "Post-quantum wallet launch and StarkWare post-quantum L1 code (mainnet targeted Q1 2027) plus validator-delegation changes (KuCoin daily report)."
- },
- {
-  "ticker": "NIGHT",
-  "name": "Midnight",
-  "type": "Gainer",
-  "rank": 2,
-  "price_usd": 0.04068415,
-  "change_24h_pct": 6.07,
-  "mc_rank": 79,
+  "price_usd": 1.81e-06,
+  "change_24h_pct": 13.24,
+  "mc_rank": 103,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "VVV",
-  "name": "Venice Token",
+  "ticker": "CC",
+  "name": "Canton",
+  "type": "Gainer",
+  "rank": 2,
+  "price_usd": 0.081515,
+  "change_24h_pct": 7.41,
+  "mc_rank": 23,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "币安人生",
+  "name": "币安人生 (BinanceLife)",
   "type": "Gainer",
   "rank": 3,
-  "price_usd": 30.86,
-  "change_24h_pct": 4.38,
-  "mc_rank": 50,
+  "price_usd": 0.516957,
+  "change_24h_pct": 5.74,
+  "mc_rank": 92,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "BTT",
+  "name": "BitTorrent",
+  "type": "Gainer",
+  "rank": 4,
+  "price_usd": 3.93333e-07,
+  "change_24h_pct": 5.14,
+  "mc_rank": 102,
   "reason": "No clear catalyst"
  },
  {
   "ticker": "PIEVERSE",
   "name": "Pieverse",
   "type": "Gainer",
-  "rank": 4,
-  "price_usd": 3.74,
-  "change_24h_pct": 3.7,
-  "mc_rank": 63,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "HYPE",
-  "name": "Hyperliquid",
-  "type": "Gainer",
   "rank": 5,
-  "price_usd": 67.13,
-  "change_24h_pct": 1.9,
-  "mc_rank": 10,
-  "reason": "No clear catalyst (up about 9% over 7 days, CoinGecko via Eurasia Business News)."
+  "price_usd": 3.88,
+  "change_24h_pct": 3.78,
+  "mc_rank": 61,
+  "reason": "No clear catalyst"
  },
  {
   "ticker": "BTW",
   "name": "Bitway",
   "type": "Loser",
   "rank": 1,
-  "price_usd": 1.9,
-  "change_24h_pct": -37.28,
-  "mc_rank": 54,
+  "price_usd": 1.44,
+  "change_24h_pct": -23.12,
+  "mc_rank": 62,
   "reason": "No clear catalyst"
  },
  {
@@ -64,39 +64,39 @@
   "name": "Ondo",
   "type": "Loser",
   "rank": 2,
-  "price_usd": 0.186065,
-  "change_24h_pct": -14.81,
-  "mc_rank": 69,
-  "reason": "No clear catalyst"
+  "price_usd": 0.150446,
+  "change_24h_pct": -19.09,
+  "mc_rank": 74,
+  "reason": "No project-specific catalyst found; fell with the broad crypto sell-off (Fear & Greed 12)."
  },
  {
-  "ticker": "WLD",
-  "name": "Worldcoin",
+  "ticker": "KCS",
+  "name": "KuCoin",
   "type": "Loser",
   "rank": 3,
-  "price_usd": 0.242691,
-  "change_24h_pct": -5.38,
-  "mc_rank": 68,
+  "price_usd": 2.43,
+  "change_24h_pct": -10.44,
+  "mc_rank": 111,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "LIT",
-  "name": "Lighter",
+  "ticker": "VET",
+  "name": "VeChain",
   "type": "Loser",
   "rank": 4,
-  "price_usd": 2.45,
-  "change_24h_pct": -5.37,
-  "mc_rank": 85,
+  "price_usd": 0.00427556,
+  "change_24h_pct": -10.22,
+  "mc_rank": 105,
   "reason": "No clear catalyst"
  },
  {
-  "ticker": "HASH",
-  "name": "Provenance Blockchain",
+  "ticker": "ALGO",
+  "name": "Algorand",
   "type": "Loser",
   "rank": 5,
-  "price_usd": 0.00601334,
-  "change_24h_pct": -5.15,
-  "mc_rank": 106,
+  "price_usd": 0.095042,
+  "change_24h_pct": -9.3,
+  "mc_rank": 68,
   "reason": "No clear catalyst"
  }
 ]
