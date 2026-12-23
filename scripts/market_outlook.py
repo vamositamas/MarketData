@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Daily market outlook (9 coins, gold, S&P 500, Nasdaq 100). Context only: never creates trade ideas."""
+"""Daily market outlook: fixed core (BTC, ETH, SOL, XRP, ZEC, gold, S&P 500, Nasdaq 100) plus up to 4 coins in the news,
+chosen per run in drivers.json "extras". Context only: never creates trade ideas."""
 import json, math, os, sys, time, argparse, datetime as dt, statistics as stt, urllib.request
 from zoneinfo import ZoneInfo
 UA={'User-Agent':'Mozilla/5.0 market-outlook'}
@@ -16,8 +17,8 @@ def bn_klines(sym,interval,start_ms,limit=1000):
     for k in d:
         o,h,l,c=map(float,k[1:5]); out.append([k[0],o,max(h,o,c),min(l,o,c),c,k[6]])
     return out
-ap=argparse.ArgumentParser(description="Daily market outlook for 9 coins, gold, S&P 500 and Nasdaq 100.")
-ap.add_argument('--drivers',required=True,help='JSON file: {"assets": {"BTC": "news drivers..."}, "event": "biggest event line", "context": "one or two sentences of liquidity/news context for the summary"}')
+ap=argparse.ArgumentParser(description="Daily market outlook: BTC, ETH, SOL, XRP, ZEC, gold, S&P 500, Nasdaq 100 plus up to 4 coins in the news.")
+ap.add_argument('--drivers',required=True,help='JSON file: {"assets": {"BTC": "news drivers..."}, "extras": [{"asset": "SUI", "name": "Sui", "why": "why it is in focus today"}], "event": "biggest event line", "context": "one or two sentences of liquidity/news context for the summary"}')
 ap.add_argument('--previous',default='analysis.json',help='previous analysis.json (for scoring past forecasts); optional')
 ap.add_argument('--out',default='out',help='output folder')
 A=ap.parse_args()
@@ -25,9 +26,10 @@ DRIVERS=json.load(open(A.drivers))
 os.makedirs(A.out,exist_ok=True)
 now=dt.datetime.now(dt.timezone.utc)
 today0=dt.datetime(now.year,now.month,now.day,tzinfo=dt.timezone.utc); T0=int(today0.timestamp()*1000)
-CRYPTO=['BTC','ETH','SOL','XRP','BNB','DOGE','ADA','LINK','AVAX']
-NAMES={'BTC':'Bitcoin','ETH':'Ethereum','SOL':'Solana','XRP':'XRP','BNB':'BNB','DOGE':'Dogecoin','ADA':'Cardano','LINK':'Chainlink','AVAX':'Avalanche','GOLD':'Gold (PAXG)','SPX':'S&P 500','NDX':'Nasdaq 100'}
-ORDER=CRYPTO+['GOLD','SPX','NDX']
+CORE_CRYPTO=['BTC','ETH','SOL','XRP','ZEC']
+MAX_EXTRAS=4; MIN_DAYS=420  # an extra coin needs ~14 months of Binance daily history
+NAMES={'BTC':'Bitcoin','ETH':'Ethereum','SOL':'Solana','XRP':'XRP','ZEC':'Zcash','GOLD':'Gold (PAXG)','SPX':'S&P 500','NDX':'Nasdaq 100'}
+WHY={}; SKIPPED=[]
 def dstr(ms): return dt.datetime.fromtimestamp(ms/1000,dt.timezone.utc).strftime('%Y-%m-%d')
 S={}  # asset -> list of (date, o,h,l,c)
 def binance(sym):
@@ -43,13 +45,27 @@ def binance(sym):
 def yahoo(t,rng='5y'):
     d=get(f'https://query1.finance.yahoo.com/v8/finance/chart/{t}?range={rng}&interval=1d')['chart']['result'][0]
     q=d['indicators']['quote'][0]; out={}
+    nowts=time.time()
     for i,ts in enumerate(d['timestamp']):
         c=q['close'][i]
         if c is None: continue
+        if ts+23400>nowts: continue  # session still open: use completed closes only
         o,h,l=q['open'][i] or c,q['high'][i] or c,q['low'][i] or c
         out[dt.datetime.fromtimestamp(ts,dt.timezone.utc).strftime('%Y-%m-%d')]=(o,max(h,o,c),min(l,o,c),c)
     return [(k,)+v for k,v in sorted(out.items())]
-for s in CRYPTO: S[s]=binance(s)
+for s in CORE_CRYPTO: S[s]=binance(s)
+EXTRAS=[]
+for x in (DRIVERS.get('extras') or []):
+    sym=str(x.get('asset','')).upper().strip()
+    if not sym or sym in CORE_CRYPTO or sym in ('GOLD','SPX','NDX','PAXG') or sym in EXTRAS: continue
+    if len(EXTRAS)>=MAX_EXTRAS: SKIPPED.append((sym,'more than %d extras'%MAX_EXTRAS)); continue
+    try: rows_=binance(sym)
+    except Exception as e: SKIPPED.append((sym,'no Binance USDT data')); continue
+    if len(rows_)<MIN_DAYS: SKIPPED.append((sym,'only %d days of history'%len(rows_))); continue
+    S[sym]=rows_; EXTRAS.append(sym); NAMES[sym]=x.get('name') or sym; WHY[sym]=(x.get('why') or '').strip()
+for sym,why in SKIPPED: print('extra skipped:',sym,'-',why)
+CRYPTO=CORE_CRYPTO+EXTRAS
+ORDER=CORE_CRYPTO+['GOLD','SPX','NDX']+EXTRAS
 S['GOLD']=binance('PAXG')
 S['SPX']=yahoo('%5EGSPC'); S['NDX']=yahoo('%5ENDX')
 MAC={'US10Y':yahoo('%5ETNX','1y'),'DXY':yahoo('DX-Y.NYB','1y'),'VIX':yahoo('%5EVIX','1y'),'WTI':yahoo('CL=F','1y'),'GOLDF':yahoo('GC=F','1y')}
@@ -130,6 +146,7 @@ for a in ORDER:
       'corr_btc_30d':round(cbtc,2),'beta_btc_30d':round(beta,2),'corr_ndx_30d':round(cndx,2),
       'rel_vs_btc_7d_pct':None if a=='BTC' or a not in CRYPTO else round((ch7/100-btc_ret7)*100,2),
       'funding_8h_pct':None if a not in CRYPTO or FUND.get(a) is None else round(FUND[a],4),
+      'dynamic':a in EXTRAS,'why':WHY.get(a),
       'oi_usd':OI.get(a,(None,None))[0],'oi_chg_7d_pct':None if OI.get(a,(None,None))[1] is None else round(OI[a][1],1)})
     for i in range(len(cl)-120,len(cl)):
         prices.append({'asset':a,'date':r[i][0],'close':cl[i],'ema20':round(e20[i],6),'ema50':round(e50[i],6)})
@@ -244,7 +261,8 @@ parts=[]
 for k,lbl in (('Downtrend','in a downtrend'),('Uptrend','in an uptrend'),('Mixed','mixed')):
     if cnt[k]: parts.append(f"{cnt[k]} {lbl}")
 g=[r for r in assets if r['asset']=='GOLD'][0]
-meta['summary']=(f"Of the 12 markets, {', '.join(parts)}. Altcoins move with BTC (30-day correlations {min(r['corr_btc_30d'] for r in alts):.2f}–{max(r['corr_btc_30d'] for r in alts):.2f}) "
+meta['core']=CORE_CRYPTO+['GOLD','SPX','NDX']; meta['extras']=[{'asset':a,'name':NAMES[a],'why':WHY.get(a)} for a in EXTRAS]
+meta['summary']=(f"Of the {len(assets)} markets, {', '.join(parts)}. Altcoins move with BTC (30-day correlations {min(r['corr_btc_30d'] for r in alts):.2f}–{max(r['corr_btc_30d'] for r in alts):.2f}) "
  f"and with the Nasdaq 100 ({min(r['corr_ndx_30d'] for r in cr):.2f}–{max(r['corr_ndx_30d'] for r in cr):.2f}); gold's correlation with BTC is {g['corr_btc_30d']:.2f}. "
  + (DRIVERS.get('context','').strip()+' ' if DRIVERS.get('context') else '') + EVENT).strip()
 # ---- score previous forecasts
@@ -253,6 +271,10 @@ if A.previous and os.path.exists(A.previous):
     try: prev=json.load(open(A.previous)).get('forecasts',[])
     except Exception as ex: print('previous analysis unreadable:',ex)
 closes={a:{r[0]:r[4] for r in S[a]} for a in ORDER}
+# coins no longer on the list still get their open forecasts scored
+for a in sorted({p['asset'] for p in prev if p.get('up_7d') is None and p['asset'] not in closes}):
+    try: closes[a]={r[0]:r[4] for r in binance(a)}
+    except Exception as e: print('could not fetch closes to score',a,e)
 for p in prev:
     a=p['asset']; cmap=closes.get(a,{})
     for hz in ('1d','7d'):

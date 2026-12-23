@@ -1,9 +1,36 @@
 {
  "meta": {
   "report_date": "2026-12-23",
-  "generated_at": "2026-12-23T14:58:15+01:00",
-  "summary": "Of the 12 markets, 11 in a downtrend, 1 mixed. Altcoins move with BTC (30-day correlations 0.79–0.92) and with the Nasdaq 100 (0.39–0.65); gold's correlation with BTC is 0.07. Today's US data: November PCE rose 0.1% m/m and 3.8% y/y (vs 3.7% expected), core 0.2% m/m and 3.4% y/y (in line to slightly hot); final Q3 GDP 4.3%, durable goods -1.6% (vs -0.6%), jobless claims 181k (vs 190k) [Fox Business, Global View]. The dollar firmed about 0.3% and markets still price about 83% odds of a January Fed hike after the 9 Dec hike to 4.00-4.25%; the 10-year yield is near 5.0%. Bitcoin spot ETFs lost $825.8M over five sessions to 21 Dec while ETH ETFs took in about $119M [Farside]. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter].",
-  "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes."
+  "generated_at": "2026-12-23T18:23:15+01:00",
+  "summary": "Of the 11 markets, 9 in a downtrend, 1 in an uptrend, 1 mixed. Altcoins move with BTC (30-day correlations -0.29–0.92) and with the Nasdaq 100 (-0.00–0.61); gold's correlation with BTC is 0.07. Today's US data: November PCE rose 0.1% m/m and 3.8% y/y (vs 3.7% expected), core 0.2% m/m and 3.4% y/y (in line to slightly hot); final Q3 GDP 4.3%, durable goods -1.6% (vs -0.6%), jobless claims 181k (vs 190k) [Fox Business, Global View]. The dollar firmed about 0.3% and markets still price about 83% odds of a January Fed hike after the 9 Dec hike to 4.00-4.25%; the 10-year yield is near 5.0%. Bitcoin spot ETFs lost $825.8M over five sessions to 21 Dec while ETH ETFs took in about $119M [Farside]. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter].",
+  "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes.",
+  "core": [
+   "BTC",
+   "ETH",
+   "SOL",
+   "XRP",
+   "ZEC",
+   "GOLD",
+   "SPX",
+   "NDX"
+  ],
+  "extras": [
+   {
+    "asset": "STRK",
+    "name": "Starknet",
+    "why": "Up about 37% in 7 days with the highest trading volume relative to its size among the top 100 coins; StarkWare is building a quantum-resistant layer-1 (mainnet targeted for Q1 2027), the same quantum theme that lifted ZEC [Coinpaprika, Solana Compass, CoinGecko]."
+   },
+   {
+    "asset": "WLD",
+    "name": "Worldcoin",
+    "why": "Up about 39% in 7 days, the biggest weekly gain in the top 100: a 30% jump on 17 Dec amid OpenAI IPO reports and a short squeeze on 19 Dec; about 3.18M WLD are unlocked daily [CryptoTimes, BigGo Finance, CoinGecko]."
+   },
+   {
+    "asset": "ENA",
+    "name": "Ethena",
+    "why": "Up about 25% in 7 days after Ethena Pay launched ENA locking for card tiers on 17 Dec; the token buyback is still not triggered (USDe supply $4.76B vs a $7.5B threshold) [KuCoin/Milk Road, CoinGecko]."
+   }
+  ]
  },
  "assets": [
   {
@@ -35,11 +62,13 @@
    "beta_btc_30d": 1.0,
    "corr_ndx_30d": 0.5,
    "rel_vs_btc_7d_pct": null,
-   "funding_8h_pct": 0.01,
-   "oi_usd": 2262658605.4948,
-   "oi_chg_7d_pct": 4.9,
+   "funding_8h_pct": 0.0099,
+   "dynamic": false,
+   "why": null,
+   "oi_usd": 2281365857.6435,
+   "oi_chg_7d_pct": 5.0,
    "drivers": "Short squeeze lifted BTC from a $44.7k low on 22 Dec to a $49,500 peak on Kraken late on 22 Dec, and it held about $47.2k (+5%) on 23 Dec; over $612M was liquidated in 24h, about 69% shorts [CoinReporter, CoinGlass]. The move followed Anthropic's publication of research notes on a proposed Bitcoin post-quantum signature upgrade [CaptainAltcoin]; spot ETFs still lost $216.6M on 21 Dec and $825.8M over five sessions [Farside]; Fear & Greed at 10.",
-   "analysis": "Bitcoin is in a downtrend: price is 15.2% below its 50-day average and the 20-day average is below the 50-day. It moved +8.4% over 7 days and -21.6% over 30 days (RSI 43). Its 30-day correlation with the Nasdaq 100 is 0.50, so tech stocks still matter. Funding is neutral at 0.0100% per 8h; open interest +4.9% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $45,247–$50,102. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
+   "analysis": "Bitcoin is in a downtrend: price is 15.2% below its 50-day average and the 20-day average is below the 50-day. It moved +8.4% over 7 days and -21.6% over 30 days (RSI 43). Its 30-day correlation with the Nasdaq 100 is 0.50, so tech stocks still matter. Funding is neutral at 0.0099% per 8h; open interest +5.0% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $45,247–$50,102. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "ETH",
@@ -70,11 +99,13 @@
    "beta_btc_30d": 0.76,
    "corr_ndx_30d": 0.61,
    "rel_vs_btc_7d_pct": 3.57,
-   "funding_8h_pct": 0.0057,
-   "oi_usd": 1264535932.0338,
-   "oi_chg_7d_pct": 4.8,
+   "funding_8h_pct": 0.005,
+   "dynamic": false,
+   "why": null,
+   "oi_usd": 1271056211.562,
+   "oi_chg_7d_pct": -6.3,
    "drivers": "Rebounded about 5% to roughly $1,520 on 23 Dec after a 5% drop to $1,447 on 22 Dec; about $125M of ETH positions liquidated, mostly shorts [CoinReporter]. Spot ETH ETFs took in $26.6M on 21 Dec, a third straight inflow day (about $119M over three sessions) [Farside].",
-   "analysis": "Ethereum is in a downtrend: price is 9.1% below its 50-day average and the 20-day average is below the 50-day. It moved +12.0% over 7 days and -10.3% over 30 days (RSI 50). It follows BTC closely (30-day correlation 0.88, beta 0.76: about 0.8% per 1% BTC move) and beat BTC by 3.6 points over 7 days. Funding is neutral at 0.0057% per 8h; open interest +4.8% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,433–$1,640. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
+   "analysis": "Ethereum is in a downtrend: price is 9.1% below its 50-day average and the 20-day average is below the 50-day. It moved +12.0% over 7 days and -10.3% over 30 days (RSI 50). It follows BTC closely (30-day correlation 0.88, beta 0.76: about 0.8% per 1% BTC move) and beat BTC by 3.6 points over 7 days. Funding is neutral at 0.0050% per 8h; open interest -6.3% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,433–$1,640. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "SOL",
@@ -105,11 +136,13 @@
    "beta_btc_30d": 0.83,
    "corr_ndx_30d": 0.57,
    "rel_vs_btc_7d_pct": 1.64,
-   "funding_8h_pct": 0.0078,
-   "oi_usd": 197504711.5258,
-   "oi_chg_7d_pct": 8.8,
+   "funding_8h_pct": 0.0035,
+   "dynamic": false,
+   "why": null,
+   "oi_usd": 195610276.4388,
+   "oi_chg_7d_pct": 7.1,
    "drivers": "Up about 3.7% to $59 on 23 Dec after a $56.66 low on 22 Dec, with an overnight high of $62.42 [CryptoTicker]. Spot SOL ETFs had zero flows on 22 Dec and -$6.4M on 21 Dec, and a whale moved 540,000 SOL (about $31M) to exchanges [Farside, Lookonchain].",
-   "analysis": "Solana is in a downtrend: price is 13.4% below its 50-day average and the 20-day average is below the 50-day. It moved +10.1% over 7 days and -14.6% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.86, beta 0.83: about 0.8% per 1% BTC move) and beat BTC by 1.6 points over 7 days. Funding is neutral at 0.0078% per 8h; open interest +8.8% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $55.31–$64.26. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
+   "analysis": "Solana is in a downtrend: price is 13.4% below its 50-day average and the 20-day average is below the 50-day. It moved +10.1% over 7 days and -14.6% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.86, beta 0.83: about 0.8% per 1% BTC move) and beat BTC by 1.6 points over 7 days. Funding is neutral at 0.0035% per 8h; open interest +7.1% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $55.31–$64.26. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "XRP",
@@ -141,185 +174,49 @@
    "corr_ndx_30d": 0.39,
    "rel_vs_btc_7d_pct": -3.29,
    "funding_8h_pct": 0.01,
-   "oi_usd": 70966543.3,
-   "oi_chg_7d_pct": 4.3,
+   "dynamic": false,
+   "why": null,
+   "oi_usd": 72365898.08,
+   "oi_chg_7d_pct": 0.6,
    "drivers": "Recovered about 3.5% to $0.767 on 23 Dec after falling below $0.75 (low $0.737 on Binance) on 22 Dec with the broad crypto squeeze [CoinReporter, crypto.news].",
-   "analysis": "XRP is in a downtrend: price is 14.9% below its 50-day average and the 20-day average is below the 50-day. It moved +5.1% over 7 days and -16.1% over 30 days (RSI 42). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 3.3 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +4.3% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7190–$0.8115. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
+   "analysis": "XRP is in a downtrend: price is 14.9% below its 50-day average and the 20-day average is below the 50-day. It moved +5.1% over 7 days and -16.1% over 30 days (RSI 42). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 3.3 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +0.6% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7190–$0.8115. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
-   "asset": "BNB",
-   "name": "BNB",
+   "asset": "ZEC",
+   "name": "Zcash",
    "group": "Crypto",
    "as_of": "2026-12-22",
-   "price": 461.2,
-   "chg_1d_pct": 4.49,
-   "chg_7d_pct": 7.07,
-   "chg_30d_pct": -17.58,
+   "price": 782.1,
+   "chg_1d_pct": 28.17,
+   "chg_7d_pct": 26.53,
+   "chg_30d_pct": -2.07,
    "trend": "Downtrend",
-   "ema20": 464.59,
-   "ema50": 530.5,
-   "dist_ema50_pct": -13.06,
-   "rsi14": 43.2,
-   "atr_pct": 5.3,
-   "p_up_1d": 52,
-   "range_1d_low": 452.52,
-   "range_1d_high": 468.21,
-   "p_up_7d": 53,
-   "range_7d_low": 436.84,
-   "range_7d_high": 480.47,
+   "ema20": 722.06,
+   "ema50": 836.1,
+   "dist_ema50_pct": -6.46,
+   "rsi14": 52.7,
+   "atr_pct": 11.52,
+   "p_up_1d": 45,
+   "range_1d_low": 736.31,
+   "range_1d_high": 830.94,
+   "p_up_7d": 47,
+   "range_7d_low": 670.64,
+   "range_7d_high": 917.9,
    "horizon_days": 7,
-   "similar_days": 115,
-   "base_up_7d": 49,
+   "similar_days": 134,
+   "base_up_7d": 52,
    "lean_7d": "No clear edge",
-   "corr_btc_30d": 0.91,
-   "beta_btc_30d": 0.85,
-   "corr_ndx_30d": 0.5,
-   "rel_vs_btc_7d_pct": -1.34,
-   "funding_8h_pct": 0.0039,
-   "oi_usd": 35257868.571,
-   "oi_chg_7d_pct": 40.0,
-   "drivers": "Up about 3% to $450 with the broad crypto rebound; Binance plans to cut maximum leverage on 14 altcoin perpetual contracts on 26 Dec [crypto.news].",
-   "analysis": "BNB is in a downtrend: price is 13.1% below its 50-day average and the 20-day average is below the 50-day. It moved +7.1% over 7 days and -17.6% over 30 days (RSI 43). It follows BTC closely (30-day correlation 0.91, beta 0.85: about 0.8% per 1% BTC move) and lagged BTC by 1.3 points over 7 days. Funding is neutral at 0.0039% per 8h; open interest +40.0% in 7 days. In similar past conditions (115 days), it closed higher 7 days later 53% of the time (all days: 49%); typical 7-day range $436.84–$480.47. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
-  },
-  {
-   "asset": "DOGE",
-   "name": "Dogecoin",
-   "group": "Crypto",
-   "as_of": "2026-12-22",
-   "price": 0.05125,
-   "chg_1d_pct": 7.28,
-   "chg_7d_pct": 16.0,
-   "chg_30d_pct": -7.44,
-   "trend": "Downtrend",
-   "ema20": 0.04952,
-   "ema50": 0.05647,
-   "dist_ema50_pct": -9.24,
-   "rsi14": 50.6,
-   "atr_pct": 6.63,
-   "p_up_1d": 39,
-   "range_1d_low": 0.04972,
-   "range_1d_high": 0.05231,
-   "p_up_7d": 43,
-   "range_7d_low": 0.04661,
-   "range_7d_high": 0.05389,
-   "horizon_days": 7,
-   "similar_days": 182,
-   "base_up_7d": 42,
-   "lean_7d": "Leans down",
-   "corr_btc_30d": 0.87,
-   "beta_btc_30d": 0.91,
-   "corr_ndx_30d": 0.58,
-   "rel_vs_btc_7d_pct": 7.59,
+   "corr_btc_30d": 0.16,
+   "beta_btc_30d": 0.3,
+   "corr_ndx_30d": 0.33,
+   "rel_vs_btc_7d_pct": 18.12,
    "funding_8h_pct": 0.01,
-   "oi_usd": 61357928.9085,
-   "oi_chg_7d_pct": 18.8,
-   "drivers": "Traded with the broad crypto rebound; a third-party Dogecoin bridge lost about $4.9M to an exploit that minted fake DOGE [crypto.news, CoinReporter].",
-   "analysis": "Dogecoin is in a downtrend: price is 9.2% below its 50-day average and the 20-day average is below the 50-day. It moved +16.0% over 7 days and -7.4% over 30 days (RSI 51). It follows BTC closely (30-day correlation 0.87, beta 0.91: about 0.9% per 1% BTC move) and beat BTC by 7.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +18.8% in 7 days. In similar past conditions (182 days), it closed higher 7 days later 43% of the time (all days: 42%); typical 7-day range $0.0466–$0.0539. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
-  },
-  {
-   "asset": "ADA",
-   "name": "Cardano",
-   "group": "Crypto",
-   "as_of": "2026-12-22",
-   "price": 0.1304,
-   "chg_1d_pct": 3.41,
-   "chg_7d_pct": 9.03,
-   "chg_30d_pct": -9.94,
-   "trend": "Downtrend",
-   "ema20": 0.1307,
-   "ema50": 0.148,
-   "dist_ema50_pct": -11.91,
-   "rsi14": 45.9,
-   "atr_pct": 7.67,
-   "p_up_1d": 40,
-   "range_1d_low": 0.1261,
-   "range_1d_high": 0.1344,
-   "p_up_7d": 32,
-   "range_7d_low": 0.1173,
-   "range_7d_high": 0.1409,
-   "horizon_days": 7,
-   "similar_days": 195,
-   "base_up_7d": 41,
-   "lean_7d": "Leans down",
-   "corr_btc_30d": 0.8,
-   "beta_btc_30d": 0.66,
-   "corr_ndx_30d": 0.56,
-   "rel_vs_btc_7d_pct": 0.62,
-   "funding_8h_pct": 0.01,
-   "oi_usd": 23659632.478,
-   "oi_chg_7d_pct": 6.1,
-   "drivers": "Up about 2.6% to $0.126 with the broad crypto rebound; EMURGO and Yoroi's exit leaves some ADA staking rewards on hold [crypto.news].",
-   "analysis": "Cardano is in a downtrend: price is 11.9% below its 50-day average and the 20-day average is below the 50-day. It moved +9.0% over 7 days and -9.9% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.80, beta 0.66: about 0.7% per 1% BTC move) and beat BTC by 0.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +6.1% in 7 days. In similar past conditions (195 days), it closed higher 7 days later 32% of the time (all days: 41%); typical 7-day range $0.1173–$0.1409. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
-  },
-  {
-   "asset": "LINK",
-   "name": "Chainlink",
-   "group": "Crypto",
-   "as_of": "2026-12-22",
-   "price": 7.878,
-   "chg_1d_pct": 2.35,
-   "chg_7d_pct": 13.65,
-   "chg_30d_pct": -10.71,
-   "trend": "Downtrend",
-   "ema20": 7.759,
-   "ema50": 8.6978,
-   "dist_ema50_pct": -9.43,
-   "rsi14": 48.4,
-   "atr_pct": 6.25,
-   "p_up_1d": 48,
-   "range_1d_low": 7.6411,
-   "range_1d_high": 8.0776,
-   "p_up_7d": 41,
-   "range_7d_low": 7.2365,
-   "range_7d_high": 8.4996,
-   "horizon_days": 7,
-   "similar_days": 177,
-   "base_up_7d": 44,
-   "lean_7d": "Leans down",
-   "corr_btc_30d": 0.79,
-   "beta_btc_30d": 0.64,
-   "corr_ndx_30d": 0.65,
-   "rel_vs_btc_7d_pct": 5.23,
-   "funding_8h_pct": 0.01,
-   "oi_usd": 21386639.2988,
-   "oi_chg_7d_pct": 15.0,
-   "drivers": "Up about 2.3% to $7.66 with the broad crypto rebound [crypto.news]; no clear catalyst of its own.",
-   "analysis": "Chainlink is in a downtrend: price is 9.4% below its 50-day average and the 20-day average is below the 50-day. It moved +13.7% over 7 days and -10.7% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.79, beta 0.64: about 0.6% per 1% BTC move) and beat BTC by 5.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +15.0% in 7 days. In similar past conditions (177 days), it closed higher 7 days later 41% of the time (all days: 44%); typical 7-day range $7.24–$8.50. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
-  },
-  {
-   "asset": "AVAX",
-   "name": "Avalanche",
-   "group": "Crypto",
-   "as_of": "2026-12-22",
-   "price": 5.82,
-   "chg_1d_pct": 1.5,
-   "chg_7d_pct": 5.78,
-   "chg_30d_pct": -13.0,
-   "trend": "Downtrend",
-   "ema20": 5.9473,
-   "ema50": 6.6545,
-   "dist_ema50_pct": -12.54,
-   "rsi14": 43.3,
-   "atr_pct": 6.42,
-   "p_up_1d": 44,
-   "range_1d_low": 5.6388,
-   "range_1d_high": 5.9688,
-   "p_up_7d": 42,
-   "range_7d_low": 5.3087,
-   "range_7d_high": 6.1376,
-   "horizon_days": 7,
-   "similar_days": 202,
-   "base_up_7d": 44,
-   "lean_7d": "Leans down",
-   "corr_btc_30d": 0.79,
-   "beta_btc_30d": 0.6,
-   "corr_ndx_30d": 0.65,
-   "rel_vs_btc_7d_pct": -2.63,
-   "funding_8h_pct": 0.0085,
-   "oi_usd": 8588537.0587,
-   "oi_chg_7d_pct": 2.6,
-   "drivers": "No clear catalyst; traded with the broad crypto market.",
-   "analysis": "Avalanche is in a downtrend: price is 12.5% below its 50-day average and the 20-day average is below the 50-day. It moved +5.8% over 7 days and -13.0% over 30 days (RSI 43). It follows BTC closely (30-day correlation 0.79, beta 0.60: about 0.6% per 1% BTC move) and lagged BTC by 2.6 points over 7 days. Funding is neutral at 0.0085% per 8h; open interest +2.6% in 7 days. In similar past conditions (202 days), it closed higher 7 days later 42% of the time (all days: 44%); typical 7-day range $5.31–$6.14. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
+   "dynamic": false,
+   "why": null,
+   "oi_usd": 139248451.5292,
+   "oi_chg_7d_pct": 26.2,
+   "drivers": "Jumped about 26% to above $775 on 22 Dec (Binance close $782) after Anthropic published GitHub research notes exploring post-quantum cryptography through Zcash's design; ZEC futures open interest rose about 7% to $1.33B [Coinpaper, BeInCrypto]. It eased back to about $700 on 23 Dec [OKX].",
+   "analysis": "Zcash is in a downtrend: price is 6.5% below its 50-day average and the 20-day average is below the 50-day. It moved +26.5% over 7 days and -2.1% over 30 days (RSI 53). It follows BTC closely (30-day correlation 0.16, beta 0.30: about 0.3% per 1% BTC move) and beat BTC by 18.1 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +26.2% in 7 days. In similar past conditions (134 days), it closed higher 7 days later 47% of the time (all days: 52%); typical 7-day range $670.64–$917.90. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "GOLD",
@@ -351,6 +248,8 @@
    "corr_ndx_30d": 0.5,
    "rel_vs_btc_7d_pct": null,
    "funding_8h_pct": null,
+   "dynamic": false,
+   "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
    "drivers": "Gold held near $3,585-3,600 on 23 Dec after three straight losses, close to its 15-month low and down nearly 17% this year, as 83% odds of a January Fed hike, a 10-year yield above 5% and a dollar near a 20-month high weighed [Trading Economics]. The slightly hot PCE (3.8% y/y) lifted the dollar further [Global View].",
@@ -386,6 +285,8 @@
    "corr_ndx_30d": 0.97,
    "rel_vs_btc_7d_pct": null,
    "funding_8h_pct": null,
+   "dynamic": false,
+   "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
    "drivers": "S&P 500 fell 0.42% to 7,318.07 on 22 Dec, ending a four-day rally as chip stocks slid; Conference Board consumer confidence fell to 92.2 [Gotrade/CNBC, StockTitan]. Futures were flat after November PCE came in at 3.8% y/y (vs 3.7%) with core 3.4%, while durable goods fell 1.6% and jobless claims were 181k vs 190k expected [Fox Business, Global View, Investing.com].",
@@ -421,10 +322,123 @@
    "corr_ndx_30d": 1.0,
    "rel_vs_btc_7d_pct": null,
    "funding_8h_pct": null,
+   "dynamic": false,
+   "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
    "drivers": "Nasdaq Composite fell 1.08% to 24,745.98 on 22 Dec as Nvidia dropped 4.6% after S&P Global cut its rating to AA- and AMD fell 5.8% after the House passed the AI chip export package [Gotrade/CNBC]. Nasdaq 100 futures were about 0.2% lower after the PCE data, with the 10-year yield near 5.02% [Investing.com].",
    "analysis": "Nasdaq 100 is mixed: price is +1.0% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +7.5% over 5 trading days and +5.2% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.50. In similar past conditions (572 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,189.9–28,860.2. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
+  },
+  {
+   "asset": "STRK",
+   "name": "Starknet",
+   "group": "Crypto",
+   "as_of": "2026-12-22",
+   "price": 0.05689,
+   "chg_1d_pct": 16.72,
+   "chg_7d_pct": 30.33,
+   "chg_30d_pct": 80.78,
+   "trend": "Uptrend",
+   "ema20": 0.04427,
+   "ema50": 0.04214,
+   "dist_ema50_pct": 34.99,
+   "rsi14": 62.8,
+   "atr_pct": 14.45,
+   "p_up_1d": 44,
+   "range_1d_low": 0.05406,
+   "range_1d_high": 0.05908,
+   "p_up_7d": 38,
+   "range_7d_low": 0.04939,
+   "range_7d_high": 0.06283,
+   "horizon_days": 7,
+   "similar_days": 169,
+   "base_up_7d": 38,
+   "lean_7d": "Leans down",
+   "corr_btc_30d": -0.29,
+   "beta_btc_30d": -1.01,
+   "corr_ndx_30d": -0.0,
+   "rel_vs_btc_7d_pct": 21.92,
+   "funding_8h_pct": 0.005,
+   "dynamic": true,
+   "why": "Up about 37% in 7 days with the highest trading volume relative to its size among the top 100 coins; StarkWare is building a quantum-resistant layer-1 (mainnet targeted for Q1 2027), the same quantum theme that lifted ZEC [Coinpaprika, Solana Compass, CoinGecko].",
+   "oi_usd": 14308077.0644,
+   "oi_chg_7d_pct": 5.8,
+   "drivers": "Rose 21% on 20 Dec and about 11% in the last 24h; no single new catalyst beyond StarkWare's post-quantum layer-1 plans [Solana Compass, Coinpaprika].",
+   "analysis": "Starknet is in an uptrend: price is 35.0% above its 50-day average and the 20-day average is above the 50-day. It moved +30.3% over 7 days and +80.8% over 30 days (RSI 63). It follows BTC closely (30-day correlation -0.29, beta -1.01: about -1.0% per 1% BTC move) and beat BTC by 21.9 points over 7 days. Funding is neutral at 0.0050% per 8h; open interest +5.8% in 7 days. In similar past conditions (169 days), it closed higher 7 days later 38% of the time (all days: 38%); typical 7-day range $0.0494–$0.0628. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
+  },
+  {
+   "asset": "WLD",
+   "name": "Worldcoin",
+   "group": "Crypto",
+   "as_of": "2026-12-22",
+   "price": 0.249,
+   "chg_1d_pct": 3.97,
+   "chg_7d_pct": 33.44,
+   "chg_30d_pct": 4.97,
+   "trend": "Downtrend",
+   "ema20": 0.2276,
+   "ema50": 0.2652,
+   "dist_ema50_pct": -6.13,
+   "rsi14": 55.4,
+   "atr_pct": 9.19,
+   "p_up_1d": 40,
+   "range_1d_low": 0.2371,
+   "range_1d_high": 0.2623,
+   "p_up_7d": 37,
+   "range_7d_low": 0.2135,
+   "range_7d_high": 0.285,
+   "horizon_days": 7,
+   "similar_days": 190,
+   "base_up_7d": 38,
+   "lean_7d": "Leans down",
+   "corr_btc_30d": 0.71,
+   "beta_btc_30d": 0.92,
+   "corr_ndx_30d": 0.57,
+   "rel_vs_btc_7d_pct": 25.03,
+   "funding_8h_pct": -0.0252,
+   "dynamic": true,
+   "why": "Up about 39% in 7 days, the biggest weekly gain in the top 100: a 30% jump on 17 Dec amid OpenAI IPO reports and a short squeeze on 19 Dec; about 3.18M WLD are unlocked daily [CryptoTimes, BigGo Finance, CoinGecko].",
+   "oi_usd": 20660897.1296,
+   "oi_chg_7d_pct": 23.4,
+   "drivers": "Rallied 30% to $0.238 on 17 Dec on heavy volume ($283M) amid OpenAI IPO reports, then a short-squeeze stalled at the 50-day average near $0.27 on 19 Dec [CryptoTimes, BigGo Finance].",
+   "analysis": "Worldcoin is in a downtrend: price is 6.1% below its 50-day average and the 20-day average is below the 50-day. It moved +33.4% over 7 days and +5.0% over 30 days (RSI 55). It follows BTC closely (30-day correlation 0.71, beta 0.92: about 0.9% per 1% BTC move) and beat BTC by 25.0 points over 7 days. Funding is slightly negative (shorts pay) at -0.0252% per 8h; open interest +23.4% in 7 days. In similar past conditions (190 days), it closed higher 7 days later 37% of the time (all days: 38%); typical 7-day range $0.2135–$0.2850. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
+  },
+  {
+   "asset": "ENA",
+   "name": "Ethena",
+   "group": "Crypto",
+   "as_of": "2026-12-22",
+   "price": 0.1219,
+   "chg_1d_pct": 0.0,
+   "chg_7d_pct": 25.93,
+   "chg_30d_pct": 20.34,
+   "trend": "Downtrend",
+   "ema20": 0.1113,
+   "ema50": 0.1219,
+   "dist_ema50_pct": -0.01,
+   "rsi14": 56.8,
+   "atr_pct": 9.65,
+   "p_up_1d": 44,
+   "range_1d_low": 0.1159,
+   "range_1d_high": 0.1274,
+   "p_up_7d": 35,
+   "range_7d_low": 0.1041,
+   "range_7d_high": 0.1379,
+   "horizon_days": 7,
+   "similar_days": 172,
+   "base_up_7d": 41,
+   "lean_7d": "Leans down",
+   "corr_btc_30d": 0.42,
+   "beta_btc_30d": 0.64,
+   "corr_ndx_30d": 0.46,
+   "rel_vs_btc_7d_pct": 17.52,
+   "funding_8h_pct": -0.0069,
+   "dynamic": true,
+   "why": "Up about 25% in 7 days after Ethena Pay launched ENA locking for card tiers on 17 Dec; the token buyback is still not triggered (USDe supply $4.76B vs a $7.5B threshold) [KuCoin/Milk Road, CoinGecko].",
+   "oi_usd": 15272923.692,
+   "oi_chg_7d_pct": 10.8,
+   "drivers": "Rose 37% in the week to 20 Dec to $0.133 after Ethena Pay's ENA locking feature launched on 17 Dec [KuCoin/Milk Road].",
+   "analysis": "Ethena is in a downtrend: price is 0.0% below its 50-day average and the 20-day average is below the 50-day. It moved +25.9% over 7 days and +20.3% over 30 days (RSI 57). It follows BTC closely (30-day correlation 0.42, beta 0.64: about 0.6% per 1% BTC move) and beat BTC by 17.5 points over 7 days. Funding is slightly negative (shorts pay) at -0.0069% per 8h; open interest +10.8% in 7 days. In similar past conditions (172 days), it closed higher 7 days later 35% of the time (all days: 41%); typical 7-day range $0.1041–$0.1379. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   }
  ],
  "prices": [
@@ -3789,4204 +3803,844 @@
    "ema50": 0.916
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-08-25",
-   "close": 694.41,
-   "ema20": 642.04,
-   "ema50": 614.21
+   "close": 767.8,
+   "ema20": 623.58,
+   "ema50": 551.8
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-08-26",
-   "close": 707.52,
-   "ema20": 648.27,
-   "ema50": 617.87
+   "close": 816.1,
+   "ema20": 641.92,
+   "ema50": 562.17
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-08-27",
-   "close": 711.85,
-   "ema20": 654.33,
-   "ema50": 621.55
+   "close": 810.0,
+   "ema20": 657.92,
+   "ema50": 571.89
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-08-28",
-   "close": 691.47,
-   "ema20": 657.87,
-   "ema50": 624.3
+   "close": 800.45,
+   "ema20": 671.5,
+   "ema50": 580.85
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-08-29",
-   "close": 692.58,
-   "ema20": 661.17,
-   "ema50": 626.97
+   "close": 841.6,
+   "ema20": 687.7,
+   "ema50": 591.07
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-08-30",
-   "close": 684.74,
-   "ema20": 663.42,
-   "ema50": 629.24
+   "close": 835.29,
+   "ema20": 701.75,
+   "ema50": 600.65
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-08-31",
-   "close": 691.44,
-   "ema20": 666.08,
-   "ema50": 631.68
+   "close": 848.1,
+   "ema20": 715.69,
+   "ema50": 610.36
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-01",
-   "close": 683.0,
-   "ema20": 667.7,
-   "ema50": 633.69
+   "close": 829.82,
+   "ema20": 726.56,
+   "ema50": 618.96
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-02",
-   "close": 688.84,
-   "ema20": 669.71,
-   "ema50": 635.85
+   "close": 815.53,
+   "ema20": 735.03,
+   "ema50": 626.67
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-03",
-   "close": 725.22,
-   "ema20": 675.0,
-   "ema50": 639.36
+   "close": 952.69,
+   "ema20": 755.76,
+   "ema50": 639.46
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-04",
-   "close": 721.37,
-   "ema20": 679.41,
-   "ema50": 642.57
+   "close": 1023.0,
+   "ema20": 781.21,
+   "ema50": 654.49
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-05",
-   "close": 766.53,
-   "ema20": 687.71,
-   "ema50": 647.44
+   "close": 1026.0,
+   "ema20": 804.52,
+   "ema50": 669.06
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-06",
-   "close": 753.0,
-   "ema20": 693.93,
-   "ema50": 651.58
+   "close": 1228.0,
+   "ema20": 844.81,
+   "ema50": 690.96
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-07",
-   "close": 739.98,
-   "ema20": 698.31,
-   "ema50": 655.04
+   "close": 1140.0,
+   "ema20": 872.94,
+   "ema50": 708.58
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-08",
-   "close": 752.02,
-   "ema20": 703.43,
-   "ema50": 658.85
+   "close": 1178.0,
+   "ema20": 901.98,
+   "ema50": 726.98
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-09",
-   "close": 722.64,
-   "ema20": 705.26,
-   "ema50": 661.35
+   "close": 1244.0,
+   "ema20": 934.58,
+   "ema50": 747.27
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-10",
-   "close": 708.72,
-   "ema20": 705.59,
-   "ema50": 663.2
+   "close": 1080.0,
+   "ema20": 948.42,
+   "ema50": 760.31
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-11",
-   "close": 726.75,
-   "ema20": 707.6,
-   "ema50": 665.7
+   "close": 1165.0,
+   "ema20": 969.04,
+   "ema50": 776.18
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-12",
-   "close": 727.59,
-   "ema20": 709.51,
-   "ema50": 668.12
+   "close": 1123.0,
+   "ema20": 983.71,
+   "ema50": 789.78
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-13",
-   "close": 716.41,
-   "ema20": 710.16,
-   "ema50": 670.02
+   "close": 1062.0,
+   "ema20": 991.21,
+   "ema50": 800.48
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-14",
-   "close": 720.42,
-   "ema20": 711.14,
-   "ema50": 671.99
+   "close": 1164.0,
+   "ema20": 1008.0,
+   "ema50": 814.72
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-15",
-   "close": 712.06,
-   "ema20": 711.23,
-   "ema50": 673.57
+   "close": 1110.0,
+   "ema20": 1017.0,
+   "ema50": 826.32
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-16",
-   "close": 725.92,
-   "ema20": 712.63,
-   "ema50": 675.62
+   "close": 1338.0,
+   "ema20": 1048.0,
+   "ema50": 846.38
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-17",
-   "close": 738.36,
-   "ema20": 715.08,
-   "ema50": 678.08
+   "close": 1467.0,
+   "ema20": 1088.0,
+   "ema50": 870.71
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-18",
-   "close": 761.31,
-   "ema20": 719.48,
-   "ema50": 681.34
+   "close": 1562.0,
+   "ema20": 1133.0,
+   "ema50": 897.82
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-19",
-   "close": 762.02,
-   "ema20": 723.53,
-   "ema50": 684.51
+   "close": 1471.0,
+   "ema20": 1165.0,
+   "ema50": 920.3
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-20",
-   "close": 772.56,
-   "ema20": 728.2,
-   "ema50": 687.96
+   "close": 1509.0,
+   "ema20": 1198.0,
+   "ema50": 943.39
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-21",
-   "close": 799.41,
-   "ema20": 734.98,
-   "ema50": 692.33
+   "close": 1471.0,
+   "ema20": 1224.0,
+   "ema50": 964.1
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-22",
-   "close": 788.38,
-   "ema20": 740.07,
-   "ema50": 696.1
+   "close": 1630.0,
+   "ema20": 1263.0,
+   "ema50": 990.21
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-23",
-   "close": 767.38,
-   "ema20": 742.67,
-   "ema50": 698.89
+   "close": 1498.0,
+   "ema20": 1285.0,
+   "ema50": 1010.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-24",
-   "close": 776.69,
-   "ema20": 745.91,
-   "ema50": 701.94
+   "close": 1547.0,
+   "ema20": 1310.0,
+   "ema50": 1031.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-25",
-   "close": 777.13,
-   "ema20": 748.88,
-   "ema50": 704.89
+   "close": 1556.0,
+   "ema20": 1333.0,
+   "ema50": 1052.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-26",
-   "close": 773.59,
-   "ema20": 751.24,
-   "ema50": 707.59
+   "close": 1653.0,
+   "ema20": 1364.0,
+   "ema50": 1075.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-27",
-   "close": 778.9,
-   "ema20": 753.87,
-   "ema50": 710.38
+   "close": 1587.0,
+   "ema20": 1385.0,
+   "ema50": 1095.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-28",
-   "close": 763.96,
-   "ema20": 754.83,
-   "ema50": 712.48
+   "close": 1483.0,
+   "ema20": 1395.0,
+   "ema50": 1111.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-29",
-   "close": 758.66,
-   "ema20": 755.2,
-   "ema50": 714.29
+   "close": 1417.0,
+   "ema20": 1397.0,
+   "ema50": 1123.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-09-30",
-   "close": 769.27,
-   "ema20": 756.54,
-   "ema50": 716.45
+   "close": 1438.0,
+   "ema20": 1401.0,
+   "ema50": 1135.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-01",
-   "close": 771.75,
-   "ema20": 757.99,
-   "ema50": 718.62
+   "close": 1336.0,
+   "ema20": 1394.0,
+   "ema50": 1143.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-02",
-   "close": 768.25,
-   "ema20": 758.96,
-   "ema50": 720.57
+   "close": 1301.0,
+   "ema20": 1386.0,
+   "ema50": 1149.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-03",
-   "close": 786.88,
-   "ema20": 761.62,
-   "ema50": 723.17
+   "close": 1305.0,
+   "ema20": 1378.0,
+   "ema50": 1155.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-04",
-   "close": 795.43,
-   "ema20": 764.84,
-   "ema50": 726.0
+   "close": 1352.0,
+   "ema20": 1376.0,
+   "ema50": 1163.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-05",
-   "close": 786.43,
-   "ema20": 766.9,
-   "ema50": 728.37
+   "close": 1338.0,
+   "ema20": 1372.0,
+   "ema50": 1170.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-06",
-   "close": 779.5,
-   "ema20": 768.1,
-   "ema50": 730.37
+   "close": 1367.0,
+   "ema20": 1371.0,
+   "ema50": 1178.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-07",
-   "close": 772.45,
-   "ema20": 768.51,
-   "ema50": 732.02
+   "close": 1328.0,
+   "ema20": 1367.0,
+   "ema50": 1183.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-08",
-   "close": 736.08,
-   "ema20": 765.42,
-   "ema50": 732.18
+   "close": 1187.0,
+   "ema20": 1350.0,
+   "ema50": 1184.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-09",
-   "close": 742.32,
-   "ema20": 763.22,
-   "ema50": 732.58
+   "close": 1206.0,
+   "ema20": 1336.0,
+   "ema50": 1184.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-10",
-   "close": 750.15,
-   "ema20": 761.98,
-   "ema50": 733.27
+   "close": 1222.0,
+   "ema20": 1325.0,
+   "ema50": 1186.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-11",
-   "close": 754.24,
-   "ema20": 761.24,
-   "ema50": 734.09
+   "close": 1277.0,
+   "ema20": 1321.0,
+   "ema50": 1189.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-12",
-   "close": 732.91,
-   "ema20": 758.54,
-   "ema50": 734.05
+   "close": 1167.0,
+   "ema20": 1306.0,
+   "ema50": 1189.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-13",
-   "close": 741.72,
-   "ema20": 756.94,
-   "ema50": 734.35
+   "close": 1219.0,
+   "ema20": 1298.0,
+   "ema50": 1190.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-14",
-   "close": 730.56,
-   "ema20": 754.43,
-   "ema50": 734.2
+   "close": 1148.0,
+   "ema20": 1284.0,
+   "ema50": 1188.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-15",
-   "close": 729.66,
-   "ema20": 752.07,
-   "ema50": 734.02
+   "close": 1221.0,
+   "ema20": 1278.0,
+   "ema50": 1189.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-16",
-   "close": 721.58,
-   "ema20": 749.17,
-   "ema50": 733.53
+   "close": 1149.0,
+   "ema20": 1265.0,
+   "ema50": 1188.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-17",
-   "close": 718.02,
-   "ema20": 746.2,
-   "ema50": 732.92
+   "close": 1127.0,
+   "ema20": 1252.0,
+   "ema50": 1185.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-18",
-   "close": 723.36,
-   "ema20": 744.02,
-   "ema50": 732.55
+   "close": 1131.0,
+   "ema20": 1241.0,
+   "ema50": 1183.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-19",
-   "close": 732.13,
-   "ema20": 742.89,
-   "ema50": 732.53
+   "close": 1152.0,
+   "ema20": 1232.0,
+   "ema50": 1182.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-20",
-   "close": 741.69,
-   "ema20": 742.78,
-   "ema50": 732.89
+   "close": 1257.0,
+   "ema20": 1235.0,
+   "ema50": 1185.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-21",
-   "close": 746.31,
-   "ema20": 743.11,
-   "ema50": 733.42
+   "close": 1316.0,
+   "ema20": 1242.0,
+   "ema50": 1190.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-22",
-   "close": 731.28,
-   "ema20": 741.99,
-   "ema50": 733.33
+   "close": 1219.0,
+   "ema20": 1240.0,
+   "ema50": 1191.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-23",
-   "close": 739.59,
-   "ema20": 741.76,
-   "ema50": 733.58
+   "close": 1183.0,
+   "ema20": 1235.0,
+   "ema50": 1191.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-24",
-   "close": 740.0,
-   "ema20": 741.59,
-   "ema50": 733.83
+   "close": 1208.0,
+   "ema20": 1232.0,
+   "ema50": 1192.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-25",
-   "close": 738.69,
-   "ema20": 741.31,
-   "ema50": 734.02
+   "close": 1214.0,
+   "ema20": 1230.0,
+   "ema50": 1193.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-26",
-   "close": 742.88,
-   "ema20": 741.46,
-   "ema50": 734.37
+   "close": 1233.0,
+   "ema20": 1231.0,
+   "ema50": 1194.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-27",
-   "close": 744.94,
-   "ema20": 741.79,
-   "ema50": 734.78
+   "close": 1310.0,
+   "ema20": 1238.0,
+   "ema50": 1199.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-28",
-   "close": 759.85,
-   "ema20": 743.51,
-   "ema50": 735.77
+   "close": 1311.0,
+   "ema20": 1245.0,
+   "ema50": 1203.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-29",
-   "close": 698.46,
-   "ema20": 739.22,
-   "ema50": 734.3
+   "close": 1223.0,
+   "ema20": 1243.0,
+   "ema50": 1204.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-30",
-   "close": 704.42,
-   "ema20": 735.91,
-   "ema50": 733.13
+   "close": 1270.0,
+   "ema20": 1246.0,
+   "ema50": 1206.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-10-31",
-   "close": 703.95,
-   "ema20": 732.87,
-   "ema50": 731.99
+   "close": 1251.0,
+   "ema20": 1246.0,
+   "ema50": 1208.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-01",
-   "close": 712.69,
-   "ema20": 730.94,
-   "ema50": 731.23
+   "close": 1235.0,
+   "ema20": 1245.0,
+   "ema50": 1209.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-02",
-   "close": 699.25,
-   "ema20": 727.93,
-   "ema50": 729.98
+   "close": 1135.0,
+   "ema20": 1235.0,
+   "ema50": 1206.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-03",
-   "close": 698.14,
-   "ema20": 725.09,
-   "ema50": 728.73
+   "close": 1219.0,
+   "ema20": 1233.0,
+   "ema50": 1207.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-04",
-   "close": 719.99,
-   "ema20": 724.6,
-   "ema50": 728.39
+   "close": 1297.0,
+   "ema20": 1239.0,
+   "ema50": 1210.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-05",
-   "close": 689.72,
-   "ema20": 721.28,
-   "ema50": 726.87
+   "close": 1281.0,
+   "ema20": 1243.0,
+   "ema50": 1213.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-06",
-   "close": 693.67,
-   "ema20": 718.65,
-   "ema50": 725.57
+   "close": 1323.0,
+   "ema20": 1251.0,
+   "ema50": 1217.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-07",
-   "close": 696.2,
-   "ema20": 716.51,
-   "ema50": 724.42
+   "close": 1262.0,
+   "ema20": 1252.0,
+   "ema50": 1219.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-08",
-   "close": 685.21,
-   "ema20": 713.53,
-   "ema50": 722.88
+   "close": 1214.0,
+   "ema20": 1248.0,
+   "ema50": 1219.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-09",
-   "close": 691.44,
-   "ema20": 711.43,
-   "ema50": 721.65
+   "close": 1164.0,
+   "ema20": 1240.0,
+   "ema50": 1217.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-10",
-   "close": 680.58,
-   "ema20": 708.49,
-   "ema50": 720.03
+   "close": 1045.0,
+   "ema20": 1222.0,
+   "ema50": 1210.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-11",
-   "close": 679.76,
-   "ema20": 705.75,
-   "ema50": 718.46
+   "close": 964.38,
+   "ema20": 1197.0,
+   "ema50": 1200.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-12",
-   "close": 656.97,
-   "ema20": 701.11,
-   "ema50": 716.04
+   "close": 957.33,
+   "ema20": 1174.0,
+   "ema50": 1191.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-13",
-   "close": 630.31,
-   "ema20": 694.36,
-   "ema50": 712.68
+   "close": 934.44,
+   "ema20": 1151.0,
+   "ema50": 1181.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-14",
-   "close": 581.9,
-   "ema20": 683.65,
-   "ema50": 707.55
+   "close": 863.91,
+   "ema20": 1124.0,
+   "ema50": 1168.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-15",
-   "close": 596.79,
-   "ema20": 675.38,
-   "ema50": 703.21
+   "close": 916.03,
+   "ema20": 1104.0,
+   "ema50": 1158.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-16",
-   "close": 591.23,
-   "ema20": 667.37,
-   "ema50": 698.82
+   "close": 904.64,
+   "ema20": 1085.0,
+   "ema50": 1149.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-17",
-   "close": 597.47,
-   "ema20": 660.71,
-   "ema50": 694.84
+   "close": 968.54,
+   "ema20": 1074.0,
+   "ema50": 1141.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-18",
-   "close": 582.71,
-   "ema20": 653.28,
-   "ema50": 690.45
+   "close": 913.66,
+   "ema20": 1059.0,
+   "ema50": 1133.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-19",
-   "close": 580.25,
-   "ema20": 646.33,
-   "ema50": 686.13
+   "close": 894.36,
+   "ema20": 1043.0,
+   "ema50": 1123.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-20",
-   "close": 540.84,
-   "ema20": 636.28,
-   "ema50": 680.43
+   "close": 760.3,
+   "ema20": 1016.0,
+   "ema50": 1109.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-21",
-   "close": 548.61,
-   "ema20": 627.93,
-   "ema50": 675.26
+   "close": 779.96,
+   "ema20": 993.69,
+   "ema50": 1096.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-22",
-   "close": 559.59,
-   "ema20": 621.42,
-   "ema50": 670.72
+   "close": 798.63,
+   "ema20": 975.12,
+   "ema50": 1084.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-23",
-   "close": 556.65,
-   "ema20": 615.25,
-   "ema50": 666.25
+   "close": 776.93,
+   "ema20": 956.24,
+   "ema50": 1072.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-24",
-   "close": 548.62,
-   "ema20": 608.91,
-   "ema50": 661.64
+   "close": 739.77,
+   "ema20": 935.62,
+   "ema50": 1059.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-25",
-   "close": 554.03,
-   "ema20": 603.68,
-   "ema50": 657.42
+   "close": 771.41,
+   "ema20": 919.98,
+   "ema50": 1048.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-26",
-   "close": 554.21,
-   "ema20": 598.97,
-   "ema50": 653.37
+   "close": 682.52,
+   "ema20": 897.37,
+   "ema50": 1034.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-27",
-   "close": 554.72,
-   "ema20": 594.75,
-   "ema50": 649.5
+   "close": 735.54,
+   "ema20": 881.96,
+   "ema50": 1022.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-28",
-   "close": 552.27,
-   "ema20": 590.71,
-   "ema50": 645.69
+   "close": 719.73,
+   "ema20": 866.51,
+   "ema50": 1010.0
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-29",
-   "close": 555.1,
-   "ema20": 587.32,
-   "ema50": 642.13
+   "close": 751.58,
+   "ema20": 855.56,
+   "ema50": 999.99
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-11-30",
-   "close": 554.72,
-   "ema20": 584.21,
-   "ema50": 638.71
+   "close": 844.36,
+   "ema20": 854.49,
+   "ema50": 993.89
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-01",
-   "close": 565.92,
-   "ema20": 582.47,
-   "ema50": 635.85
+   "close": 826.75,
+   "ema20": 851.85,
+   "ema50": 987.33
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-02",
-   "close": 559.0,
-   "ema20": 580.24,
-   "ema50": 632.84
+   "close": 770.52,
+   "ema20": 844.11,
+   "ema50": 978.83
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-03",
-   "close": 519.16,
-   "ema20": 574.42,
-   "ema50": 628.38
+   "close": 944.41,
+   "ema20": 853.66,
+   "ema50": 977.48
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-04",
-   "close": 430.47,
-   "ema20": 560.71,
-   "ema50": 620.62
+   "close": 913.9,
+   "ema20": 859.4,
+   "ema50": 974.99
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-05",
-   "close": 425.13,
-   "ema20": 547.8,
-   "ema50": 612.95
+   "close": 827.16,
+   "ema20": 856.33,
+   "ema50": 969.19
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-06",
-   "close": 458.57,
-   "ema20": 539.3,
-   "ema50": 606.9
+   "close": 818.18,
+   "ema20": 852.69,
+   "ema50": 963.27
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-07",
-   "close": 450.27,
-   "ema20": 530.82,
-   "ema50": 600.76
+   "close": 740.59,
+   "ema20": 842.02,
+   "ema50": 954.54
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-08",
-   "close": 446.55,
-   "ema20": 522.79,
-   "ema50": 594.71
+   "close": 769.84,
+   "ema20": 835.14,
+   "ema50": 947.29
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-09",
-   "close": 457.89,
-   "ema20": 516.61,
-   "ema50": 589.34
+   "close": 795.24,
+   "ema20": 831.34,
+   "ema50": 941.33
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-10",
-   "close": 440.71,
-   "ema20": 509.38,
-   "ema50": 583.52
+   "close": 748.65,
+   "ema20": 823.47,
+   "ema50": 933.77
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-11",
-   "close": 445.79,
-   "ema20": 503.33,
-   "ema50": 578.11
+   "close": 717.36,
+   "ema20": 813.36,
+   "ema50": 925.29
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-12",
-   "close": 449.78,
-   "ema20": 498.23,
-   "ema50": 573.08
+   "close": 714.92,
+   "ema20": 803.99,
+   "ema50": 917.04
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-13",
-   "close": 449.19,
-   "ema20": 493.56,
-   "ema50": 568.22
+   "close": 722.08,
+   "ema20": 796.19,
+   "ema50": 909.39
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-14",
-   "close": 435.18,
-   "ema20": 488.0,
-   "ema50": 563.01
+   "close": 633.49,
+   "ema20": 780.69,
+   "ema50": 898.57
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-15",
-   "close": 430.75,
-   "ema20": 482.55,
-   "ema50": 557.82
+   "close": 618.12,
+   "ema20": 765.21,
+   "ema50": 887.57
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-16",
-   "close": 430.38,
-   "ema20": 477.58,
-   "ema50": 552.82
+   "close": 652.18,
+   "ema20": 754.44,
+   "ema50": 878.34
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-17",
-   "close": 435.6,
-   "ema20": 473.58,
-   "ema50": 548.22
+   "close": 657.2,
+   "ema20": 745.18,
+   "ema50": 869.67
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-18",
-   "close": 443.0,
-   "ema20": 470.67,
-   "ema50": 544.1
+   "close": 675.3,
+   "ema20": 738.53,
+   "ema50": 862.05
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-19",
-   "close": 454.5,
-   "ema20": 469.13,
-   "ema50": 540.58
+   "close": 681.1,
+   "ema20": 733.06,
+   "ema50": 854.95
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-20",
-   "close": 451.3,
-   "ema20": 467.43,
-   "ema50": 537.08
+   "close": 667.9,
+   "ema20": 726.85,
+   "ema50": 847.62
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-21",
-   "close": 441.4,
-   "ema20": 464.95,
-   "ema50": 533.33
+   "close": 610.2,
+   "ema20": 715.74,
+   "ema50": 838.31
   },
   {
-   "asset": "BNB",
+   "asset": "ZEC",
    "date": "2026-12-22",
-   "close": 461.2,
-   "ema20": 464.59,
-   "ema50": 530.5
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-08-25",
-   "close": 0.0857,
-   "ema20": 0.07902,
-   "ema50": 0.07673
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-08-26",
-   "close": 0.0877,
-   "ema20": 0.07985,
-   "ema50": 0.07716
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-08-27",
-   "close": 0.08914,
-   "ema20": 0.08073,
-   "ema50": 0.07763
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-08-28",
-   "close": 0.08524,
-   "ema20": 0.08116,
-   "ema50": 0.07792
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-08-29",
-   "close": 0.08529,
-   "ema20": 0.08156,
-   "ema50": 0.07821
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-08-30",
-   "close": 0.08205,
-   "ema20": 0.0816,
-   "ema50": 0.07836
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-08-31",
-   "close": 0.08285,
-   "ema20": 0.08172,
-   "ema50": 0.07854
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-01",
-   "close": 0.08167,
-   "ema20": 0.08172,
-   "ema50": 0.07866
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-02",
-   "close": 0.08176,
-   "ema20": 0.08172,
-   "ema50": 0.07878
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-03",
-   "close": 0.08782,
-   "ema20": 0.0823,
-   "ema50": 0.07914
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-04",
-   "close": 0.08477,
-   "ema20": 0.08254,
-   "ema50": 0.07936
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-05",
-   "close": 0.08969,
-   "ema20": 0.08322,
-   "ema50": 0.07977
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-06",
-   "close": 0.09092,
-   "ema20": 0.08395,
-   "ema50": 0.0802
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-07",
-   "close": 0.09051,
-   "ema20": 0.08458,
-   "ema50": 0.08061
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-08",
-   "close": 0.09005,
-   "ema20": 0.0851,
-   "ema50": 0.08098
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-09",
-   "close": 0.08616,
-   "ema20": 0.0852,
-   "ema50": 0.08118
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-10",
-   "close": 0.08291,
-   "ema20": 0.08498,
-   "ema50": 0.08125
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-11",
-   "close": 0.0843,
-   "ema20": 0.08492,
-   "ema50": 0.08137
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-12",
-   "close": 0.08483,
-   "ema20": 0.08491,
-   "ema50": 0.0815
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-13",
-   "close": 0.0824,
-   "ema20": 0.08467,
-   "ema50": 0.08154
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-14",
-   "close": 0.08366,
-   "ema20": 0.08457,
-   "ema50": 0.08162
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-15",
-   "close": 0.08008,
-   "ema20": 0.08414,
-   "ema50": 0.08156
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-16",
-   "close": 0.08091,
-   "ema20": 0.08384,
-   "ema50": 0.08154
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-17",
-   "close": 0.08172,
-   "ema20": 0.08364,
-   "ema50": 0.08154
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-18",
-   "close": 0.08747,
-   "ema20": 0.084,
-   "ema50": 0.08178
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-19",
-   "close": 0.08772,
-   "ema20": 0.08435,
-   "ema50": 0.08201
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-20",
-   "close": 0.0873,
-   "ema20": 0.08464,
-   "ema50": 0.08222
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-21",
-   "close": 0.09986,
-   "ema20": 0.08608,
-   "ema50": 0.08291
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-22",
-   "close": 0.1004,
-   "ema20": 0.08745,
-   "ema50": 0.0836
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-23",
-   "close": 0.09272,
-   "ema20": 0.08795,
-   "ema50": 0.08395
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-24",
-   "close": 0.09579,
-   "ema20": 0.0887,
-   "ema50": 0.08442
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-25",
-   "close": 0.09897,
-   "ema20": 0.08968,
-   "ema50": 0.08499
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-26",
-   "close": 0.09673,
-   "ema20": 0.09035,
-   "ema50": 0.08545
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-27",
-   "close": 0.0969,
-   "ema20": 0.09097,
-   "ema50": 0.0859
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-28",
-   "close": 0.09396,
-   "ema20": 0.09126,
-   "ema50": 0.08621
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-29",
-   "close": 0.09389,
-   "ema20": 0.09151,
-   "ema50": 0.08651
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-09-30",
-   "close": 0.09456,
-   "ema20": 0.0918,
-   "ema50": 0.08683
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-01",
-   "close": 0.09437,
-   "ema20": 0.09204,
-   "ema50": 0.08713
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-02",
-   "close": 0.09293,
-   "ema20": 0.09213,
-   "ema50": 0.08735
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-03",
-   "close": 0.09282,
-   "ema20": 0.09219,
-   "ema50": 0.08757
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-04",
-   "close": 0.09591,
-   "ema20": 0.09255,
-   "ema50": 0.0879
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-05",
-   "close": 0.09542,
-   "ema20": 0.09282,
-   "ema50": 0.08819
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-06",
-   "close": 0.09369,
-   "ema20": 0.0929,
-   "ema50": 0.08841
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-07",
-   "close": 0.08904,
-   "ema20": 0.09254,
-   "ema50": 0.08843
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-08",
-   "close": 0.08404,
-   "ema20": 0.09173,
-   "ema50": 0.08826
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-09",
-   "close": 0.08539,
-   "ema20": 0.09112,
-   "ema50": 0.08815
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-10",
-   "close": 0.08577,
-   "ema20": 0.09061,
-   "ema50": 0.08805
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-11",
-   "close": 0.08679,
-   "ema20": 0.09025,
-   "ema50": 0.088
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-12",
-   "close": 0.08223,
-   "ema20": 0.08949,
-   "ema50": 0.08778
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-13",
-   "close": 0.08439,
-   "ema20": 0.089,
-   "ema50": 0.08764
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-14",
-   "close": 0.08186,
-   "ema20": 0.08832,
-   "ema50": 0.08742
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-15",
-   "close": 0.08115,
-   "ema20": 0.08764,
-   "ema50": 0.08717
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-16",
-   "close": 0.08095,
-   "ema20": 0.087,
-   "ema50": 0.08693
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-17",
-   "close": 0.07937,
-   "ema20": 0.08627,
-   "ema50": 0.08663
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-18",
-   "close": 0.07944,
-   "ema20": 0.08562,
-   "ema50": 0.08635
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-19",
-   "close": 0.07975,
-   "ema20": 0.08506,
-   "ema50": 0.08609
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-20",
-   "close": 0.08187,
-   "ema20": 0.08476,
-   "ema50": 0.08593
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-21",
-   "close": 0.08197,
-   "ema20": 0.08449,
-   "ema50": 0.08577
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-22",
-   "close": 0.07882,
-   "ema20": 0.08395,
-   "ema50": 0.0855
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-23",
-   "close": 0.07864,
-   "ema20": 0.08345,
-   "ema50": 0.08523
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-24",
-   "close": 0.07766,
-   "ema20": 0.0829,
-   "ema50": 0.08493
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-25",
-   "close": 0.07693,
-   "ema20": 0.08233,
-   "ema50": 0.08462
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-26",
-   "close": 0.07777,
-   "ema20": 0.08189,
-   "ema50": 0.08435
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-27",
-   "close": 0.07908,
-   "ema20": 0.08163,
-   "ema50": 0.08414
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-28",
-   "close": 0.07977,
-   "ema20": 0.08145,
-   "ema50": 0.08397
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-29",
-   "close": 0.07527,
-   "ema20": 0.08086,
-   "ema50": 0.08363
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-30",
-   "close": 0.07596,
-   "ema20": 0.08039,
-   "ema50": 0.08333
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-10-31",
-   "close": 0.07563,
-   "ema20": 0.07994,
-   "ema50": 0.08303
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-01",
-   "close": 0.07552,
-   "ema20": 0.07952,
-   "ema50": 0.08273
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-02",
-   "close": 0.07423,
-   "ema20": 0.07902,
-   "ema50": 0.0824
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-03",
-   "close": 0.07521,
-   "ema20": 0.07865,
-   "ema50": 0.08212
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-04",
-   "close": 0.07708,
-   "ema20": 0.0785,
-   "ema50": 0.08192
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-05",
-   "close": 0.07117,
-   "ema20": 0.0778,
-   "ema50": 0.0815
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-06",
-   "close": 0.07243,
-   "ema20": 0.07729,
-   "ema50": 0.08114
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-07",
-   "close": 0.07165,
-   "ema20": 0.07676,
-   "ema50": 0.08077
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-08",
-   "close": 0.06896,
-   "ema20": 0.07601,
-   "ema50": 0.08031
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-09",
-   "close": 0.07007,
-   "ema20": 0.07545,
-   "ema50": 0.07991
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-10",
-   "close": 0.06804,
-   "ema20": 0.07474,
-   "ema50": 0.07944
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-11",
-   "close": 0.06751,
-   "ema20": 0.07405,
-   "ema50": 0.07897
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-12",
-   "close": 0.06651,
-   "ema20": 0.07333,
-   "ema50": 0.07848
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-13",
-   "close": 0.06454,
-   "ema20": 0.0725,
-   "ema50": 0.07794
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-14",
-   "close": 0.05737,
-   "ema20": 0.07106,
-   "ema50": 0.07713
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-15",
-   "close": 0.05987,
-   "ema20": 0.06999,
-   "ema50": 0.07645
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-16",
-   "close": 0.05893,
-   "ema20": 0.06894,
-   "ema50": 0.07577
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-17",
-   "close": 0.06014,
-   "ema20": 0.0681,
-   "ema50": 0.07515
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-18",
-   "close": 0.05878,
-   "ema20": 0.06721,
-   "ema50": 0.07451
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-19",
-   "close": 0.05823,
-   "ema20": 0.06636,
-   "ema50": 0.07387
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-20",
-   "close": 0.05439,
-   "ema20": 0.06522,
-   "ema50": 0.07311
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-21",
-   "close": 0.0553,
-   "ema20": 0.06427,
-   "ema50": 0.07241
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-22",
-   "close": 0.05537,
-   "ema20": 0.06342,
-   "ema50": 0.07174
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-23",
-   "close": 0.0564,
-   "ema20": 0.06276,
-   "ema50": 0.07114
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-24",
-   "close": 0.05532,
-   "ema20": 0.06205,
-   "ema50": 0.07052
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-25",
-   "close": 0.05605,
-   "ema20": 0.06148,
-   "ema50": 0.06995
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-26",
-   "close": 0.05648,
-   "ema20": 0.061,
-   "ema50": 0.06942
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-27",
-   "close": 0.05775,
-   "ema20": 0.06069,
-   "ema50": 0.06897
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-28",
-   "close": 0.05677,
-   "ema20": 0.06032,
-   "ema50": 0.06849
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-29",
-   "close": 0.0575,
-   "ema20": 0.06005,
-   "ema50": 0.06806
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-11-30",
-   "close": 0.05933,
-   "ema20": 0.05998,
-   "ema50": 0.06771
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-01",
-   "close": 0.05873,
-   "ema20": 0.05986,
-   "ema50": 0.06736
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-02",
-   "close": 0.05778,
-   "ema20": 0.05966,
-   "ema50": 0.06699
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-03",
-   "close": 0.05643,
-   "ema20": 0.05935,
-   "ema50": 0.06657
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-04",
-   "close": 0.04704,
-   "ema20": 0.05818,
-   "ema50": 0.06581
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-05",
-   "close": 0.04457,
-   "ema20": 0.05689,
-   "ema50": 0.06497
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-06",
-   "close": 0.04905,
-   "ema20": 0.05614,
-   "ema50": 0.06435
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-07",
-   "close": 0.04858,
-   "ema20": 0.05542,
-   "ema50": 0.06373
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-08",
-   "close": 0.04856,
-   "ema20": 0.05477,
-   "ema50": 0.06314
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-09",
-   "close": 0.04937,
-   "ema20": 0.05425,
-   "ema50": 0.0626
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-10",
-   "close": 0.04694,
-   "ema20": 0.05356,
-   "ema50": 0.06198
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-11",
-   "close": 0.04733,
-   "ema20": 0.05296,
-   "ema50": 0.06141
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-12",
-   "close": 0.04758,
-   "ema20": 0.05245,
-   "ema50": 0.06087
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-13",
-   "close": 0.04789,
-   "ema20": 0.05202,
-   "ema50": 0.06036
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-14",
-   "close": 0.0458,
-   "ema20": 0.05142,
-   "ema50": 0.05979
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-15",
-   "close": 0.04418,
-   "ema20": 0.05073,
-   "ema50": 0.05917
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-16",
-   "close": 0.04407,
-   "ema20": 0.0501,
-   "ema50": 0.05858
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-17",
-   "close": 0.04567,
-   "ema20": 0.04968,
-   "ema50": 0.05808
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-18",
-   "close": 0.04793,
-   "ema20": 0.04951,
-   "ema50": 0.05768
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-19",
-   "close": 0.05015,
-   "ema20": 0.04957,
-   "ema50": 0.05738
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-20",
-   "close": 0.04884,
-   "ema20": 0.0495,
-   "ema50": 0.05705
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-21",
-   "close": 0.04777,
-   "ema20": 0.04934,
-   "ema50": 0.05668
-  },
-  {
-   "asset": "DOGE",
-   "date": "2026-12-22",
-   "close": 0.05125,
-   "ema20": 0.04952,
-   "ema50": 0.05647
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-08-25",
-   "close": 0.2091,
-   "ema20": 0.1982,
-   "ema50": 0.1882
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-08-26",
-   "close": 0.2124,
-   "ema20": 0.1995,
-   "ema50": 0.1891
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-08-27",
-   "close": 0.2138,
-   "ema20": 0.2009,
-   "ema50": 0.1901
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-08-28",
-   "close": 0.2031,
-   "ema20": 0.2011,
-   "ema50": 0.1906
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-08-29",
-   "close": 0.2018,
-   "ema20": 0.2012,
-   "ema50": 0.1911
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-08-30",
-   "close": 0.1927,
-   "ema20": 0.2004,
-   "ema50": 0.1911
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-08-31",
-   "close": 0.1978,
-   "ema20": 0.2001,
-   "ema50": 0.1914
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-01",
-   "close": 0.1967,
-   "ema20": 0.1998,
-   "ema50": 0.1916
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-02",
-   "close": 0.2012,
-   "ema20": 0.1999,
-   "ema50": 0.192
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-03",
-   "close": 0.2211,
-   "ema20": 0.2019,
-   "ema50": 0.1931
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-04",
-   "close": 0.2113,
-   "ema20": 0.2028,
-   "ema50": 0.1938
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-05",
-   "close": 0.2183,
-   "ema20": 0.2043,
-   "ema50": 0.1948
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-06",
-   "close": 0.2234,
-   "ema20": 0.2061,
-   "ema50": 0.1959
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-07",
-   "close": 0.2205,
-   "ema20": 0.2075,
-   "ema50": 0.1969
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-08",
-   "close": 0.2195,
-   "ema20": 0.2086,
-   "ema50": 0.1978
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-09",
-   "close": 0.2119,
-   "ema20": 0.2089,
-   "ema50": 0.1983
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-10",
-   "close": 0.2047,
-   "ema20": 0.2085,
-   "ema50": 0.1986
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-11",
-   "close": 0.2064,
-   "ema20": 0.2083,
-   "ema50": 0.1989
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-12",
-   "close": 0.2074,
-   "ema20": 0.2082,
-   "ema50": 0.1992
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-13",
-   "close": 0.2035,
-   "ema20": 0.2078,
-   "ema50": 0.1994
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-14",
-   "close": 0.2086,
-   "ema20": 0.2079,
-   "ema50": 0.1997
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-15",
-   "close": 0.1954,
-   "ema20": 0.2067,
-   "ema50": 0.1996
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-16",
-   "close": 0.1965,
-   "ema20": 0.2057,
-   "ema50": 0.1994
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-17",
-   "close": 0.2026,
-   "ema20": 0.2054,
-   "ema50": 0.1996
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-18",
-   "close": 0.2244,
-   "ema20": 0.2072,
-   "ema50": 0.2005
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-19",
-   "close": 0.2278,
-   "ema20": 0.2092,
-   "ema50": 0.2016
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-20",
-   "close": 0.2279,
-   "ema20": 0.211,
-   "ema50": 0.2026
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-21",
-   "close": 0.2451,
-   "ema20": 0.2142,
-   "ema50": 0.2043
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-22",
-   "close": 0.2543,
-   "ema20": 0.218,
-   "ema50": 0.2063
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-23",
-   "close": 0.2384,
-   "ema20": 0.22,
-   "ema50": 0.2075
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-24",
-   "close": 0.2477,
-   "ema20": 0.2226,
-   "ema50": 0.2091
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-25",
-   "close": 0.2588,
-   "ema20": 0.2261,
-   "ema50": 0.2111
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-26",
-   "close": 0.254,
-   "ema20": 0.2287,
-   "ema50": 0.2127
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-27",
-   "close": 0.2551,
-   "ema20": 0.2312,
-   "ema50": 0.2144
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-28",
-   "close": 0.2473,
-   "ema20": 0.2328,
-   "ema50": 0.2157
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-29",
-   "close": 0.2445,
-   "ema20": 0.2339,
-   "ema50": 0.2168
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-09-30",
-   "close": 0.2466,
-   "ema20": 0.2351,
-   "ema50": 0.218
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-01",
-   "close": 0.2464,
-   "ema20": 0.2362,
-   "ema50": 0.2191
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-02",
-   "close": 0.2444,
-   "ema20": 0.237,
-   "ema50": 0.2201
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-03",
-   "close": 0.2438,
-   "ema20": 0.2376,
-   "ema50": 0.221
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-04",
-   "close": 0.2597,
-   "ema20": 0.2397,
-   "ema50": 0.2225
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-05",
-   "close": 0.2704,
-   "ema20": 0.2426,
-   "ema50": 0.2244
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-06",
-   "close": 0.2674,
-   "ema20": 0.245,
-   "ema50": 0.2261
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-07",
-   "close": 0.2555,
-   "ema20": 0.246,
-   "ema50": 0.2273
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-08",
-   "close": 0.2322,
-   "ema20": 0.2447,
-   "ema50": 0.2274
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-09",
-   "close": 0.2431,
-   "ema20": 0.2445,
-   "ema50": 0.2281
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-10",
-   "close": 0.2492,
-   "ema20": 0.245,
-   "ema50": 0.2289
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-11",
-   "close": 0.2523,
-   "ema20": 0.2457,
-   "ema50": 0.2298
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-12",
-   "close": 0.2331,
-   "ema20": 0.2445,
-   "ema50": 0.2299
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-13",
-   "close": 0.236,
-   "ema20": 0.2437,
-   "ema50": 0.2302
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-14",
-   "close": 0.2302,
-   "ema20": 0.2424,
-   "ema50": 0.2302
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-15",
-   "close": 0.2301,
-   "ema20": 0.2412,
-   "ema50": 0.2302
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-16",
-   "close": 0.2257,
-   "ema20": 0.2397,
-   "ema50": 0.23
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-17",
-   "close": 0.2196,
-   "ema20": 0.2378,
-   "ema50": 0.2296
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-18",
-   "close": 0.2212,
-   "ema20": 0.2362,
-   "ema50": 0.2293
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-19",
-   "close": 0.2181,
-   "ema20": 0.2345,
-   "ema50": 0.2288
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-20",
-   "close": 0.224,
-   "ema20": 0.2335,
-   "ema50": 0.2286
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-21",
-   "close": 0.2252,
-   "ema20": 0.2327,
-   "ema50": 0.2285
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-22",
-   "close": 0.2123,
-   "ema20": 0.2308,
-   "ema50": 0.2279
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-23",
-   "close": 0.2109,
-   "ema20": 0.2289,
-   "ema50": 0.2272
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-24",
-   "close": 0.2082,
-   "ema20": 0.2269,
-   "ema50": 0.2265
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-25",
-   "close": 0.2042,
-   "ema20": 0.2247,
-   "ema50": 0.2256
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-26",
-   "close": 0.2067,
-   "ema20": 0.223,
-   "ema50": 0.2248
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-27",
-   "close": 0.206,
-   "ema20": 0.2214,
-   "ema50": 0.2241
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-28",
-   "close": 0.2061,
-   "ema20": 0.2199,
-   "ema50": 0.2234
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-29",
-   "close": 0.1904,
-   "ema20": 0.2171,
-   "ema50": 0.2221
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-30",
-   "close": 0.1952,
-   "ema20": 0.215,
-   "ema50": 0.221
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-10-31",
-   "close": 0.193,
-   "ema20": 0.2129,
-   "ema50": 0.2199
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-01",
-   "close": 0.1931,
-   "ema20": 0.2111,
-   "ema50": 0.2189
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-02",
-   "close": 0.1886,
-   "ema20": 0.2089,
-   "ema50": 0.2177
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-03",
-   "close": 0.1899,
-   "ema20": 0.2071,
-   "ema50": 0.2166
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-04",
-   "close": 0.1973,
-   "ema20": 0.2062,
-   "ema50": 0.2159
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-05",
-   "close": 0.1809,
-   "ema20": 0.2038,
-   "ema50": 0.2145
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-06",
-   "close": 0.1841,
-   "ema20": 0.2019,
-   "ema50": 0.2133
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-07",
-   "close": 0.1818,
-   "ema20": 0.2,
-   "ema50": 0.2121
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-08",
-   "close": 0.1753,
-   "ema20": 0.1976,
-   "ema50": 0.2106
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-09",
-   "close": 0.1774,
-   "ema20": 0.1957,
-   "ema50": 0.2093
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-10",
-   "close": 0.1738,
-   "ema20": 0.1936,
-   "ema50": 0.2079
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-11",
-   "close": 0.1745,
-   "ema20": 0.1918,
-   "ema50": 0.2066
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-12",
-   "close": 0.1744,
-   "ema20": 0.1901,
-   "ema50": 0.2054
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-13",
-   "close": 0.1686,
-   "ema20": 0.1881,
-   "ema50": 0.2039
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-14",
-   "close": 0.1478,
-   "ema20": 0.1843,
-   "ema50": 0.2017
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-15",
-   "close": 0.1555,
-   "ema20": 0.1815,
-   "ema50": 0.1999
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-16",
-   "close": 0.1532,
-   "ema20": 0.1788,
-   "ema50": 0.1981
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-17",
-   "close": 0.1554,
-   "ema20": 0.1766,
-   "ema50": 0.1964
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-18",
-   "close": 0.1514,
-   "ema20": 0.1742,
-   "ema50": 0.1946
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-19",
-   "close": 0.1519,
-   "ema20": 0.1721,
-   "ema50": 0.193
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-20",
-   "close": 0.1431,
-   "ema20": 0.1693,
-   "ema50": 0.191
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-21",
-   "close": 0.1444,
-   "ema20": 0.1669,
-   "ema50": 0.1892
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-22",
-   "close": 0.1448,
-   "ema20": 0.1648,
-   "ema50": 0.1874
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-23",
-   "close": 0.1486,
-   "ema20": 0.1633,
-   "ema50": 0.1859
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-24",
-   "close": 0.1446,
-   "ema20": 0.1615,
-   "ema50": 0.1843
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-25",
-   "close": 0.1459,
-   "ema20": 0.16,
-   "ema50": 0.1828
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-26",
-   "close": 0.1486,
-   "ema20": 0.1589,
-   "ema50": 0.1814
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-27",
-   "close": 0.1485,
-   "ema20": 0.1579,
-   "ema50": 0.1801
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-28",
-   "close": 0.1457,
-   "ema20": 0.1568,
-   "ema50": 0.1788
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-29",
-   "close": 0.1443,
-   "ema20": 0.1556,
-   "ema50": 0.1774
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-11-30",
-   "close": 0.1473,
-   "ema20": 0.1548,
-   "ema50": 0.1763
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-01",
-   "close": 0.1484,
-   "ema20": 0.1542,
-   "ema50": 0.1752
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-02",
-   "close": 0.1438,
-   "ema20": 0.1532,
-   "ema50": 0.1739
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-03",
-   "close": 0.1407,
-   "ema20": 0.152,
-   "ema50": 0.1726
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-04",
-   "close": 0.1216,
-   "ema20": 0.1491,
-   "ema50": 0.1706
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-05",
-   "close": 0.1222,
-   "ema20": 0.1465,
-   "ema50": 0.1687
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-06",
-   "close": 0.1291,
-   "ema20": 0.1449,
-   "ema50": 0.1672
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-07",
-   "close": 0.1292,
-   "ema20": 0.1434,
-   "ema50": 0.1657
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-08",
-   "close": 0.1277,
-   "ema20": 0.1419,
-   "ema50": 0.1642
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-09",
-   "close": 0.1307,
-   "ema20": 0.1408,
-   "ema50": 0.1629
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-10",
-   "close": 0.1243,
-   "ema20": 0.1393,
-   "ema50": 0.1614
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-11",
-   "close": 0.1251,
-   "ema20": 0.1379,
-   "ema50": 0.16
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-12",
-   "close": 0.1235,
-   "ema20": 0.1365,
-   "ema50": 0.1585
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-13",
-   "close": 0.1237,
-   "ema20": 0.1353,
-   "ema50": 0.1572
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-14",
-   "close": 0.1177,
-   "ema20": 0.1336,
-   "ema50": 0.1556
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-15",
-   "close": 0.1196,
-   "ema20": 0.1323,
-   "ema50": 0.1542
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-16",
-   "close": 0.1207,
-   "ema20": 0.1312,
-   "ema50": 0.1529
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-17",
-   "close": 0.1272,
-   "ema20": 0.1308,
-   "ema50": 0.1519
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-18",
-   "close": 0.1312,
-   "ema20": 0.1309,
-   "ema50": 0.1511
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-19",
-   "close": 0.1336,
-   "ema20": 0.1311,
-   "ema50": 0.1504
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-20",
-   "close": 0.1325,
-   "ema20": 0.1312,
-   "ema50": 0.1497
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-21",
-   "close": 0.1261,
-   "ema20": 0.1308,
-   "ema50": 0.1488
-  },
-  {
-   "asset": "ADA",
-   "date": "2026-12-22",
-   "close": 0.1304,
-   "ema20": 0.1307,
-   "ema50": 0.148
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-08-25",
-   "close": 11.29,
-   "ema20": 10.1,
-   "ema50": 9.2048
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-08-26",
-   "close": 11.62,
-   "ema20": 10.24,
-   "ema50": 9.2997
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-08-27",
-   "close": 11.92,
-   "ema20": 10.4,
-   "ema50": 9.4024
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-08-28",
-   "close": 11.43,
-   "ema20": 10.5,
-   "ema50": 9.4821
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-08-29",
-   "close": 11.46,
-   "ema20": 10.59,
-   "ema50": 9.5595
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-08-30",
-   "close": 11.14,
-   "ema20": 10.64,
-   "ema50": 9.6217
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-08-31",
-   "close": 11.32,
-   "ema20": 10.71,
-   "ema50": 9.6885
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-01",
-   "close": 11.23,
-   "ema20": 10.76,
-   "ema50": 9.7491
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-02",
-   "close": 11.12,
-   "ema20": 10.79,
-   "ema50": 9.8028
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-03",
-   "close": 11.83,
-   "ema20": 10.89,
-   "ema50": 9.8824
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-04",
-   "close": 11.63,
-   "ema20": 10.96,
-   "ema50": 9.951
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-05",
-   "close": 12.05,
-   "ema20": 11.07,
-   "ema50": 10.03
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-06",
-   "close": 13.23,
-   "ema20": 11.27,
-   "ema50": 10.16
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-07",
-   "close": 12.75,
-   "ema20": 11.41,
-   "ema50": 10.26
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-08",
-   "close": 12.52,
-   "ema20": 11.52,
-   "ema50": 10.35
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-09",
-   "close": 11.8,
-   "ema20": 11.55,
-   "ema50": 10.41
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-10",
-   "close": 11.45,
-   "ema20": 11.54,
-   "ema50": 10.45
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-11",
-   "close": 11.55,
-   "ema20": 11.54,
-   "ema50": 10.49
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-12",
-   "close": 11.51,
-   "ema20": 11.54,
-   "ema50": 10.53
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-13",
-   "close": 11.2,
-   "ema20": 11.5,
-   "ema50": 10.56
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-14",
-   "close": 11.52,
-   "ema20": 11.51,
-   "ema50": 10.59
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-15",
-   "close": 10.89,
-   "ema20": 11.45,
-   "ema50": 10.61
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-16",
-   "close": 11.06,
-   "ema20": 11.41,
-   "ema50": 10.62
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-17",
-   "close": 11.39,
-   "ema20": 11.41,
-   "ema50": 10.65
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-18",
-   "close": 12.23,
-   "ema20": 11.48,
-   "ema50": 10.72
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-19",
-   "close": 12.42,
-   "ema20": 11.57,
-   "ema50": 10.78
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-20",
-   "close": 12.52,
-   "ema20": 11.66,
-   "ema50": 10.85
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-21",
-   "close": 13.18,
-   "ema20": 11.81,
-   "ema50": 10.94
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-22",
-   "close": 13.05,
-   "ema20": 11.93,
-   "ema50": 11.02
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-23",
-   "close": 12.36,
-   "ema20": 11.97,
-   "ema50": 11.08
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-24",
-   "close": 13.22,
-   "ema20": 12.09,
-   "ema50": 11.16
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-25",
-   "close": 13.93,
-   "ema20": 12.26,
-   "ema50": 11.27
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-26",
-   "close": 14.15,
-   "ema20": 12.44,
-   "ema50": 11.38
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-27",
-   "close": 14.02,
-   "ema20": 12.59,
-   "ema50": 11.49
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-28",
-   "close": 15.45,
-   "ema20": 12.86,
-   "ema50": 11.64
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-29",
-   "close": 14.61,
-   "ema20": 13.03,
-   "ema50": 11.76
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-09-30",
-   "close": 14.37,
-   "ema20": 13.16,
-   "ema50": 11.86
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-01",
-   "close": 14.39,
-   "ema20": 13.27,
-   "ema50": 11.96
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-02",
-   "close": 13.79,
-   "ema20": 13.32,
-   "ema50": 12.03
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-03",
-   "close": 14.12,
-   "ema20": 13.4,
-   "ema50": 12.11
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-04",
-   "close": 14.28,
-   "ema20": 13.48,
-   "ema50": 12.2
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-05",
-   "close": 13.85,
-   "ema20": 13.52,
-   "ema50": 12.26
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-06",
-   "close": 13.96,
-   "ema20": 13.56,
-   "ema50": 12.33
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-07",
-   "close": 13.33,
-   "ema20": 13.54,
-   "ema50": 12.37
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-08",
-   "close": 12.71,
-   "ema20": 13.46,
-   "ema50": 12.38
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-09",
-   "close": 12.81,
-   "ema20": 13.4,
-   "ema50": 12.4
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-10",
-   "close": 13.01,
-   "ema20": 13.36,
-   "ema50": 12.42
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-11",
-   "close": 13.35,
-   "ema20": 13.36,
-   "ema50": 12.46
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-12",
-   "close": 12.62,
-   "ema20": 13.29,
-   "ema50": 12.47
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-13",
-   "close": 12.88,
-   "ema20": 13.25,
-   "ema50": 12.48
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-14",
-   "close": 12.44,
-   "ema20": 13.17,
-   "ema50": 12.48
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-15",
-   "close": 12.46,
-   "ema20": 13.11,
-   "ema50": 12.48
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-16",
-   "close": 12.35,
-   "ema20": 13.03,
-   "ema50": 12.47
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-17",
-   "close": 11.99,
-   "ema20": 12.93,
-   "ema50": 12.45
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-18",
-   "close": 12.04,
-   "ema20": 12.85,
-   "ema50": 12.44
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-19",
-   "close": 12.06,
-   "ema20": 12.77,
-   "ema50": 12.42
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-20",
-   "close": 12.33,
-   "ema20": 12.73,
-   "ema50": 12.42
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-21",
-   "close": 12.5,
-   "ema20": 12.71,
-   "ema50": 12.42
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-22",
-   "close": 11.96,
-   "ema20": 12.64,
-   "ema50": 12.41
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-23",
-   "close": 11.83,
-   "ema20": 12.56,
-   "ema50": 12.38
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-24",
-   "close": 11.62,
-   "ema20": 12.47,
-   "ema50": 12.35
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-25",
-   "close": 11.46,
-   "ema20": 12.38,
-   "ema50": 12.32
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-26",
-   "close": 11.41,
-   "ema20": 12.28,
-   "ema50": 12.28
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-27",
-   "close": 11.58,
-   "ema20": 12.22,
-   "ema50": 12.25
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-28",
-   "close": 11.82,
-   "ema20": 12.18,
-   "ema50": 12.24
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-29",
-   "close": 10.62,
-   "ema20": 12.03,
-   "ema50": 12.17
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-30",
-   "close": 11.46,
-   "ema20": 11.98,
-   "ema50": 12.15
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-10-31",
-   "close": 11.67,
-   "ema20": 11.95,
-   "ema50": 12.13
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-01",
-   "close": 11.39,
-   "ema20": 11.89,
-   "ema50": 12.1
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-02",
-   "close": 11.13,
-   "ema20": 11.82,
-   "ema50": 12.06
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-03",
-   "close": 11.03,
-   "ema20": 11.75,
-   "ema50": 12.02
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-04",
-   "close": 11.45,
-   "ema20": 11.72,
-   "ema50": 12.0
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-05",
-   "close": 10.68,
-   "ema20": 11.62,
-   "ema50": 11.95
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-06",
-   "close": 10.86,
-   "ema20": 11.55,
-   "ema50": 11.9
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-07",
-   "close": 10.84,
-   "ema20": 11.48,
-   "ema50": 11.86
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-08",
-   "close": 10.41,
-   "ema20": 11.38,
-   "ema50": 11.8
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-09",
-   "close": 10.66,
-   "ema20": 11.31,
-   "ema50": 11.76
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-10",
-   "close": 10.3,
-   "ema20": 11.21,
-   "ema50": 11.7
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-11",
-   "close": 10.19,
-   "ema20": 11.12,
-   "ema50": 11.64
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-12",
-   "close": 10.15,
-   "ema20": 11.02,
-   "ema50": 11.58
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-13",
-   "close": 9.858,
-   "ema20": 10.91,
-   "ema50": 11.52
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-14",
-   "close": 8.885,
-   "ema20": 10.72,
-   "ema50": 11.41
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-15",
-   "close": 9.297,
-   "ema20": 10.58,
-   "ema50": 11.33
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-16",
-   "close": 9.142,
-   "ema20": 10.45,
-   "ema50": 11.24
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-17",
-   "close": 9.328,
-   "ema20": 10.34,
-   "ema50": 11.17
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-18",
-   "close": 9.083,
-   "ema20": 10.22,
-   "ema50": 11.09
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-19",
-   "close": 9.005,
-   "ema20": 10.1,
-   "ema50": 11.01
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-20",
-   "close": 8.545,
-   "ema20": 9.9559,
-   "ema50": 10.91
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-21",
-   "close": 8.612,
-   "ema20": 9.8279,
-   "ema50": 10.82
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-22",
-   "close": 8.823,
-   "ema20": 9.7322,
-   "ema50": 10.74
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-23",
-   "close": 9.014,
-   "ema20": 9.6638,
-   "ema50": 10.67
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-24",
-   "close": 8.852,
-   "ema20": 9.5865,
-   "ema50": 10.6
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-25",
-   "close": 9.056,
-   "ema20": 9.5359,
-   "ema50": 10.54
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-26",
-   "close": 9.278,
-   "ema20": 9.5114,
-   "ema50": 10.49
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-27",
-   "close": 9.375,
-   "ema20": 9.4984,
-   "ema50": 10.45
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-28",
-   "close": 9.046,
-   "ema20": 9.4553,
-   "ema50": 10.39
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-29",
-   "close": 9.156,
-   "ema20": 9.4268,
-   "ema50": 10.34
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-11-30",
-   "close": 9.211,
-   "ema20": 9.4062,
-   "ema50": 10.3
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-01",
-   "close": 8.91,
-   "ema20": 9.359,
-   "ema50": 10.25
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-02",
-   "close": 8.851,
-   "ema20": 9.3106,
-   "ema50": 10.19
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-03",
-   "close": 8.598,
-   "ema20": 9.2427,
-   "ema50": 10.13
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-04",
-   "close": 7.562,
-   "ema20": 9.0827,
-   "ema50": 10.03
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-05",
-   "close": 7.277,
-   "ema20": 8.9107,
-   "ema50": 9.9199
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-06",
-   "close": 7.548,
-   "ema20": 8.7809,
-   "ema50": 9.8269
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-07",
-   "close": 7.421,
-   "ema20": 8.6514,
-   "ema50": 9.7326
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-08",
-   "close": 7.271,
-   "ema20": 8.5199,
-   "ema50": 9.636
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-09",
-   "close": 7.556,
-   "ema20": 8.4281,
-   "ema50": 9.5545
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-10",
-   "close": 7.177,
-   "ema20": 8.309,
-   "ema50": 9.4612
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-11",
-   "close": 7.231,
-   "ema20": 8.2063,
-   "ema50": 9.3738
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-12",
-   "close": 7.128,
-   "ema20": 8.1036,
-   "ema50": 9.2857
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-13",
-   "close": 7.21,
-   "ema20": 8.0185,
-   "ema50": 9.2043
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-14",
-   "close": 6.891,
-   "ema20": 7.9111,
-   "ema50": 9.1136
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-15",
-   "close": 6.932,
-   "ema20": 7.8179,
-   "ema50": 9.028
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-16",
-   "close": 6.962,
-   "ema20": 7.7364,
-   "ema50": 8.947
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-17",
-   "close": 7.46,
-   "ema20": 7.71,
-   "ema50": 8.8887
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-18",
-   "close": 7.839,
-   "ema20": 7.7223,
-   "ema50": 8.8475
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-19",
-   "close": 7.908,
-   "ema20": 7.74,
-   "ema50": 8.8107
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-20",
-   "close": 7.863,
-   "ema20": 7.7517,
-   "ema50": 8.7735
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-21",
-   "close": 7.697,
-   "ema20": 7.7465,
-   "ema50": 8.7313
-  },
-  {
-   "asset": "LINK",
-   "date": "2026-12-22",
-   "close": 7.878,
-   "ema20": 7.759,
-   "ema50": 8.6978
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-08-25",
-   "close": 7.328,
-   "ema20": 6.9342,
-   "ema50": 6.8143
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-08-26",
-   "close": 7.441,
-   "ema20": 6.9824,
-   "ema50": 6.8389
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-08-27",
-   "close": 7.527,
-   "ema20": 7.0343,
-   "ema50": 6.8659
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-08-28",
-   "close": 7.308,
-   "ema20": 7.0604,
-   "ema50": 6.8832
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-08-29",
-   "close": 7.331,
-   "ema20": 7.0861,
-   "ema50": 6.9008
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-08-30",
-   "close": 7.113,
-   "ema20": 7.0887,
-   "ema50": 6.9091
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-08-31",
-   "close": 7.233,
-   "ema20": 7.1024,
-   "ema50": 6.9218
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-01",
-   "close": 7.218,
-   "ema20": 7.1135,
-   "ema50": 6.9334
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-02",
-   "close": 7.194,
-   "ema20": 7.1211,
-   "ema50": 6.9436
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-03",
-   "close": 7.519,
-   "ema20": 7.159,
-   "ema50": 6.9662
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-04",
-   "close": 7.386,
-   "ema20": 7.1806,
-   "ema50": 6.9827
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-05",
-   "close": 7.593,
-   "ema20": 7.2199,
-   "ema50": 7.0066
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-06",
-   "close": 7.908,
-   "ema20": 7.2854,
-   "ema50": 7.0419
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-07",
-   "close": 8.078,
-   "ema20": 7.3609,
-   "ema50": 7.0826
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-08",
-   "close": 8.008,
-   "ema20": 7.4225,
-   "ema50": 7.1189
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-09",
-   "close": 7.798,
-   "ema20": 7.4583,
-   "ema50": 7.1455
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-10",
-   "close": 7.425,
-   "ema20": 7.4551,
-   "ema50": 7.1565
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-11",
-   "close": 7.463,
-   "ema20": 7.4559,
-   "ema50": 7.1685
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-12",
-   "close": 7.401,
-   "ema20": 7.4507,
-   "ema50": 7.1776
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-13",
-   "close": 7.29,
-   "ema20": 7.4354,
-   "ema50": 7.182
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-14",
-   "close": 7.563,
-   "ema20": 7.4475,
-   "ema50": 7.1969
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-15",
-   "close": 7.27,
-   "ema20": 7.4306,
-   "ema50": 7.1998
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-16",
-   "close": 7.477,
-   "ema20": 7.435,
-   "ema50": 7.2107
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-17",
-   "close": 7.611,
-   "ema20": 7.4518,
-   "ema50": 7.2264
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-18",
-   "close": 8.204,
-   "ema20": 7.5234,
-   "ema50": 7.2647
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-19",
-   "close": 10.09,
-   "ema20": 7.7682,
-   "ema50": 7.3757
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-20",
-   "close": 11.31,
-   "ema20": 8.1058,
-   "ema50": 7.5301
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-21",
-   "close": 11.23,
-   "ema20": 8.4035,
-   "ema50": 7.6752
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-22",
-   "close": 11.31,
-   "ema20": 8.6806,
-   "ema50": 7.8179
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-23",
-   "close": 10.26,
-   "ema20": 8.8314,
-   "ema50": 7.9138
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-24",
-   "close": 10.21,
-   "ema20": 8.9624,
-   "ema50": 8.0037
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-25",
-   "close": 10.65,
-   "ema20": 9.1233,
-   "ema50": 8.1076
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-26",
-   "close": 10.84,
-   "ema20": 9.287,
-   "ema50": 8.2148
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-27",
-   "close": 10.9,
-   "ema20": 9.4411,
-   "ema50": 8.3203
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-28",
-   "close": 10.62,
-   "ema20": 9.553,
-   "ema50": 8.4103
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-29",
-   "close": 11.44,
-   "ema20": 9.7323,
-   "ema50": 8.529
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-09-30",
-   "close": 10.94,
-   "ema20": 9.847,
-   "ema50": 8.6234
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-01",
-   "close": 10.99,
-   "ema20": 9.9559,
-   "ema50": 8.7162
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-02",
-   "close": 10.8,
-   "ema20": 10.04,
-   "ema50": 8.7979
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-03",
-   "close": 11.12,
-   "ema20": 10.14,
-   "ema50": 8.8892
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-04",
-   "close": 11.1,
-   "ema20": 10.23,
-   "ema50": 8.976
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-05",
-   "close": 11.13,
-   "ema20": 10.32,
-   "ema50": 9.0604
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-06",
-   "close": 11.61,
-   "ema20": 10.44,
-   "ema50": 9.1604
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-07",
-   "close": 11.13,
-   "ema20": 10.51,
-   "ema50": 9.2376
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-08",
-   "close": 10.08,
-   "ema20": 10.46,
-   "ema50": 9.2705
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-09",
-   "close": 10.34,
-   "ema20": 10.45,
-   "ema50": 9.3122
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-10",
-   "close": 10.36,
-   "ema20": 10.44,
-   "ema50": 9.3535
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-11",
-   "close": 10.98,
-   "ema20": 10.49,
-   "ema50": 9.4171
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-12",
-   "close": 10.15,
-   "ema20": 10.46,
-   "ema50": 9.4457
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-13",
-   "close": 10.23,
-   "ema20": 10.44,
-   "ema50": 9.4764
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-14",
-   "close": 10.02,
-   "ema20": 10.4,
-   "ema50": 9.4976
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-15",
-   "close": 10.04,
-   "ema20": 10.37,
-   "ema50": 9.5189
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-16",
-   "close": 9.959,
-   "ema20": 10.33,
-   "ema50": 9.5362
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-17",
-   "close": 9.767,
-   "ema20": 10.27,
-   "ema50": 9.5452
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-18",
-   "close": 9.777,
-   "ema20": 10.23,
-   "ema50": 9.5543
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-19",
-   "close": 9.609,
-   "ema20": 10.17,
-   "ema50": 9.5565
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-20",
-   "close": 9.755,
-   "ema20": 10.13,
-   "ema50": 9.5642
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-21",
-   "close": 9.658,
-   "ema20": 10.08,
-   "ema50": 9.5679
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-22",
-   "close": 9.128,
-   "ema20": 9.9922,
-   "ema50": 9.5507
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-23",
-   "close": 9.06,
-   "ema20": 9.9034,
-   "ema50": 9.5314
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-24",
-   "close": 8.994,
-   "ema20": 9.8168,
-   "ema50": 9.5103
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-25",
-   "close": 8.929,
-   "ema20": 9.7322,
-   "ema50": 9.4876
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-26",
-   "close": 8.978,
-   "ema20": 9.6604,
-   "ema50": 9.4676
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-27",
-   "close": 8.961,
-   "ema20": 9.5938,
-   "ema50": 9.4477
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-28",
-   "close": 9.006,
-   "ema20": 9.5378,
-   "ema50": 9.4304
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-29",
-   "close": 8.281,
-   "ema20": 9.4181,
-   "ema50": 9.3853
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-30",
-   "close": 8.553,
-   "ema20": 9.3357,
-   "ema50": 9.3527
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-10-31",
-   "close": 8.579,
-   "ema20": 9.2636,
-   "ema50": 9.3223
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-01",
-   "close": 8.697,
-   "ema20": 9.2097,
-   "ema50": 9.2978
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-02",
-   "close": 8.394,
-   "ema20": 9.132,
-   "ema50": 9.2624
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-03",
-   "close": 8.518,
-   "ema20": 9.0735,
-   "ema50": 9.2332
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-04",
-   "close": 8.738,
-   "ema20": 9.0416,
-   "ema50": 9.2138
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-05",
-   "close": 8.174,
-   "ema20": 8.9589,
-   "ema50": 9.173
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-06",
-   "close": 8.343,
-   "ema20": 8.9003,
-   "ema50": 9.1404
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-07",
-   "close": 8.233,
-   "ema20": 8.8367,
-   "ema50": 9.1048
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-08",
-   "close": 7.936,
-   "ema20": 8.7509,
-   "ema50": 9.059
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-09",
-   "close": 8.656,
-   "ema20": 8.7419,
-   "ema50": 9.0432
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-10",
-   "close": 8.376,
-   "ema20": 8.7071,
-   "ema50": 9.017
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-11",
-   "close": 8.514,
-   "ema20": 8.6887,
-   "ema50": 8.9973
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-12",
-   "close": 8.363,
-   "ema20": 8.6577,
-   "ema50": 8.9724
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-13",
-   "close": 8.235,
-   "ema20": 8.6174,
-   "ema50": 8.9435
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-14",
-   "close": 7.103,
-   "ema20": 8.4732,
-   "ema50": 8.8713
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-15",
-   "close": 7.311,
-   "ema20": 8.3625,
-   "ema50": 8.8102
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-16",
-   "close": 7.12,
-   "ema20": 8.2442,
-   "ema50": 8.7439
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-17",
-   "close": 7.299,
-   "ema20": 8.1541,
-   "ema50": 8.6872
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-18",
-   "close": 7.033,
-   "ema20": 8.0474,
-   "ema50": 8.6223
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-19",
-   "close": 6.993,
-   "ema20": 7.947,
-   "ema50": 8.5584
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-20",
-   "close": 6.521,
-   "ema20": 7.8111,
-   "ema50": 8.4785
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-21",
-   "close": 6.584,
-   "ema20": 7.6943,
-   "ema50": 8.4042
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-22",
-   "close": 6.69,
-   "ema20": 7.5986,
-   "ema50": 8.337
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-23",
-   "close": 6.792,
-   "ema20": 7.5218,
-   "ema50": 8.2764
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-24",
-   "close": 6.577,
-   "ema20": 7.4318,
-   "ema50": 8.2098
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-25",
-   "close": 6.632,
-   "ema20": 7.3557,
-   "ema50": 8.1479
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-26",
-   "close": 6.596,
-   "ema20": 7.2833,
-   "ema50": 8.0871
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-27",
-   "close": 6.614,
-   "ema20": 7.2196,
-   "ema50": 8.0293
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-28",
-   "close": 6.469,
-   "ema20": 7.1481,
-   "ema50": 7.9681
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-29",
-   "close": 6.392,
-   "ema20": 7.0761,
-   "ema50": 7.9063
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-11-30",
-   "close": 6.586,
-   "ema20": 7.0294,
-   "ema50": 7.8545
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-01",
-   "close": 6.504,
-   "ema20": 6.9794,
-   "ema50": 7.8016
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-02",
-   "close": 6.377,
-   "ema20": 6.922,
-   "ema50": 7.7457
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-03",
-   "close": 6.239,
-   "ema20": 6.8569,
-   "ema50": 7.6866
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-04",
-   "close": 5.442,
-   "ema20": 6.7222,
-   "ema50": 7.5986
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-05",
-   "close": 5.357,
-   "ema20": 6.5922,
-   "ema50": 7.5107
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-06",
-   "close": 5.673,
-   "ema20": 6.5046,
-   "ema50": 7.4386
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-07",
-   "close": 5.572,
-   "ema20": 6.4158,
-   "ema50": 7.3654
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-08",
-   "close": 5.68,
-   "ema20": 6.3457,
-   "ema50": 7.2993
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-09",
-   "close": 5.778,
-   "ema20": 6.2917,
-   "ema50": 7.2397
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-10",
-   "close": 5.587,
-   "ema20": 6.2246,
-   "ema50": 7.1748
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-11",
-   "close": 5.684,
-   "ema20": 6.1731,
-   "ema50": 7.1164
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-12",
-   "close": 5.719,
-   "ema20": 6.1298,
-   "ema50": 7.0616
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-13",
-   "close": 5.749,
-   "ema20": 6.0936,
-   "ema50": 7.0101
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-14",
-   "close": 5.565,
-   "ema20": 6.0432,
-   "ema50": 6.9534
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-15",
-   "close": 5.502,
-   "ema20": 5.9917,
-   "ema50": 6.8965
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-16",
-   "close": 5.684,
-   "ema20": 5.9624,
-   "ema50": 6.849
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-17",
-   "close": 5.92,
-   "ema20": 5.9583,
-   "ema50": 6.8125
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-18",
-   "close": 6.06,
-   "ema20": 5.968,
-   "ema50": 6.783
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-19",
-   "close": 6.145,
-   "ema20": 5.9849,
-   "ema50": 6.758
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-20",
-   "close": 5.982,
-   "ema20": 5.9846,
-   "ema50": 6.7276
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-21",
-   "close": 5.734,
-   "ema20": 5.9607,
-   "ema50": 6.6886
-  },
-  {
-   "asset": "AVAX",
-   "date": "2026-12-22",
-   "close": 5.82,
-   "ema20": 5.9473,
-   "ema50": 6.6545
+   "close": 782.1,
+   "ema20": 722.06,
+   "ema50": 836.1
   },
   {
    "asset": "GOLD",
@@ -10507,6 +7161,2526 @@
    "close": 27897.9,
    "ema20": 26969.2,
    "ema50": 27626.5
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-08-25",
+   "close": 0.02565,
+   "ema20": 0.02562,
+   "ema50": 0.02712
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-08-26",
+   "close": 0.02623,
+   "ema20": 0.02568,
+   "ema50": 0.02708
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-08-27",
+   "close": 0.02665,
+   "ema20": 0.02577,
+   "ema50": 0.02706
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-08-28",
+   "close": 0.02467,
+   "ema20": 0.02567,
+   "ema50": 0.02697
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-08-29",
+   "close": 0.02532,
+   "ema20": 0.02564,
+   "ema50": 0.02691
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-08-30",
+   "close": 0.02471,
+   "ema20": 0.02555,
+   "ema50": 0.02682
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-08-31",
+   "close": 0.02603,
+   "ema20": 0.02559,
+   "ema50": 0.02679
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-01",
+   "close": 0.02697,
+   "ema20": 0.02572,
+   "ema50": 0.0268
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-02",
+   "close": 0.02669,
+   "ema20": 0.02582,
+   "ema50": 0.02679
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-03",
+   "close": 0.02767,
+   "ema20": 0.02599,
+   "ema50": 0.02683
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-04",
+   "close": 0.02599,
+   "ema20": 0.02599,
+   "ema50": 0.02679
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-05",
+   "close": 0.03011,
+   "ema20": 0.02638,
+   "ema50": 0.02692
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-06",
+   "close": 0.03192,
+   "ema20": 0.02691,
+   "ema50": 0.02712
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-07",
+   "close": 0.03125,
+   "ema20": 0.02732,
+   "ema50": 0.02728
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-08",
+   "close": 0.03055,
+   "ema20": 0.02763,
+   "ema50": 0.02741
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-09",
+   "close": 0.03126,
+   "ema20": 0.02798,
+   "ema50": 0.02756
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-10",
+   "close": 0.02796,
+   "ema20": 0.02798,
+   "ema50": 0.02758
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-11",
+   "close": 0.02865,
+   "ema20": 0.02804,
+   "ema50": 0.02762
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-12",
+   "close": 0.0289,
+   "ema20": 0.02812,
+   "ema50": 0.02767
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-13",
+   "close": 0.02799,
+   "ema20": 0.02811,
+   "ema50": 0.02768
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-14",
+   "close": 0.02884,
+   "ema20": 0.02818,
+   "ema50": 0.02773
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-15",
+   "close": 0.02665,
+   "ema20": 0.02803,
+   "ema50": 0.02769
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-16",
+   "close": 0.02791,
+   "ema20": 0.02802,
+   "ema50": 0.02769
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-17",
+   "close": 0.02899,
+   "ema20": 0.02811,
+   "ema50": 0.02774
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-18",
+   "close": 0.04425,
+   "ema20": 0.02965,
+   "ema50": 0.02839
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-19",
+   "close": 0.04471,
+   "ema20": 0.03109,
+   "ema50": 0.02903
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-20",
+   "close": 0.04846,
+   "ema20": 0.03274,
+   "ema50": 0.02979
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-21",
+   "close": 0.04378,
+   "ema20": 0.03379,
+   "ema50": 0.03034
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-22",
+   "close": 0.0425,
+   "ema20": 0.03462,
+   "ema50": 0.03082
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-23",
+   "close": 0.03832,
+   "ema20": 0.03497,
+   "ema50": 0.03111
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-24",
+   "close": 0.03911,
+   "ema20": 0.03537,
+   "ema50": 0.03143
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-25",
+   "close": 0.04123,
+   "ema20": 0.03592,
+   "ema50": 0.03181
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-26",
+   "close": 0.04052,
+   "ema20": 0.03636,
+   "ema50": 0.03215
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-27",
+   "close": 0.04207,
+   "ema20": 0.03691,
+   "ema50": 0.03254
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-28",
+   "close": 0.04181,
+   "ema20": 0.03737,
+   "ema50": 0.0329
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-29",
+   "close": 0.04188,
+   "ema20": 0.0378,
+   "ema50": 0.03326
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-09-30",
+   "close": 0.04315,
+   "ema20": 0.03831,
+   "ema50": 0.03365
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-01",
+   "close": 0.04184,
+   "ema20": 0.03865,
+   "ema50": 0.03397
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-02",
+   "close": 0.04297,
+   "ema20": 0.03906,
+   "ema50": 0.03432
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-03",
+   "close": 0.05428,
+   "ema20": 0.04051,
+   "ema50": 0.0351
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-04",
+   "close": 0.05871,
+   "ema20": 0.04224,
+   "ema50": 0.03603
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-05",
+   "close": 0.05285,
+   "ema20": 0.04325,
+   "ema50": 0.03669
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-06",
+   "close": 0.05168,
+   "ema20": 0.04405,
+   "ema50": 0.03728
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-07",
+   "close": 0.04907,
+   "ema20": 0.04453,
+   "ema50": 0.03774
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-08",
+   "close": 0.05557,
+   "ema20": 0.04558,
+   "ema50": 0.03844
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-09",
+   "close": 0.0731,
+   "ema20": 0.0482,
+   "ema50": 0.0398
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-10",
+   "close": 0.1032,
+   "ema20": 0.05345,
+   "ema50": 0.04229
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-11",
+   "close": 0.1232,
+   "ema20": 0.06009,
+   "ema50": 0.04546
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-12",
+   "close": 0.08505,
+   "ema20": 0.06246,
+   "ema50": 0.04701
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-13",
+   "close": 0.08522,
+   "ema20": 0.06463,
+   "ema50": 0.04851
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-14",
+   "close": 0.07699,
+   "ema20": 0.06581,
+   "ema50": 0.04962
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-15",
+   "close": 0.08667,
+   "ema20": 0.06779,
+   "ema50": 0.05108
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-16",
+   "close": 0.07413,
+   "ema20": 0.0684,
+   "ema50": 0.05198
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-17",
+   "close": 0.06453,
+   "ema20": 0.06803,
+   "ema50": 0.05247
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-18",
+   "close": 0.06045,
+   "ema20": 0.06731,
+   "ema50": 0.05279
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-19",
+   "close": 0.05768,
+   "ema20": 0.06639,
+   "ema50": 0.05298
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-20",
+   "close": 0.05722,
+   "ema20": 0.06552,
+   "ema50": 0.05314
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-21",
+   "close": 0.05737,
+   "ema20": 0.06474,
+   "ema50": 0.05331
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-22",
+   "close": 0.05327,
+   "ema20": 0.06365,
+   "ema50": 0.05331
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-23",
+   "close": 0.04949,
+   "ema20": 0.0623,
+   "ema50": 0.05316
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-24",
+   "close": 0.04703,
+   "ema20": 0.06085,
+   "ema50": 0.05292
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-25",
+   "close": 0.04576,
+   "ema20": 0.05941,
+   "ema50": 0.05264
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-26",
+   "close": 0.04723,
+   "ema20": 0.05825,
+   "ema50": 0.05243
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-27",
+   "close": 0.04625,
+   "ema20": 0.05711,
+   "ema50": 0.05218
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-28",
+   "close": 0.04707,
+   "ema20": 0.05615,
+   "ema50": 0.05198
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-29",
+   "close": 0.04229,
+   "ema20": 0.05483,
+   "ema50": 0.0516
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-30",
+   "close": 0.04434,
+   "ema20": 0.05383,
+   "ema50": 0.05132
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-10-31",
+   "close": 0.04421,
+   "ema20": 0.05291,
+   "ema50": 0.05104
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-01",
+   "close": 0.04278,
+   "ema20": 0.05195,
+   "ema50": 0.05072
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-02",
+   "close": 0.04102,
+   "ema20": 0.05091,
+   "ema50": 0.05033
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-03",
+   "close": 0.04227,
+   "ema20": 0.05009,
+   "ema50": 0.05002
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-04",
+   "close": 0.04257,
+   "ema20": 0.04937,
+   "ema50": 0.04973
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-05",
+   "close": 0.03931,
+   "ema20": 0.04841,
+   "ema50": 0.04932
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-06",
+   "close": 0.04083,
+   "ema20": 0.04769,
+   "ema50": 0.04899
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-07",
+   "close": 0.04025,
+   "ema20": 0.04698,
+   "ema50": 0.04864
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-08",
+   "close": 0.03716,
+   "ema20": 0.04605,
+   "ema50": 0.04819
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-09",
+   "close": 0.03833,
+   "ema20": 0.04531,
+   "ema50": 0.04781
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-10",
+   "close": 0.03765,
+   "ema20": 0.04458,
+   "ema50": 0.04741
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-11",
+   "close": 0.0366,
+   "ema20": 0.04382,
+   "ema50": 0.04698
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-12",
+   "close": 0.03751,
+   "ema20": 0.04322,
+   "ema50": 0.04661
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-13",
+   "close": 0.03736,
+   "ema20": 0.04266,
+   "ema50": 0.04625
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-14",
+   "close": 0.03331,
+   "ema20": 0.04177,
+   "ema50": 0.04574
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-15",
+   "close": 0.03485,
+   "ema20": 0.04111,
+   "ema50": 0.04532
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-16",
+   "close": 0.03428,
+   "ema20": 0.04046,
+   "ema50": 0.04488
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-17",
+   "close": 0.03364,
+   "ema20": 0.03981,
+   "ema50": 0.04444
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-18",
+   "close": 0.03249,
+   "ema20": 0.03911,
+   "ema50": 0.04397
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-19",
+   "close": 0.03174,
+   "ema20": 0.03841,
+   "ema50": 0.04349
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-20",
+   "close": 0.03058,
+   "ema20": 0.03767,
+   "ema50": 0.04299
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-21",
+   "close": 0.03021,
+   "ema20": 0.03696,
+   "ema50": 0.04249
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-22",
+   "close": 0.03147,
+   "ema20": 0.03643,
+   "ema50": 0.04205
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-23",
+   "close": 0.03178,
+   "ema20": 0.03599,
+   "ema50": 0.04165
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-24",
+   "close": 0.02993,
+   "ema20": 0.03541,
+   "ema50": 0.04119
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-25",
+   "close": 0.03112,
+   "ema20": 0.035,
+   "ema50": 0.0408
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-26",
+   "close": 0.03095,
+   "ema20": 0.03462,
+   "ema50": 0.04041
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-27",
+   "close": 0.0318,
+   "ema20": 0.03435,
+   "ema50": 0.04007
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-28",
+   "close": 0.03035,
+   "ema20": 0.03397,
+   "ema50": 0.03969
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-29",
+   "close": 0.02916,
+   "ema20": 0.03351,
+   "ema50": 0.03928
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-11-30",
+   "close": 0.02965,
+   "ema20": 0.03314,
+   "ema50": 0.0389
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-01",
+   "close": 0.02727,
+   "ema20": 0.03258,
+   "ema50": 0.03844
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-02",
+   "close": 0.02491,
+   "ema20": 0.03185,
+   "ema50": 0.03791
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-03",
+   "close": 0.03416,
+   "ema20": 0.03207,
+   "ema50": 0.03777
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-04",
+   "close": 0.03216,
+   "ema20": 0.03208,
+   "ema50": 0.03755
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-05",
+   "close": 0.06362,
+   "ema20": 0.03508,
+   "ema50": 0.03857
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-06",
+   "close": 0.0584,
+   "ema20": 0.0373,
+   "ema50": 0.03935
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-07",
+   "close": 0.05344,
+   "ema20": 0.03884,
+   "ema50": 0.0399
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-08",
+   "close": 0.04894,
+   "ema20": 0.0398,
+   "ema50": 0.04025
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-09",
+   "close": 0.04314,
+   "ema20": 0.04012,
+   "ema50": 0.04037
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-10",
+   "close": 0.0421,
+   "ema20": 0.04031,
+   "ema50": 0.04043
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-11",
+   "close": 0.04072,
+   "ema20": 0.04035,
+   "ema50": 0.04045
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-12",
+   "close": 0.03742,
+   "ema20": 0.04007,
+   "ema50": 0.04033
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-13",
+   "close": 0.03843,
+   "ema20": 0.03991,
+   "ema50": 0.04025
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-14",
+   "close": 0.04238,
+   "ema20": 0.04015,
+   "ema50": 0.04034
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-15",
+   "close": 0.04365,
+   "ema20": 0.04048,
+   "ema50": 0.04047
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-16",
+   "close": 0.03899,
+   "ema20": 0.04034,
+   "ema50": 0.04041
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-17",
+   "close": 0.04078,
+   "ema20": 0.04038,
+   "ema50": 0.04042
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-18",
+   "close": 0.0443,
+   "ema20": 0.04075,
+   "ema50": 0.04057
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-19",
+   "close": 0.04449,
+   "ema20": 0.04111,
+   "ema50": 0.04073
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-20",
+   "close": 0.05396,
+   "ema20": 0.04233,
+   "ema50": 0.04125
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-21",
+   "close": 0.04874,
+   "ema20": 0.04294,
+   "ema50": 0.04154
+  },
+  {
+   "asset": "STRK",
+   "date": "2026-12-22",
+   "close": 0.05689,
+   "ema20": 0.04427,
+   "ema50": 0.04214
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-08-25",
+   "close": 0.3834,
+   "ema20": 0.363,
+   "ema50": 0.3656
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-08-26",
+   "close": 0.4153,
+   "ema20": 0.368,
+   "ema50": 0.3676
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-08-27",
+   "close": 0.4119,
+   "ema20": 0.3722,
+   "ema50": 0.3693
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-08-28",
+   "close": 0.38,
+   "ema20": 0.3729,
+   "ema50": 0.3698
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-08-29",
+   "close": 0.3814,
+   "ema20": 0.3737,
+   "ema50": 0.3702
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-08-30",
+   "close": 0.3617,
+   "ema20": 0.3726,
+   "ema50": 0.3699
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-08-31",
+   "close": 0.3648,
+   "ema20": 0.3719,
+   "ema50": 0.3697
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-01",
+   "close": 0.3647,
+   "ema20": 0.3712,
+   "ema50": 0.3695
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-02",
+   "close": 0.3666,
+   "ema20": 0.3707,
+   "ema50": 0.3694
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-03",
+   "close": 0.3954,
+   "ema20": 0.3731,
+   "ema50": 0.3704
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-04",
+   "close": 0.3836,
+   "ema20": 0.3741,
+   "ema50": 0.3709
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-05",
+   "close": 0.3974,
+   "ema20": 0.3763,
+   "ema50": 0.3719
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-06",
+   "close": 0.4204,
+   "ema20": 0.3805,
+   "ema50": 0.3738
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-07",
+   "close": 0.4778,
+   "ema20": 0.3898,
+   "ema50": 0.3779
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-08",
+   "close": 0.4529,
+   "ema20": 0.3958,
+   "ema50": 0.3809
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-09",
+   "close": 0.4153,
+   "ema20": 0.3976,
+   "ema50": 0.3822
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-10",
+   "close": 0.3956,
+   "ema20": 0.3974,
+   "ema50": 0.3827
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-11",
+   "close": 0.4001,
+   "ema20": 0.3977,
+   "ema50": 0.3834
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-12",
+   "close": 0.3994,
+   "ema20": 0.3979,
+   "ema50": 0.384
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-13",
+   "close": 0.3789,
+   "ema20": 0.3961,
+   "ema50": 0.3838
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-14",
+   "close": 0.3854,
+   "ema20": 0.395,
+   "ema50": 0.3839
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-15",
+   "close": 0.3626,
+   "ema20": 0.392,
+   "ema50": 0.3831
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-16",
+   "close": 0.3727,
+   "ema20": 0.3901,
+   "ema50": 0.3827
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-17",
+   "close": 0.3835,
+   "ema20": 0.3895,
+   "ema50": 0.3827
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-18",
+   "close": 0.4246,
+   "ema20": 0.3928,
+   "ema50": 0.3843
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-19",
+   "close": 0.4312,
+   "ema20": 0.3965,
+   "ema50": 0.3862
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-20",
+   "close": 0.4355,
+   "ema20": 0.4002,
+   "ema50": 0.3881
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-21",
+   "close": 0.4582,
+   "ema20": 0.4057,
+   "ema50": 0.3909
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-22",
+   "close": 0.4714,
+   "ema20": 0.412,
+   "ema50": 0.394
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-23",
+   "close": 0.4064,
+   "ema20": 0.4114,
+   "ema50": 0.3945
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-24",
+   "close": 0.4401,
+   "ema20": 0.4142,
+   "ema50": 0.3963
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-25",
+   "close": 0.4949,
+   "ema20": 0.4219,
+   "ema50": 0.4002
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-26",
+   "close": 0.5229,
+   "ema20": 0.4315,
+   "ema50": 0.405
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-27",
+   "close": 0.5447,
+   "ema20": 0.4423,
+   "ema50": 0.4105
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-28",
+   "close": 0.4915,
+   "ema20": 0.447,
+   "ema50": 0.4136
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-29",
+   "close": 0.4837,
+   "ema20": 0.4505,
+   "ema50": 0.4164
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-09-30",
+   "close": 0.5353,
+   "ema20": 0.4585,
+   "ema50": 0.421
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-01",
+   "close": 0.5062,
+   "ema20": 0.4631,
+   "ema50": 0.4244
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-02",
+   "close": 0.5566,
+   "ema20": 0.472,
+   "ema50": 0.4296
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-03",
+   "close": 0.598,
+   "ema20": 0.484,
+   "ema50": 0.4362
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-04",
+   "close": 0.5839,
+   "ema20": 0.4935,
+   "ema50": 0.442
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-05",
+   "close": 0.5752,
+   "ema20": 0.5013,
+   "ema50": 0.4472
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-06",
+   "close": 0.5515,
+   "ema20": 0.5061,
+   "ema50": 0.4513
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-07",
+   "close": 0.5209,
+   "ema20": 0.5075,
+   "ema50": 0.454
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-08",
+   "close": 0.4797,
+   "ema20": 0.5048,
+   "ema50": 0.455
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-09",
+   "close": 0.5072,
+   "ema20": 0.5051,
+   "ema50": 0.4571
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-10",
+   "close": 0.5549,
+   "ema20": 0.5098,
+   "ema50": 0.4609
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-11",
+   "close": 0.5603,
+   "ema20": 0.5146,
+   "ema50": 0.4648
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-12",
+   "close": 0.4988,
+   "ema20": 0.5131,
+   "ema50": 0.4661
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-13",
+   "close": 0.5133,
+   "ema20": 0.5131,
+   "ema50": 0.468
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-14",
+   "close": 0.4952,
+   "ema20": 0.5114,
+   "ema50": 0.469
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-15",
+   "close": 0.5063,
+   "ema20": 0.5109,
+   "ema50": 0.4705
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-16",
+   "close": 0.5169,
+   "ema20": 0.5115,
+   "ema50": 0.4723
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-17",
+   "close": 0.4925,
+   "ema20": 0.5097,
+   "ema50": 0.4731
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-18",
+   "close": 0.4892,
+   "ema20": 0.5077,
+   "ema50": 0.4738
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-19",
+   "close": 0.5335,
+   "ema20": 0.5102,
+   "ema50": 0.4761
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-20",
+   "close": 0.5877,
+   "ema20": 0.5176,
+   "ema50": 0.4805
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-21",
+   "close": 0.5842,
+   "ema20": 0.5239,
+   "ema50": 0.4845
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-22",
+   "close": 0.5459,
+   "ema20": 0.526,
+   "ema50": 0.4869
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-23",
+   "close": 0.4825,
+   "ema20": 0.5219,
+   "ema50": 0.4868
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-24",
+   "close": 0.4691,
+   "ema20": 0.5168,
+   "ema50": 0.4861
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-25",
+   "close": 0.4504,
+   "ema20": 0.5105,
+   "ema50": 0.4847
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-26",
+   "close": 0.4449,
+   "ema20": 0.5043,
+   "ema50": 0.4831
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-27",
+   "close": 0.4394,
+   "ema20": 0.4981,
+   "ema50": 0.4814
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-28",
+   "close": 0.4378,
+   "ema20": 0.4923,
+   "ema50": 0.4797
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-29",
+   "close": 0.3819,
+   "ema20": 0.4818,
+   "ema50": 0.4759
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-30",
+   "close": 0.4075,
+   "ema20": 0.4747,
+   "ema50": 0.4732
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-10-31",
+   "close": 0.3987,
+   "ema20": 0.4675,
+   "ema50": 0.4703
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-01",
+   "close": 0.392,
+   "ema20": 0.4603,
+   "ema50": 0.4672
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-02",
+   "close": 0.378,
+   "ema20": 0.4525,
+   "ema50": 0.4637
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-03",
+   "close": 0.3773,
+   "ema20": 0.4453,
+   "ema50": 0.4603
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-04",
+   "close": 0.375,
+   "ema20": 0.4386,
+   "ema50": 0.457
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-05",
+   "close": 0.3343,
+   "ema20": 0.4287,
+   "ema50": 0.4521
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-06",
+   "close": 0.3439,
+   "ema20": 0.4206,
+   "ema50": 0.4479
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-07",
+   "close": 0.3355,
+   "ema20": 0.4125,
+   "ema50": 0.4435
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-08",
+   "close": 0.3121,
+   "ema20": 0.4029,
+   "ema50": 0.4383
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-09",
+   "close": 0.3189,
+   "ema20": 0.3949,
+   "ema50": 0.4337
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-10",
+   "close": 0.3116,
+   "ema20": 0.387,
+   "ema50": 0.4289
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-11",
+   "close": 0.307,
+   "ema20": 0.3794,
+   "ema50": 0.4241
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-12",
+   "close": 0.3012,
+   "ema20": 0.3719,
+   "ema50": 0.4193
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-13",
+   "close": 0.2951,
+   "ema20": 0.3646,
+   "ema50": 0.4144
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-14",
+   "close": 0.2554,
+   "ema20": 0.3542,
+   "ema50": 0.4082
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-15",
+   "close": 0.2715,
+   "ema20": 0.3463,
+   "ema50": 0.4028
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-16",
+   "close": 0.2623,
+   "ema20": 0.3383,
+   "ema50": 0.3973
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-17",
+   "close": 0.2701,
+   "ema20": 0.3318,
+   "ema50": 0.3923
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-18",
+   "close": 0.261,
+   "ema20": 0.3251,
+   "ema50": 0.3872
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-19",
+   "close": 0.2532,
+   "ema20": 0.3182,
+   "ema50": 0.3819
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-20",
+   "close": 0.2302,
+   "ema20": 0.3099,
+   "ema50": 0.376
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-21",
+   "close": 0.2283,
+   "ema20": 0.3021,
+   "ema50": 0.3702
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-22",
+   "close": 0.2372,
+   "ema20": 0.2959,
+   "ema50": 0.365
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-23",
+   "close": 0.239,
+   "ema20": 0.2905,
+   "ema50": 0.36
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-24",
+   "close": 0.2358,
+   "ema20": 0.2853,
+   "ema50": 0.3551
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-25",
+   "close": 0.24,
+   "ema20": 0.281,
+   "ema50": 0.3506
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-26",
+   "close": 0.2414,
+   "ema20": 0.2772,
+   "ema50": 0.3463
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-27",
+   "close": 0.2472,
+   "ema20": 0.2743,
+   "ema50": 0.3425
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-28",
+   "close": 0.2403,
+   "ema20": 0.2711,
+   "ema50": 0.3384
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-29",
+   "close": 0.2416,
+   "ema20": 0.2683,
+   "ema50": 0.3347
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-11-30",
+   "close": 0.247,
+   "ema20": 0.2663,
+   "ema50": 0.3312
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-01",
+   "close": 0.243,
+   "ema20": 0.264,
+   "ema50": 0.3278
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-02",
+   "close": 0.2397,
+   "ema20": 0.2617,
+   "ema50": 0.3243
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-03",
+   "close": 0.2353,
+   "ema20": 0.2592,
+   "ema50": 0.3208
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-04",
+   "close": 0.1908,
+   "ema20": 0.2527,
+   "ema50": 0.3157
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-05",
+   "close": 0.1933,
+   "ema20": 0.247,
+   "ema50": 0.3109
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-06",
+   "close": 0.2057,
+   "ema20": 0.2431,
+   "ema50": 0.3068
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-07",
+   "close": 0.2019,
+   "ema20": 0.2392,
+   "ema50": 0.3027
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-08",
+   "close": 0.2054,
+   "ema20": 0.236,
+   "ema50": 0.2989
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-09",
+   "close": 0.2098,
+   "ema20": 0.2335,
+   "ema50": 0.2954
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-10",
+   "close": 0.2004,
+   "ema20": 0.2303,
+   "ema50": 0.2916
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-11",
+   "close": 0.2029,
+   "ema20": 0.2277,
+   "ema50": 0.2882
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-12",
+   "close": 0.2002,
+   "ema20": 0.2251,
+   "ema50": 0.2847
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-13",
+   "close": 0.2066,
+   "ema20": 0.2233,
+   "ema50": 0.2816
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-14",
+   "close": 0.197,
+   "ema20": 0.2208,
+   "ema50": 0.2783
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-15",
+   "close": 0.1866,
+   "ema20": 0.2176,
+   "ema50": 0.2747
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-16",
+   "close": 0.1919,
+   "ema20": 0.2151,
+   "ema50": 0.2715
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-17",
+   "close": 0.2216,
+   "ema20": 0.2157,
+   "ema50": 0.2695
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-18",
+   "close": 0.2349,
+   "ema20": 0.2176,
+   "ema50": 0.2682
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-19",
+   "close": 0.2624,
+   "ema20": 0.2218,
+   "ema50": 0.2679
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-20",
+   "close": 0.2436,
+   "ema20": 0.2239,
+   "ema50": 0.267
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-21",
+   "close": 0.2395,
+   "ema20": 0.2254,
+   "ema50": 0.2659
+  },
+  {
+   "asset": "WLD",
+   "date": "2026-12-22",
+   "close": 0.249,
+   "ema20": 0.2276,
+   "ema50": 0.2652
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-08-25",
+   "close": 0.1429,
+   "ema20": 0.1137,
+   "ema50": 0.09899
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-08-26",
+   "close": 0.1475,
+   "ema20": 0.117,
+   "ema50": 0.1009
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-08-27",
+   "close": 0.1701,
+   "ema20": 0.122,
+   "ema50": 0.1036
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-08-28",
+   "close": 0.1624,
+   "ema20": 0.1259,
+   "ema50": 0.1059
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-08-29",
+   "close": 0.1596,
+   "ema20": 0.1291,
+   "ema50": 0.108
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-08-30",
+   "close": 0.1482,
+   "ema20": 0.1309,
+   "ema50": 0.1096
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-08-31",
+   "close": 0.1495,
+   "ema20": 0.1327,
+   "ema50": 0.1112
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-01",
+   "close": 0.1594,
+   "ema20": 0.1352,
+   "ema50": 0.1131
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-02",
+   "close": 0.1492,
+   "ema20": 0.1365,
+   "ema50": 0.1145
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-03",
+   "close": 0.1684,
+   "ema20": 0.1396,
+   "ema50": 0.1166
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-04",
+   "close": 0.1628,
+   "ema20": 0.1418,
+   "ema50": 0.1184
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-05",
+   "close": 0.1719,
+   "ema20": 0.1447,
+   "ema50": 0.1205
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-06",
+   "close": 0.1762,
+   "ema20": 0.1477,
+   "ema50": 0.1227
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-07",
+   "close": 0.1642,
+   "ema20": 0.1492,
+   "ema50": 0.1243
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-08",
+   "close": 0.1592,
+   "ema20": 0.1502,
+   "ema50": 0.1257
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-09",
+   "close": 0.1521,
+   "ema20": 0.1504,
+   "ema50": 0.1267
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-10",
+   "close": 0.1429,
+   "ema20": 0.1497,
+   "ema50": 0.1273
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-11",
+   "close": 0.1404,
+   "ema20": 0.1488,
+   "ema50": 0.1279
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-12",
+   "close": 0.1424,
+   "ema20": 0.1482,
+   "ema50": 0.1284
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-13",
+   "close": 0.1361,
+   "ema20": 0.147,
+   "ema50": 0.1287
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-14",
+   "close": 0.1432,
+   "ema20": 0.1467,
+   "ema50": 0.1293
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-15",
+   "close": 0.1396,
+   "ema20": 0.146,
+   "ema50": 0.1297
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-16",
+   "close": 0.1489,
+   "ema20": 0.1463,
+   "ema50": 0.1305
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-17",
+   "close": 0.1546,
+   "ema20": 0.1471,
+   "ema50": 0.1314
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-18",
+   "close": 0.1684,
+   "ema20": 0.1491,
+   "ema50": 0.1329
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-19",
+   "close": 0.2043,
+   "ema20": 0.1543,
+   "ema50": 0.1357
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-20",
+   "close": 0.2169,
+   "ema20": 0.1603,
+   "ema50": 0.1388
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-21",
+   "close": 0.2127,
+   "ema20": 0.1653,
+   "ema50": 0.1417
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-22",
+   "close": 0.2165,
+   "ema20": 0.1702,
+   "ema50": 0.1447
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-23",
+   "close": 0.2061,
+   "ema20": 0.1736,
+   "ema50": 0.1471
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-24",
+   "close": 0.2246,
+   "ema20": 0.1785,
+   "ema50": 0.1501
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-25",
+   "close": 0.268,
+   "ema20": 0.187,
+   "ema50": 0.1547
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-26",
+   "close": 0.2696,
+   "ema20": 0.1948,
+   "ema50": 0.1592
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-27",
+   "close": 0.2725,
+   "ema20": 0.2022,
+   "ema50": 0.1637
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-28",
+   "close": 0.2566,
+   "ema20": 0.2074,
+   "ema50": 0.1673
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-29",
+   "close": 0.2484,
+   "ema20": 0.2113,
+   "ema50": 0.1705
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-09-30",
+   "close": 0.2649,
+   "ema20": 0.2164,
+   "ema50": 0.1742
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-01",
+   "close": 0.2432,
+   "ema20": 0.219,
+   "ema50": 0.1769
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-02",
+   "close": 0.2324,
+   "ema20": 0.2203,
+   "ema50": 0.1791
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-03",
+   "close": 0.2392,
+   "ema20": 0.2221,
+   "ema50": 0.1814
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-04",
+   "close": 0.2414,
+   "ema20": 0.2239,
+   "ema50": 0.1838
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-05",
+   "close": 0.2494,
+   "ema20": 0.2263,
+   "ema50": 0.1864
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-06",
+   "close": 0.2403,
+   "ema20": 0.2277,
+   "ema50": 0.1885
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-07",
+   "close": 0.2264,
+   "ema20": 0.2275,
+   "ema50": 0.19
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-08",
+   "close": 0.2066,
+   "ema20": 0.2255,
+   "ema50": 0.1906
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-09",
+   "close": 0.2151,
+   "ema20": 0.2246,
+   "ema50": 0.1916
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-10",
+   "close": 0.2206,
+   "ema20": 0.2242,
+   "ema50": 0.1927
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-11",
+   "close": 0.2375,
+   "ema20": 0.2254,
+   "ema50": 0.1945
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-12",
+   "close": 0.2059,
+   "ema20": 0.2236,
+   "ema50": 0.1949
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-13",
+   "close": 0.2095,
+   "ema20": 0.2222,
+   "ema50": 0.1955
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-14",
+   "close": 0.1958,
+   "ema20": 0.2197,
+   "ema50": 0.1955
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-15",
+   "close": 0.205,
+   "ema20": 0.2183,
+   "ema50": 0.1959
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-16",
+   "close": 0.1989,
+   "ema20": 0.2165,
+   "ema50": 0.196
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-17",
+   "close": 0.1883,
+   "ema20": 0.2138,
+   "ema50": 0.1957
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-18",
+   "close": 0.1884,
+   "ema20": 0.2114,
+   "ema50": 0.1954
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-19",
+   "close": 0.1893,
+   "ema20": 0.2093,
+   "ema50": 0.1952
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-20",
+   "close": 0.1961,
+   "ema20": 0.208,
+   "ema50": 0.1952
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-21",
+   "close": 0.2138,
+   "ema20": 0.2086,
+   "ema50": 0.1959
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-22",
+   "close": 0.1983,
+   "ema20": 0.2076,
+   "ema50": 0.196
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-23",
+   "close": 0.1992,
+   "ema20": 0.2068,
+   "ema50": 0.1962
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-24",
+   "close": 0.1954,
+   "ema20": 0.2057,
+   "ema50": 0.1961
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-25",
+   "close": 0.2069,
+   "ema20": 0.2058,
+   "ema50": 0.1965
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-26",
+   "close": 0.2072,
+   "ema20": 0.2059,
+   "ema50": 0.197
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-27",
+   "close": 0.2087,
+   "ema20": 0.2062,
+   "ema50": 0.1974
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-28",
+   "close": 0.2097,
+   "ema20": 0.2065,
+   "ema50": 0.1979
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-29",
+   "close": 0.1755,
+   "ema20": 0.2036,
+   "ema50": 0.197
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-30",
+   "close": 0.1902,
+   "ema20": 0.2023,
+   "ema50": 0.1968
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-10-31",
+   "close": 0.1889,
+   "ema20": 0.201,
+   "ema50": 0.1965
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-01",
+   "close": 0.1832,
+   "ema20": 0.1993,
+   "ema50": 0.1959
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-02",
+   "close": 0.1707,
+   "ema20": 0.1966,
+   "ema50": 0.1949
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-03",
+   "close": 0.1748,
+   "ema20": 0.1945,
+   "ema50": 0.1942
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-04",
+   "close": 0.181,
+   "ema20": 0.1932,
+   "ema50": 0.1936
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-05",
+   "close": 0.1603,
+   "ema20": 0.1901,
+   "ema50": 0.1923
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-06",
+   "close": 0.1637,
+   "ema20": 0.1876,
+   "ema50": 0.1912
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-07",
+   "close": 0.1588,
+   "ema20": 0.1848,
+   "ema50": 0.1899
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-08",
+   "close": 0.1488,
+   "ema20": 0.1814,
+   "ema50": 0.1883
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-09",
+   "close": 0.1534,
+   "ema20": 0.1787,
+   "ema50": 0.187
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-10",
+   "close": 0.1501,
+   "ema20": 0.176,
+   "ema50": 0.1855
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-11",
+   "close": 0.1456,
+   "ema20": 0.1731,
+   "ema50": 0.1839
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-12",
+   "close": 0.1404,
+   "ema20": 0.17,
+   "ema50": 0.1822
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-13",
+   "close": 0.1345,
+   "ema20": 0.1666,
+   "ema50": 0.1804
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-14",
+   "close": 0.1151,
+   "ema20": 0.1617,
+   "ema50": 0.1778
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-15",
+   "close": 0.1214,
+   "ema20": 0.1579,
+   "ema50": 0.1756
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-16",
+   "close": 0.1148,
+   "ema20": 0.1538,
+   "ema50": 0.1732
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-17",
+   "close": 0.1181,
+   "ema20": 0.1504,
+   "ema50": 0.171
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-18",
+   "close": 0.112,
+   "ema20": 0.1467,
+   "ema50": 0.1687
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-19",
+   "close": 0.1049,
+   "ema20": 0.1427,
+   "ema50": 0.1662
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-20",
+   "close": 0.0991,
+   "ema20": 0.1386,
+   "ema50": 0.1636
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-21",
+   "close": 0.0986,
+   "ema20": 0.1348,
+   "ema50": 0.161
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-22",
+   "close": 0.1013,
+   "ema20": 0.1316,
+   "ema50": 0.1587
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-23",
+   "close": 0.1012,
+   "ema20": 0.1287,
+   "ema50": 0.1564
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-24",
+   "close": 0.0983,
+   "ema20": 0.1258,
+   "ema50": 0.1542
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-25",
+   "close": 0.1009,
+   "ema20": 0.1234,
+   "ema50": 0.1521
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-26",
+   "close": 0.1003,
+   "ema20": 0.1212,
+   "ema50": 0.15
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-27",
+   "close": 0.1042,
+   "ema20": 0.1196,
+   "ema50": 0.1483
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-28",
+   "close": 0.1011,
+   "ema20": 0.1178,
+   "ema50": 0.1464
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-29",
+   "close": 0.0996,
+   "ema20": 0.1161,
+   "ema50": 0.1446
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-11-30",
+   "close": 0.104,
+   "ema20": 0.115,
+   "ema50": 0.143
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-01",
+   "close": 0.1054,
+   "ema20": 0.114,
+   "ema50": 0.1415
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-02",
+   "close": 0.1048,
+   "ema20": 0.1132,
+   "ema50": 0.1401
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-03",
+   "close": 0.102,
+   "ema20": 0.1121,
+   "ema50": 0.1386
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-04",
+   "close": 0.0852,
+   "ema20": 0.1095,
+   "ema50": 0.1365
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-05",
+   "close": 0.0885,
+   "ema20": 0.1075,
+   "ema50": 0.1346
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-06",
+   "close": 0.0918,
+   "ema20": 0.106,
+   "ema50": 0.1329
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-07",
+   "close": 0.0883,
+   "ema20": 0.1043,
+   "ema50": 0.1312
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-08",
+   "close": 0.1098,
+   "ema20": 0.1049,
+   "ema50": 0.1303
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-09",
+   "close": 0.1002,
+   "ema20": 0.1044,
+   "ema50": 0.1291
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-10",
+   "close": 0.0931,
+   "ema20": 0.1033,
+   "ema50": 0.1277
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-11",
+   "close": 0.0964,
+   "ema20": 0.1027,
+   "ema50": 0.1265
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-12",
+   "close": 0.097,
+   "ema20": 0.1021,
+   "ema50": 0.1253
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-13",
+   "close": 0.1009,
+   "ema20": 0.102,
+   "ema50": 0.1244
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-14",
+   "close": 0.0993,
+   "ema20": 0.1018,
+   "ema50": 0.1234
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-15",
+   "close": 0.0968,
+   "ema20": 0.1013,
+   "ema50": 0.1224
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-16",
+   "close": 0.1021,
+   "ema20": 0.1014,
+   "ema50": 0.1216
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-17",
+   "close": 0.1158,
+   "ema20": 0.1027,
+   "ema50": 0.1213
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-18",
+   "close": 0.1205,
+   "ema20": 0.1044,
+   "ema50": 0.1213
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-19",
+   "close": 0.1333,
+   "ema20": 0.1072,
+   "ema50": 0.1218
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-20",
+   "close": 0.1252,
+   "ema20": 0.1089,
+   "ema50": 0.1219
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-21",
+   "close": 0.1219,
+   "ema20": 0.1101,
+   "ema50": 0.1219
+  },
+  {
+   "asset": "ENA",
+   "date": "2026-12-22",
+   "close": 0.1219,
+   "ema20": 0.1113,
+   "ema50": 0.1219
   }
  ],
  "correlations": [
@@ -10532,28 +9706,8 @@
   },
   {
    "a": "BTC",
-   "b": "BNB",
-   "corr": 0.91
-  },
-  {
-   "a": "BTC",
-   "b": "DOGE",
-   "corr": 0.87
-  },
-  {
-   "a": "BTC",
-   "b": "ADA",
-   "corr": 0.8
-  },
-  {
-   "a": "BTC",
-   "b": "LINK",
-   "corr": 0.79
-  },
-  {
-   "a": "BTC",
-   "b": "AVAX",
-   "corr": 0.79
+   "b": "ZEC",
+   "corr": 0.16
   },
   {
    "a": "BTC",
@@ -10571,6 +9725,21 @@
    "corr": 0.5
   },
   {
+   "a": "BTC",
+   "b": "STRK",
+   "corr": -0.29
+  },
+  {
+   "a": "BTC",
+   "b": "WLD",
+   "corr": 0.71
+  },
+  {
+   "a": "BTC",
+   "b": "ENA",
+   "corr": 0.42
+  },
+  {
    "a": "ETH",
    "b": "BTC",
    "corr": 0.88
@@ -10592,28 +9761,8 @@
   },
   {
    "a": "ETH",
-   "b": "BNB",
-   "corr": 0.85
-  },
-  {
-   "a": "ETH",
-   "b": "DOGE",
-   "corr": 0.91
-  },
-  {
-   "a": "ETH",
-   "b": "ADA",
-   "corr": 0.87
-  },
-  {
-   "a": "ETH",
-   "b": "LINK",
-   "corr": 0.89
-  },
-  {
-   "a": "ETH",
-   "b": "AVAX",
-   "corr": 0.84
+   "b": "ZEC",
+   "corr": 0.34
   },
   {
    "a": "ETH",
@@ -10631,6 +9780,21 @@
    "corr": 0.61
   },
   {
+   "a": "ETH",
+   "b": "STRK",
+   "corr": -0.21
+  },
+  {
+   "a": "ETH",
+   "b": "WLD",
+   "corr": 0.8
+  },
+  {
+   "a": "ETH",
+   "b": "ENA",
+   "corr": 0.45
+  },
+  {
    "a": "SOL",
    "b": "BTC",
    "corr": 0.86
@@ -10652,28 +9816,8 @@
   },
   {
    "a": "SOL",
-   "b": "BNB",
-   "corr": 0.92
-  },
-  {
-   "a": "SOL",
-   "b": "DOGE",
-   "corr": 0.95
-  },
-  {
-   "a": "SOL",
-   "b": "ADA",
-   "corr": 0.91
-  },
-  {
-   "a": "SOL",
-   "b": "LINK",
-   "corr": 0.87
-  },
-  {
-   "a": "SOL",
-   "b": "AVAX",
-   "corr": 0.91
+   "b": "ZEC",
+   "corr": 0.32
   },
   {
    "a": "SOL",
@@ -10691,6 +9835,21 @@
    "corr": 0.57
   },
   {
+   "a": "SOL",
+   "b": "STRK",
+   "corr": 0.0
+  },
+  {
+   "a": "SOL",
+   "b": "WLD",
+   "corr": 0.86
+  },
+  {
+   "a": "SOL",
+   "b": "ENA",
+   "corr": 0.61
+  },
+  {
    "a": "XRP",
    "b": "BTC",
    "corr": 0.92
@@ -10712,28 +9871,8 @@
   },
   {
    "a": "XRP",
-   "b": "BNB",
-   "corr": 0.92
-  },
-  {
-   "a": "XRP",
-   "b": "DOGE",
-   "corr": 0.85
-  },
-  {
-   "a": "XRP",
-   "b": "ADA",
-   "corr": 0.9
-  },
-  {
-   "a": "XRP",
-   "b": "LINK",
-   "corr": 0.82
-  },
-  {
-   "a": "XRP",
-   "b": "AVAX",
-   "corr": 0.84
+   "b": "ZEC",
+   "corr": 0.1
   },
   {
    "a": "XRP",
@@ -10751,304 +9890,74 @@
    "corr": 0.39
   },
   {
-   "a": "BNB",
-   "b": "BTC",
-   "corr": 0.91
+   "a": "XRP",
+   "b": "STRK",
+   "corr": -0.08
   },
   {
-   "a": "BNB",
-   "b": "ETH",
-   "corr": 0.85
+   "a": "XRP",
+   "b": "WLD",
+   "corr": 0.81
   },
   {
-   "a": "BNB",
-   "b": "SOL",
-   "corr": 0.92
-  },
-  {
-   "a": "BNB",
-   "b": "XRP",
-   "corr": 0.92
-  },
-  {
-   "a": "BNB",
-   "b": "BNB",
-   "corr": 1.0
-  },
-  {
-   "a": "BNB",
-   "b": "DOGE",
-   "corr": 0.91
-  },
-  {
-   "a": "BNB",
-   "b": "ADA",
-   "corr": 0.87
-  },
-  {
-   "a": "BNB",
-   "b": "LINK",
-   "corr": 0.8
-  },
-  {
-   "a": "BNB",
-   "b": "AVAX",
-   "corr": 0.86
-  },
-  {
-   "a": "BNB",
-   "b": "GOLD",
-   "corr": -0.0
-  },
-  {
-   "a": "BNB",
-   "b": "SPX",
-   "corr": 0.47
-  },
-  {
-   "a": "BNB",
-   "b": "NDX",
-   "corr": 0.5
-  },
-  {
-   "a": "DOGE",
-   "b": "BTC",
-   "corr": 0.87
-  },
-  {
-   "a": "DOGE",
-   "b": "ETH",
-   "corr": 0.91
-  },
-  {
-   "a": "DOGE",
-   "b": "SOL",
-   "corr": 0.95
-  },
-  {
-   "a": "DOGE",
-   "b": "XRP",
-   "corr": 0.85
-  },
-  {
-   "a": "DOGE",
-   "b": "BNB",
-   "corr": 0.91
-  },
-  {
-   "a": "DOGE",
-   "b": "DOGE",
-   "corr": 1.0
-  },
-  {
-   "a": "DOGE",
-   "b": "ADA",
-   "corr": 0.88
-  },
-  {
-   "a": "DOGE",
-   "b": "LINK",
-   "corr": 0.87
-  },
-  {
-   "a": "DOGE",
-   "b": "AVAX",
-   "corr": 0.91
-  },
-  {
-   "a": "DOGE",
-   "b": "GOLD",
-   "corr": 0.09
-  },
-  {
-   "a": "DOGE",
-   "b": "SPX",
+   "a": "XRP",
+   "b": "ENA",
    "corr": 0.56
   },
   {
-   "a": "DOGE",
-   "b": "NDX",
-   "corr": 0.58
-  },
-  {
-   "a": "ADA",
+   "a": "ZEC",
    "b": "BTC",
-   "corr": 0.8
-  },
-  {
-   "a": "ADA",
-   "b": "ETH",
-   "corr": 0.87
-  },
-  {
-   "a": "ADA",
-   "b": "SOL",
-   "corr": 0.91
-  },
-  {
-   "a": "ADA",
-   "b": "XRP",
-   "corr": 0.9
-  },
-  {
-   "a": "ADA",
-   "b": "BNB",
-   "corr": 0.87
-  },
-  {
-   "a": "ADA",
-   "b": "DOGE",
-   "corr": 0.88
-  },
-  {
-   "a": "ADA",
-   "b": "ADA",
-   "corr": 1.0
-  },
-  {
-   "a": "ADA",
-   "b": "LINK",
-   "corr": 0.89
-  },
-  {
-   "a": "ADA",
-   "b": "AVAX",
-   "corr": 0.92
-  },
-  {
-   "a": "ADA",
-   "b": "GOLD",
    "corr": 0.16
   },
   {
-   "a": "ADA",
-   "b": "SPX",
-   "corr": 0.51
-  },
-  {
-   "a": "ADA",
-   "b": "NDX",
-   "corr": 0.56
-  },
-  {
-   "a": "LINK",
-   "b": "BTC",
-   "corr": 0.79
-  },
-  {
-   "a": "LINK",
+   "a": "ZEC",
    "b": "ETH",
-   "corr": 0.89
+   "corr": 0.34
   },
   {
-   "a": "LINK",
+   "a": "ZEC",
    "b": "SOL",
-   "corr": 0.87
+   "corr": 0.32
   },
   {
-   "a": "LINK",
+   "a": "ZEC",
    "b": "XRP",
-   "corr": 0.82
+   "corr": 0.1
   },
   {
-   "a": "LINK",
-   "b": "BNB",
-   "corr": 0.8
-  },
-  {
-   "a": "LINK",
-   "b": "DOGE",
-   "corr": 0.87
-  },
-  {
-   "a": "LINK",
-   "b": "ADA",
-   "corr": 0.89
-  },
-  {
-   "a": "LINK",
-   "b": "LINK",
+   "a": "ZEC",
+   "b": "ZEC",
    "corr": 1.0
   },
   {
-   "a": "LINK",
-   "b": "AVAX",
-   "corr": 0.86
-  },
-  {
-   "a": "LINK",
+   "a": "ZEC",
    "b": "GOLD",
-   "corr": 0.24
+   "corr": 0.27
   },
   {
-   "a": "LINK",
+   "a": "ZEC",
    "b": "SPX",
-   "corr": 0.63
+   "corr": 0.27
   },
   {
-   "a": "LINK",
+   "a": "ZEC",
    "b": "NDX",
-   "corr": 0.65
+   "corr": 0.33
   },
   {
-   "a": "AVAX",
-   "b": "BTC",
-   "corr": 0.79
+   "a": "ZEC",
+   "b": "STRK",
+   "corr": 0.12
   },
   {
-   "a": "AVAX",
-   "b": "ETH",
-   "corr": 0.84
+   "a": "ZEC",
+   "b": "WLD",
+   "corr": 0.26
   },
   {
-   "a": "AVAX",
-   "b": "SOL",
-   "corr": 0.91
-  },
-  {
-   "a": "AVAX",
-   "b": "XRP",
-   "corr": 0.84
-  },
-  {
-   "a": "AVAX",
-   "b": "BNB",
-   "corr": 0.86
-  },
-  {
-   "a": "AVAX",
-   "b": "DOGE",
-   "corr": 0.91
-  },
-  {
-   "a": "AVAX",
-   "b": "ADA",
-   "corr": 0.92
-  },
-  {
-   "a": "AVAX",
-   "b": "LINK",
-   "corr": 0.86
-  },
-  {
-   "a": "AVAX",
-   "b": "AVAX",
-   "corr": 1.0
-  },
-  {
-   "a": "AVAX",
-   "b": "GOLD",
-   "corr": 0.09
-  },
-  {
-   "a": "AVAX",
-   "b": "SPX",
-   "corr": 0.6
-  },
-  {
-   "a": "AVAX",
-   "b": "NDX",
-   "corr": 0.65
+   "a": "ZEC",
+   "b": "ENA",
+   "corr": 0.19
   },
   {
    "a": "GOLD",
@@ -11072,28 +9981,8 @@
   },
   {
    "a": "GOLD",
-   "b": "BNB",
-   "corr": -0.0
-  },
-  {
-   "a": "GOLD",
-   "b": "DOGE",
-   "corr": 0.09
-  },
-  {
-   "a": "GOLD",
-   "b": "ADA",
-   "corr": 0.16
-  },
-  {
-   "a": "GOLD",
-   "b": "LINK",
-   "corr": 0.24
-  },
-  {
-   "a": "GOLD",
-   "b": "AVAX",
-   "corr": 0.09
+   "b": "ZEC",
+   "corr": 0.27
   },
   {
    "a": "GOLD",
@@ -11109,6 +9998,21 @@
    "a": "GOLD",
    "b": "NDX",
    "corr": 0.5
+  },
+  {
+   "a": "GOLD",
+   "b": "STRK",
+   "corr": 0.1
+  },
+  {
+   "a": "GOLD",
+   "b": "WLD",
+   "corr": 0.06
+  },
+  {
+   "a": "GOLD",
+   "b": "ENA",
+   "corr": -0.02
   },
   {
    "a": "SPX",
@@ -11132,28 +10036,8 @@
   },
   {
    "a": "SPX",
-   "b": "BNB",
-   "corr": 0.47
-  },
-  {
-   "a": "SPX",
-   "b": "DOGE",
-   "corr": 0.56
-  },
-  {
-   "a": "SPX",
-   "b": "ADA",
-   "corr": 0.51
-  },
-  {
-   "a": "SPX",
-   "b": "LINK",
-   "corr": 0.63
-  },
-  {
-   "a": "SPX",
-   "b": "AVAX",
-   "corr": 0.6
+   "b": "ZEC",
+   "corr": 0.27
   },
   {
    "a": "SPX",
@@ -11169,6 +10053,21 @@
    "a": "SPX",
    "b": "NDX",
    "corr": 0.97
+  },
+  {
+   "a": "SPX",
+   "b": "STRK",
+   "corr": 0.01
+  },
+  {
+   "a": "SPX",
+   "b": "WLD",
+   "corr": 0.57
+  },
+  {
+   "a": "SPX",
+   "b": "ENA",
+   "corr": 0.46
   },
   {
    "a": "NDX",
@@ -11192,28 +10091,8 @@
   },
   {
    "a": "NDX",
-   "b": "BNB",
-   "corr": 0.5
-  },
-  {
-   "a": "NDX",
-   "b": "DOGE",
-   "corr": 0.58
-  },
-  {
-   "a": "NDX",
-   "b": "ADA",
-   "corr": 0.56
-  },
-  {
-   "a": "NDX",
-   "b": "LINK",
-   "corr": 0.65
-  },
-  {
-   "a": "NDX",
-   "b": "AVAX",
-   "corr": 0.65
+   "b": "ZEC",
+   "corr": 0.33
   },
   {
    "a": "NDX",
@@ -11228,6 +10107,186 @@
   {
    "a": "NDX",
    "b": "NDX",
+   "corr": 1.0
+  },
+  {
+   "a": "NDX",
+   "b": "STRK",
+   "corr": -0.0
+  },
+  {
+   "a": "NDX",
+   "b": "WLD",
+   "corr": 0.57
+  },
+  {
+   "a": "NDX",
+   "b": "ENA",
+   "corr": 0.46
+  },
+  {
+   "a": "STRK",
+   "b": "BTC",
+   "corr": -0.29
+  },
+  {
+   "a": "STRK",
+   "b": "ETH",
+   "corr": -0.21
+  },
+  {
+   "a": "STRK",
+   "b": "SOL",
+   "corr": 0.0
+  },
+  {
+   "a": "STRK",
+   "b": "XRP",
+   "corr": -0.08
+  },
+  {
+   "a": "STRK",
+   "b": "ZEC",
+   "corr": 0.12
+  },
+  {
+   "a": "STRK",
+   "b": "GOLD",
+   "corr": 0.1
+  },
+  {
+   "a": "STRK",
+   "b": "SPX",
+   "corr": 0.01
+  },
+  {
+   "a": "STRK",
+   "b": "NDX",
+   "corr": -0.0
+  },
+  {
+   "a": "STRK",
+   "b": "STRK",
+   "corr": 1.0
+  },
+  {
+   "a": "STRK",
+   "b": "WLD",
+   "corr": 0.04
+  },
+  {
+   "a": "STRK",
+   "b": "ENA",
+   "corr": 0.05
+  },
+  {
+   "a": "WLD",
+   "b": "BTC",
+   "corr": 0.71
+  },
+  {
+   "a": "WLD",
+   "b": "ETH",
+   "corr": 0.8
+  },
+  {
+   "a": "WLD",
+   "b": "SOL",
+   "corr": 0.86
+  },
+  {
+   "a": "WLD",
+   "b": "XRP",
+   "corr": 0.81
+  },
+  {
+   "a": "WLD",
+   "b": "ZEC",
+   "corr": 0.26
+  },
+  {
+   "a": "WLD",
+   "b": "GOLD",
+   "corr": 0.06
+  },
+  {
+   "a": "WLD",
+   "b": "SPX",
+   "corr": 0.57
+  },
+  {
+   "a": "WLD",
+   "b": "NDX",
+   "corr": 0.57
+  },
+  {
+   "a": "WLD",
+   "b": "STRK",
+   "corr": 0.04
+  },
+  {
+   "a": "WLD",
+   "b": "WLD",
+   "corr": 1.0
+  },
+  {
+   "a": "WLD",
+   "b": "ENA",
+   "corr": 0.75
+  },
+  {
+   "a": "ENA",
+   "b": "BTC",
+   "corr": 0.42
+  },
+  {
+   "a": "ENA",
+   "b": "ETH",
+   "corr": 0.45
+  },
+  {
+   "a": "ENA",
+   "b": "SOL",
+   "corr": 0.61
+  },
+  {
+   "a": "ENA",
+   "b": "XRP",
+   "corr": 0.56
+  },
+  {
+   "a": "ENA",
+   "b": "ZEC",
+   "corr": 0.19
+  },
+  {
+   "a": "ENA",
+   "b": "GOLD",
+   "corr": -0.02
+  },
+  {
+   "a": "ENA",
+   "b": "SPX",
+   "corr": 0.46
+  },
+  {
+   "a": "ENA",
+   "b": "NDX",
+   "corr": 0.46
+  },
+  {
+   "a": "ENA",
+   "b": "STRK",
+   "corr": 0.05
+  },
+  {
+   "a": "ENA",
+   "b": "WLD",
+   "corr": 0.75
+  },
+  {
+   "a": "ENA",
+   "b": "ENA",
    "corr": 1.0
   }
  ],
@@ -11235,11 +10294,11 @@
   {
    "factor": "US10Y",
    "label": "US 10-year Treasury yield",
-   "as_of": "2026-12-23",
-   "level": 5.024,
+   "as_of": "2026-12-21",
+   "level": 5.01,
    "unit": "%",
-   "chg_1d": 1,
-   "chg_5d": 18,
+   "chg_1d": 3,
+   "chg_5d": 15,
    "chg_unit": "bp",
    "corr_btc_30d": 0.12,
    "effect": "Yields rose over 5 sessions: tighter money is usually a headwind for crypto, gold and growth stocks."
@@ -11248,10 +10307,10 @@
    "factor": "DXY",
    "label": "US dollar index",
    "as_of": "2026-12-23",
-   "level": 106.37,
+   "level": 106.38,
    "unit": "idx",
-   "chg_1d": 0.2,
-   "chg_5d": 0.61,
+   "chg_1d": 0.21,
+   "chg_5d": 0.63,
    "chg_unit": "%",
    "corr_btc_30d": -0.11,
    "effect": "The dollar firmed over 5 sessions: a stronger dollar usually weighs on crypto and gold."
@@ -11260,10 +10319,10 @@
    "factor": "VIX",
    "label": "VIX (stock volatility)",
    "as_of": "2026-12-23",
-   "level": 17.27,
+   "level": 16.36,
    "unit": "idx",
-   "chg_1d": 1.59,
-   "chg_5d": -32.01,
+   "chg_1d": -3.76,
+   "chg_5d": -35.59,
    "chg_unit": "%",
    "corr_btc_30d": -0.57,
    "effect": "Fear eased over 5 sessions: calmer stocks usually let crypto breathe."
@@ -11284,10 +10343,10 @@
    "factor": "WTI",
    "label": "WTI crude oil",
    "as_of": "2026-12-23",
-   "level": 82.03,
+   "level": 81.68,
    "unit": "idx",
-   "chg_1d": -2.74,
-   "chg_5d": 4.71,
+   "chg_1d": -3.15,
+   "chg_5d": 4.26,
    "chg_unit": "%",
    "corr_btc_30d": 0.2,
    "effect": "Oil rose over 5 sessions: higher energy prices feed inflation worries and yields."
@@ -11296,10 +10355,10 @@
    "factor": "GOLDF",
    "label": "Gold futures",
    "as_of": "2026-12-23",
-   "level": 3596.9,
+   "level": 3613.5,
    "unit": "idx",
-   "chg_1d": -0.29,
-   "chg_5d": -1.15,
+   "chg_1d": 0.17,
+   "chg_5d": -0.7,
    "chg_unit": "%",
    "corr_btc_30d": 0.12,
    "effect": "Gold fell over 5 sessions: less haven demand or a firmer dollar."
@@ -11310,8 +10369,8 @@
    "as_of": "2026-12-23",
    "level": 238.5,
    "unit": "$bn",
-   "chg_1d": -0.29,
-   "chg_5d": -0.93,
+   "chg_1d": -0.26,
+   "chg_5d": -0.91,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -11320,10 +10379,10 @@
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
    "as_of": "2026-12-23",
-   "level": 2.26,
+   "level": 2.28,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": 4.9,
+   "chg_5d": 5.0,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
    "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
@@ -12003,114 +11062,18 @@
    "status": "Pending"
   },
   {
-   "id": "2026-12-23-BNB",
+   "id": "2026-12-23-ZEC",
    "made_on": "2026-12-23",
-   "asset": "BNB",
+   "asset": "ZEC",
    "base_date": "2026-12-22",
-   "base_price": 461.2,
-   "p_up_1d": 52,
-   "range_1d_low": 452.52,
-   "range_1d_high": 468.21,
+   "base_price": 782.1,
+   "p_up_1d": 45,
+   "range_1d_low": 736.31,
+   "range_1d_high": 830.94,
    "due_1d": "2026-12-23",
-   "p_up_7d": 53,
-   "range_7d_low": 436.84,
-   "range_7d_high": 480.47,
-   "due_7d": "2026-12-29",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "Pending"
-  },
-  {
-   "id": "2026-12-23-DOGE",
-   "made_on": "2026-12-23",
-   "asset": "DOGE",
-   "base_date": "2026-12-22",
-   "base_price": 0.05125,
-   "p_up_1d": 39,
-   "range_1d_low": 0.04972,
-   "range_1d_high": 0.05231,
-   "due_1d": "2026-12-23",
-   "p_up_7d": 43,
-   "range_7d_low": 0.04661,
-   "range_7d_high": 0.05389,
-   "due_7d": "2026-12-29",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "Pending"
-  },
-  {
-   "id": "2026-12-23-ADA",
-   "made_on": "2026-12-23",
-   "asset": "ADA",
-   "base_date": "2026-12-22",
-   "base_price": 0.1304,
-   "p_up_1d": 40,
-   "range_1d_low": 0.1261,
-   "range_1d_high": 0.1344,
-   "due_1d": "2026-12-23",
-   "p_up_7d": 32,
-   "range_7d_low": 0.1173,
-   "range_7d_high": 0.1409,
-   "due_7d": "2026-12-29",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "Pending"
-  },
-  {
-   "id": "2026-12-23-LINK",
-   "made_on": "2026-12-23",
-   "asset": "LINK",
-   "base_date": "2026-12-22",
-   "base_price": 7.878,
-   "p_up_1d": 48,
-   "range_1d_low": 7.6411,
-   "range_1d_high": 8.0776,
-   "due_1d": "2026-12-23",
-   "p_up_7d": 41,
-   "range_7d_low": 7.2365,
-   "range_7d_high": 8.4996,
-   "due_7d": "2026-12-29",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "Pending"
-  },
-  {
-   "id": "2026-12-23-AVAX",
-   "made_on": "2026-12-23",
-   "asset": "AVAX",
-   "base_date": "2026-12-22",
-   "base_price": 5.82,
-   "p_up_1d": 44,
-   "range_1d_low": 5.6388,
-   "range_1d_high": 5.9688,
-   "due_1d": "2026-12-23",
-   "p_up_7d": 42,
-   "range_7d_low": 5.3087,
-   "range_7d_high": 6.1376,
+   "p_up_7d": 47,
+   "range_7d_low": 670.64,
+   "range_7d_high": 917.9,
    "due_7d": "2026-12-29",
    "close_1d": null,
    "up_1d": null,
@@ -12183,6 +11146,78 @@
    "p_up_7d": 58,
    "range_7d_low": 27189.9,
    "range_7d_high": 28860.2,
+   "due_7d": "2026-12-29",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-23-STRK",
+   "made_on": "2026-12-23",
+   "asset": "STRK",
+   "base_date": "2026-12-22",
+   "base_price": 0.05689,
+   "p_up_1d": 44,
+   "range_1d_low": 0.05406,
+   "range_1d_high": 0.05908,
+   "due_1d": "2026-12-23",
+   "p_up_7d": 38,
+   "range_7d_low": 0.04939,
+   "range_7d_high": 0.06283,
+   "due_7d": "2026-12-29",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-23-WLD",
+   "made_on": "2026-12-23",
+   "asset": "WLD",
+   "base_date": "2026-12-22",
+   "base_price": 0.249,
+   "p_up_1d": 40,
+   "range_1d_low": 0.2371,
+   "range_1d_high": 0.2623,
+   "due_1d": "2026-12-23",
+   "p_up_7d": 37,
+   "range_7d_low": 0.2135,
+   "range_7d_high": 0.285,
+   "due_7d": "2026-12-29",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-23-ENA",
+   "made_on": "2026-12-23",
+   "asset": "ENA",
+   "base_date": "2026-12-22",
+   "base_price": 0.1219,
+   "p_up_1d": 44,
+   "range_1d_low": 0.1159,
+   "range_1d_high": 0.1274,
+   "due_1d": "2026-12-23",
+   "p_up_7d": 35,
+   "range_7d_low": 0.1041,
+   "range_7d_high": 0.1379,
    "due_7d": "2026-12-29",
    "close_1d": null,
    "up_1d": null,
