@@ -8,7 +8,7 @@
   "forecast": "0.2%",
   "previous": "0.3%",
   "alert_time_cet": "13:30",
-  "alert_status": "Scheduled"
+  "alert_status": "Alert failed"
  },
  {
   "id": "c2",
@@ -19,7 +19,7 @@
   "forecast": "4.3%",
   "previous": "4.3%",
   "alert_time_cet": "13:30",
-  "alert_status": "Scheduled"
+  "alert_status": "Alert failed"
  },
  {
   "id": "c3",
@@ -30,7 +30,7 @@
   "forecast": "−0.5%",
   "previous": "0.2%",
   "alert_time_cet": "13:30",
-  "alert_status": "Scheduled"
+  "alert_status": "Alert failed"
  },
  {
   "id": "c4",
