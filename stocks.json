@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "RDDT",
-  "company": "Reddit",
-  "sector": "Communication Services",
-  "change_pct": 5.19,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "FOXA",
-  "company": "Fox Corporation (Class A)",
-  "sector": "Communication Services",
-  "change_pct": 4.88,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "TKO",
-  "company": "TKO Group Holdings",
-  "sector": "Communication Services",
-  "change_pct": 3.53,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "GOOGL",
-  "company": "Alphabet Inc. (Class A)",
-  "sector": "Communication Services",
-  "change_pct": 2.72,
-  "reason": "Alphabet finished higher as AI-linked megacaps led the S&P 500's fourth straight gain."
- },
- {
-  "ticker": "NFLX",
-  "company": "Netflix",
-  "sector": "Communication Services",
-  "change_pct": 2.5,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "DVN",
-  "company": "Devon Energy",
+  "ticker": "EXE",
+  "company": "Expand Energy Corporation",
   "sector": "Energy",
-  "change_pct": 2.76,
-  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
+  "change_pct": 4.96,
+  "reason": "Natural-gas producer; rose with energy as oil jumped on Gulf tanker attacks and an LNG carrier was hit; no company-specific news found."
  },
  {
-  "ticker": "HAL",
-  "company": "Halliburton",
+  "ticker": "EQT",
+  "company": "EQT Corporation",
   "sector": "Energy",
-  "change_pct": 2.24,
-  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
+  "change_pct": 4.42,
+  "reason": "Natural-gas producer; rose with energy as oil jumped on Gulf tanker attacks and an LNG carrier was hit; no company-specific news found."
  },
  {
-  "ticker": "WMB",
-  "company": "Williams Companies",
+  "ticker": "OXY",
+  "company": "Occidental Petroleum Corporation",
   "sector": "Energy",
-  "change_pct": 2.18,
-  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
- },
- {
-  "ticker": "SLB",
-  "company": "Schlumberger",
-  "sector": "Energy",
-  "change_pct": 2.1,
-  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
+  "change_pct": 2.73,
+  "reason": "Oil jumped about 3.7% (Brent $93.90) on tanker attacks in the Gulf and near the Strait of Hormuz; no company-specific news found."
  },
  {
   "ticker": "COP",
   "company": "ConocoPhillips",
   "sector": "Energy",
-  "change_pct": 1.97,
-  "reason": "Oil rose: Brent settled at $90.61 (+0.7%), its first close above $90 since 10 Dec, on Strait of Hormuz tanker attacks."
+  "change_pct": 2.17,
+  "reason": "Oil jumped about 3.7% (Brent $93.90) on tanker attacks in the Gulf and near the Strait of Hormuz; no company-specific news found."
  },
  {
-  "ticker": "CPRT",
-  "company": "Copart",
-  "sector": "Industrials",
-  "change_pct": 3.47,
-  "reason": "No clear catalyst"
+  "ticker": "CVX",
+  "company": "Chevron Corporation",
+  "sector": "Energy",
+  "change_pct": 1.96,
+  "reason": "Oil jumped about 3.7% (Brent $93.90) on tanker attacks in the Gulf and near the Strait of Hormuz; no company-specific news found."
  },
  {
-  "ticker": "LHX",
-  "company": "L3Harris",
-  "sector": "Industrials",
-  "change_pct": 3.14,
-  "reason": "No clear catalyst"
+  "ticker": "CMCSA",
+  "company": "Comcast Corporation",
+  "sector": "Communication Services",
+  "change_pct": 2.67,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
  },
  {
-  "ticker": "BA",
-  "company": "Boeing",
-  "sector": "Industrials",
-  "change_pct": 3.1,
-  "reason": "No clear catalyst"
+  "ticker": "FOXA",
+  "company": "Fox Corporation",
+  "sector": "Communication Services",
+  "change_pct": 1.88,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
  },
  {
-  "ticker": "HII",
-  "company": "Huntington Ingalls Industries",
-  "sector": "Industrials",
-  "change_pct": 3.07,
-  "reason": "No clear catalyst"
+  "ticker": "LYV",
+  "company": "Live Nation Entertainment, Inc.",
+  "sector": "Communication Services",
+  "change_pct": 1.85,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
  },
  {
-  "ticker": "GE",
-  "company": "GE Aerospace",
-  "sector": "Industrials",
-  "change_pct": 2.88,
-  "reason": "No clear catalyst"
+  "ticker": "OMC",
+  "company": "Omnicom Group Inc.",
+  "sector": "Communication Services",
+  "change_pct": 1.78,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
+ },
+ {
+  "ticker": "TKO",
+  "company": "TKO Group Holdings, Inc.",
+  "sector": "Communication Services",
+  "change_pct": 1.69,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
+ },
+ {
+  "ticker": "MKC",
+  "company": "McCormick & Company, Incorporated",
+  "sector": "Consumer Staples",
+  "change_pct": 2.33,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
+ },
+ {
+  "ticker": "MNST",
+  "company": "Monster Beverage Corporation",
+  "sector": "Consumer Staples",
+  "change_pct": 2.18,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
+ },
+ {
+  "ticker": "PEP",
+  "company": "PepsiCo, Inc.",
+  "sector": "Consumer Staples",
+  "change_pct": 1.74,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
+ },
+ {
+  "ticker": "COST",
+  "company": "Costco Wholesale Corporation",
+  "sector": "Consumer Staples",
+  "change_pct": 1.66,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
+ },
+ {
+  "ticker": "KR",
+  "company": "The Kroger Co.",
+  "sector": "Consumer Staples",
+  "change_pct": 1.25,
+  "reason": "No company-specific news found; money rotated out of chip stocks into most other sectors (9 of 11 higher)."
  }
 ]

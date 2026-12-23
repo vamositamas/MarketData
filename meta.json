@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-22",
-  "generated_at": "2026-12-22T06:46:00+01:00",
-  "summary": "Tuesday: 2 pivot-fade sell limits from the backtested rules — Top pick DOGE 0.04979 (SL 0.0523, TP1 0.04686, TP2 0.04595), Runner-up BTC 47,334 (SL 49,614, TP1 44,186, TP2 43,325) — plus BNB and LINK Watch only. No streak; Pattern E and gold E inactive (BTC and PAXG below their trend filters). All 7 of Monday's pivot shorts were cancelled when TP1 traded first (prices kept falling). Open risk 1.0% of the 2% cap. BTC $44,865 (−1.6% 24h), ETH $1,462 (−3.0%). US Mon 21 Dec: S&P 500 +0.66%, Nasdaq 100 +0.26%. No High-impact releases today; US Q3 GDP final and November PCE Wed 23 Dec 14:30. Crypto data CoinGecko 06:39 CET.",
-  "prev_session": "2026-12-21",
-  "btc_price": 44865,
-  "btc_change_pct": -1.57,
-  "eth_price": 1462.3,
-  "eth_change_pct": -3.02,
-  "spx_change_pct": 0.66,
-  "ndx_change_pct": 0.26,
-  "today_orders": 4,
-  "today_tradable": 2,
-  "today_watch_only": 2,
-  "planned_orders": 0
+  "report_date": "2026-12-23",
+  "generated_at": "2026-12-23T06:46:47+01:00",
+  "summary": "Wednesday: No backtested setup today; nothing to trade (no pivot level within 1 ATR after Tuesday's wide range, no streak; Pattern E and gold E inactive). 9 Thursday shorts planned for Thu 24 Dec 06:00 (all core coins below their 50-day EMA), 0.11% risk each. Tuesday's BTC pivot short filled at 47,334 in the evening squeeze (+0.09R open); Watch-only BNB filled too; DOGE and LINK cancelled. Open risk 0.5% of the 2% cap. BTC $47,022 (+4.6% 24h), ETH $1,519 (+3.6%). US Tue 22 Dec: S&P 500 −0.42%, Nasdaq 100 −1.33% (chip export curbs). High-impact: US core PCE, Q3 GDP, durable goods 14:30. Crypto data CoinGecko 06:40 CET.",
+  "prev_session": "2026-12-22",
+  "btc_price": 47022,
+  "btc_change_pct": 4.57,
+  "eth_price": 1519.23,
+  "eth_change_pct": 3.61,
+  "spx_change_pct": -0.42,
+  "ndx_change_pct": -1.33,
+  "today_orders": 0,
+  "today_tradable": 0,
+  "today_watch_only": 0,
+  "planned_orders": 9
  }
 ]
