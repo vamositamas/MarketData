@@ -1,8 +1,8 @@
 {
  "meta": {
   "report_date": "2026-12-23",
-  "generated_at": "2026-12-23T07:13:39+01:00",
-  "summary": "Of the 12 markets, 11 in a downtrend, 1 mixed. Altcoins move with BTC (30-day correlations 0.79–0.92) and with the Nasdaq 100 (0.39–0.65); gold's correlation with BTC is 0.07. The Fed hiked to 4.00–4.25% on 9 Dec and futures price about 82–85% odds of another hike in January; the 10-year Treasury yield is near 5.0% and the dollar index near a 21-month high, a headwind for gold and crypto. Bitcoin spot ETFs saw about $1.15B of outflows over 10–17 Dec before a small inflow on 18 Dec; Brent rose 3.7% to $93.90 on tanker attacks. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec.",
+  "generated_at": "2026-12-23T14:58:15+01:00",
+  "summary": "Of the 12 markets, 11 in a downtrend, 1 mixed. Altcoins move with BTC (30-day correlations 0.79–0.92) and with the Nasdaq 100 (0.39–0.65); gold's correlation with BTC is 0.07. Today's US data: November PCE rose 0.1% m/m and 3.8% y/y (vs 3.7% expected), core 0.2% m/m and 3.4% y/y (in line to slightly hot); final Q3 GDP 4.3%, durable goods -1.6% (vs -0.6%), jobless claims 181k (vs 190k) [Fox Business, Global View]. The dollar firmed about 0.3% and markets still price about 83% odds of a January Fed hike after the 9 Dec hike to 4.00-4.25%; the 10-year yield is near 5.0%. Bitcoin spot ETFs lost $825.8M over five sessions to 21 Dec while ETH ETFs took in about $119M [Farside]. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter].",
   "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes."
  },
  "assets": [
@@ -36,10 +36,10 @@
    "corr_ndx_30d": 0.5,
    "rel_vs_btc_7d_pct": null,
    "funding_8h_pct": 0.01,
-   "oi_usd": 2223905374.0952,
-   "oi_chg_7d_pct": 3.1,
-   "drivers": "Fell to about $44.8k early on 22 Dec, then short-covering lifted it to an intraday high of $49,270 without reclaiming $50k; over $250M of BTC shorts liquidated in 24h and open interest fell 2.9% [Benzinga]. Spot ETF outflow streak (about $1.15B over 10–17 Dec) paused with a $12.6M inflow on 18 Dec [BBN Times/Farside]; Fear & Greed at 7 [FXStreet].",
-   "analysis": "Bitcoin is in a downtrend: price is 15.2% below its 50-day average and the 20-day average is below the 50-day. It moved +8.4% over 7 days and -21.6% over 30 days (RSI 43). Its 30-day correlation with the Nasdaq 100 is 0.50, so tech stocks still matter. Funding is neutral at 0.0100% per 8h; open interest +3.1% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $45,247–$50,102. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "oi_usd": 2262658605.4948,
+   "oi_chg_7d_pct": 4.9,
+   "drivers": "Short squeeze lifted BTC from a $44.7k low on 22 Dec to a $49,500 peak on Kraken late on 22 Dec, and it held about $47.2k (+5%) on 23 Dec; over $612M was liquidated in 24h, about 69% shorts [CoinReporter, CoinGlass]. The move followed Anthropic's publication of research notes on a proposed Bitcoin post-quantum signature upgrade [CaptainAltcoin]; spot ETFs still lost $216.6M on 21 Dec and $825.8M over five sessions [Farside]; Fear & Greed at 10.",
+   "analysis": "Bitcoin is in a downtrend: price is 15.2% below its 50-day average and the 20-day average is below the 50-day. It moved +8.4% over 7 days and -21.6% over 30 days (RSI 43). Its 30-day correlation with the Nasdaq 100 is 0.50, so tech stocks still matter. Funding is neutral at 0.0100% per 8h; open interest +4.9% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $45,247–$50,102. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "ETH",
@@ -70,11 +70,11 @@
    "beta_btc_30d": 0.76,
    "corr_ndx_30d": 0.61,
    "rel_vs_btc_7d_pct": 3.57,
-   "funding_8h_pct": 0.0043,
-   "oi_usd": 1267299940.4685,
-   "oi_chg_7d_pct": 5.0,
-   "drivers": "Slipped below $1,500 early on 22 Dec, then rose about 2.9% to test $1,580 before meeting resistance [Benzinga, FXStreet].",
-   "analysis": "Ethereum is in a downtrend: price is 9.1% below its 50-day average and the 20-day average is below the 50-day. It moved +12.0% over 7 days and -10.3% over 30 days (RSI 50). It follows BTC closely (30-day correlation 0.88, beta 0.76: about 0.8% per 1% BTC move) and beat BTC by 3.6 points over 7 days. Funding is neutral at 0.0043% per 8h; open interest +5.0% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,433–$1,640. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "funding_8h_pct": 0.0057,
+   "oi_usd": 1264535932.0338,
+   "oi_chg_7d_pct": 4.8,
+   "drivers": "Rebounded about 5% to roughly $1,520 on 23 Dec after a 5% drop to $1,447 on 22 Dec; about $125M of ETH positions liquidated, mostly shorts [CoinReporter]. Spot ETH ETFs took in $26.6M on 21 Dec, a third straight inflow day (about $119M over three sessions) [Farside].",
+   "analysis": "Ethereum is in a downtrend: price is 9.1% below its 50-day average and the 20-day average is below the 50-day. It moved +12.0% over 7 days and -10.3% over 30 days (RSI 50). It follows BTC closely (30-day correlation 0.88, beta 0.76: about 0.8% per 1% BTC move) and beat BTC by 3.6 points over 7 days. Funding is neutral at 0.0057% per 8h; open interest +4.8% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,433–$1,640. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "SOL",
@@ -105,11 +105,11 @@
    "beta_btc_30d": 0.83,
    "corr_ndx_30d": 0.57,
    "rel_vs_btc_7d_pct": 1.64,
-   "funding_8h_pct": 0.01,
-   "oi_usd": 200542611.593,
-   "oi_chg_7d_pct": 10.4,
-   "drivers": "About $57.7 on 22 Dec after a 2% pullback; down over 50% this quarter, with the 4 Dec low of $53.02 as key support [FXStreet].",
-   "analysis": "Solana is in a downtrend: price is 13.4% below its 50-day average and the 20-day average is below the 50-day. It moved +10.1% over 7 days and -14.6% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.86, beta 0.83: about 0.8% per 1% BTC move) and beat BTC by 1.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +10.4% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $55.31–$64.26. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "funding_8h_pct": 0.0078,
+   "oi_usd": 197504711.5258,
+   "oi_chg_7d_pct": 8.8,
+   "drivers": "Up about 3.7% to $59 on 23 Dec after a $56.66 low on 22 Dec, with an overnight high of $62.42 [CryptoTicker]. Spot SOL ETFs had zero flows on 22 Dec and -$6.4M on 21 Dec, and a whale moved 540,000 SOL (about $31M) to exchanges [Farside, Lookonchain].",
+   "analysis": "Solana is in a downtrend: price is 13.4% below its 50-day average and the 20-day average is below the 50-day. It moved +10.1% over 7 days and -14.6% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.86, beta 0.83: about 0.8% per 1% BTC move) and beat BTC by 1.6 points over 7 days. Funding is neutral at 0.0078% per 8h; open interest +8.8% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $55.31–$64.26. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "XRP",
@@ -141,10 +141,10 @@
    "corr_ndx_30d": 0.39,
    "rel_vs_btc_7d_pct": -3.29,
    "funding_8h_pct": 0.01,
-   "oi_usd": 69617599.7374,
-   "oi_chg_7d_pct": 2.4,
-   "drivers": "About $0.75 on 22 Dec after a 3% drop the day before; down roughly 50% this quarter, support at the 4 Dec low of $0.646 [FXStreet].",
-   "analysis": "XRP is in a downtrend: price is 14.9% below its 50-day average and the 20-day average is below the 50-day. It moved +5.1% over 7 days and -16.1% over 30 days (RSI 42). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 3.3 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +2.4% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7190–$0.8115. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "oi_usd": 70966543.3,
+   "oi_chg_7d_pct": 4.3,
+   "drivers": "Recovered about 3.5% to $0.767 on 23 Dec after falling below $0.75 (low $0.737 on Binance) on 22 Dec with the broad crypto squeeze [CoinReporter, crypto.news].",
+   "analysis": "XRP is in a downtrend: price is 14.9% below its 50-day average and the 20-day average is below the 50-day. It moved +5.1% over 7 days and -16.1% over 30 days (RSI 42). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 3.3 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +4.3% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7190–$0.8115. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "BNB",
@@ -175,11 +175,11 @@
    "beta_btc_30d": 0.85,
    "corr_ndx_30d": 0.5,
    "rel_vs_btc_7d_pct": -1.34,
-   "funding_8h_pct": 0.005,
-   "oi_usd": 34779468.4767,
-   "oi_chg_7d_pct": 38.1,
-   "drivers": "No clear catalyst; traded with the broad crypto market ($262.5M liquidations in 24h, mostly longs) [FXStreet].",
-   "analysis": "BNB is in a downtrend: price is 13.1% below its 50-day average and the 20-day average is below the 50-day. It moved +7.1% over 7 days and -17.6% over 30 days (RSI 43). It follows BTC closely (30-day correlation 0.91, beta 0.85: about 0.8% per 1% BTC move) and lagged BTC by 1.3 points over 7 days. Funding is neutral at 0.0050% per 8h; open interest +38.1% in 7 days. In similar past conditions (115 days), it closed higher 7 days later 53% of the time (all days: 49%); typical 7-day range $436.84–$480.47. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "funding_8h_pct": 0.0039,
+   "oi_usd": 35257868.571,
+   "oi_chg_7d_pct": 40.0,
+   "drivers": "Up about 3% to $450 with the broad crypto rebound; Binance plans to cut maximum leverage on 14 altcoin perpetual contracts on 26 Dec [crypto.news].",
+   "analysis": "BNB is in a downtrend: price is 13.1% below its 50-day average and the 20-day average is below the 50-day. It moved +7.1% over 7 days and -17.6% over 30 days (RSI 43). It follows BTC closely (30-day correlation 0.91, beta 0.85: about 0.8% per 1% BTC move) and lagged BTC by 1.3 points over 7 days. Funding is neutral at 0.0039% per 8h; open interest +40.0% in 7 days. In similar past conditions (115 days), it closed higher 7 days later 53% of the time (all days: 49%); typical 7-day range $436.84–$480.47. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "DOGE",
@@ -210,11 +210,11 @@
    "beta_btc_30d": 0.91,
    "corr_ndx_30d": 0.58,
    "rel_vs_btc_7d_pct": 7.59,
-   "funding_8h_pct": 0.0046,
-   "oi_usd": 59907331.6069,
-   "oi_chg_7d_pct": 16.0,
-   "drivers": "No clear catalyst; traded with the broad crypto market amid extreme fear [FXStreet].",
-   "analysis": "Dogecoin is in a downtrend: price is 9.2% below its 50-day average and the 20-day average is below the 50-day. It moved +16.0% over 7 days and -7.4% over 30 days (RSI 51). It follows BTC closely (30-day correlation 0.87, beta 0.91: about 0.9% per 1% BTC move) and beat BTC by 7.6 points over 7 days. Funding is neutral at 0.0046% per 8h; open interest +16.0% in 7 days. In similar past conditions (182 days), it closed higher 7 days later 43% of the time (all days: 42%); typical 7-day range $0.0466–$0.0539. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "funding_8h_pct": 0.01,
+   "oi_usd": 61357928.9085,
+   "oi_chg_7d_pct": 18.8,
+   "drivers": "Traded with the broad crypto rebound; a third-party Dogecoin bridge lost about $4.9M to an exploit that minted fake DOGE [crypto.news, CoinReporter].",
+   "analysis": "Dogecoin is in a downtrend: price is 9.2% below its 50-day average and the 20-day average is below the 50-day. It moved +16.0% over 7 days and -7.4% over 30 days (RSI 51). It follows BTC closely (30-day correlation 0.87, beta 0.91: about 0.9% per 1% BTC move) and beat BTC by 7.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +18.8% in 7 days. In similar past conditions (182 days), it closed higher 7 days later 43% of the time (all days: 42%); typical 7-day range $0.0466–$0.0539. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "ADA",
@@ -245,11 +245,11 @@
    "beta_btc_30d": 0.66,
    "corr_ndx_30d": 0.56,
    "rel_vs_btc_7d_pct": 0.62,
-   "funding_8h_pct": -0.01,
-   "oi_usd": 23550061.608,
-   "oi_chg_7d_pct": 5.7,
-   "drivers": "Slipped below $0.13 on 22 Dec after about 5% losses at the start of the week [FXStreet].",
-   "analysis": "Cardano is in a downtrend: price is 11.9% below its 50-day average and the 20-day average is below the 50-day. It moved +9.0% over 7 days and -9.9% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.80, beta 0.66: about 0.7% per 1% BTC move) and beat BTC by 0.6 points over 7 days. Funding is slightly negative (shorts pay) at -0.0100% per 8h; open interest +5.7% in 7 days. In similar past conditions (195 days), it closed higher 7 days later 32% of the time (all days: 41%); typical 7-day range $0.1173–$0.1409. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "funding_8h_pct": 0.01,
+   "oi_usd": 23659632.478,
+   "oi_chg_7d_pct": 6.1,
+   "drivers": "Up about 2.6% to $0.126 with the broad crypto rebound; EMURGO and Yoroi's exit leaves some ADA staking rewards on hold [crypto.news].",
+   "analysis": "Cardano is in a downtrend: price is 11.9% below its 50-day average and the 20-day average is below the 50-day. It moved +9.0% over 7 days and -9.9% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.80, beta 0.66: about 0.7% per 1% BTC move) and beat BTC by 0.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +6.1% in 7 days. In similar past conditions (195 days), it closed higher 7 days later 32% of the time (all days: 41%); typical 7-day range $0.1173–$0.1409. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "LINK",
@@ -280,11 +280,11 @@
    "beta_btc_30d": 0.64,
    "corr_ndx_30d": 0.65,
    "rel_vs_btc_7d_pct": 5.23,
-   "funding_8h_pct": 0.0037,
-   "oi_usd": 21111433.4475,
-   "oi_chg_7d_pct": 13.5,
-   "drivers": "No clear catalyst; traded with the broad crypto market.",
-   "analysis": "Chainlink is in a downtrend: price is 9.4% below its 50-day average and the 20-day average is below the 50-day. It moved +13.7% over 7 days and -10.7% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.79, beta 0.64: about 0.6% per 1% BTC move) and beat BTC by 5.2 points over 7 days. Funding is neutral at 0.0037% per 8h; open interest +13.5% in 7 days. In similar past conditions (177 days), it closed higher 7 days later 41% of the time (all days: 44%); typical 7-day range $7.24–$8.50. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "funding_8h_pct": 0.01,
+   "oi_usd": 21386639.2988,
+   "oi_chg_7d_pct": 15.0,
+   "drivers": "Up about 2.3% to $7.66 with the broad crypto rebound [crypto.news]; no clear catalyst of its own.",
+   "analysis": "Chainlink is in a downtrend: price is 9.4% below its 50-day average and the 20-day average is below the 50-day. It moved +13.7% over 7 days and -10.7% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.79, beta 0.64: about 0.6% per 1% BTC move) and beat BTC by 5.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +15.0% in 7 days. In similar past conditions (177 days), it closed higher 7 days later 41% of the time (all days: 44%); typical 7-day range $7.24–$8.50. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "AVAX",
@@ -315,11 +315,11 @@
    "beta_btc_30d": 0.6,
    "corr_ndx_30d": 0.65,
    "rel_vs_btc_7d_pct": -2.63,
-   "funding_8h_pct": -0.0046,
-   "oi_usd": 8663716.9351,
-   "oi_chg_7d_pct": 3.5,
+   "funding_8h_pct": 0.0085,
+   "oi_usd": 8588537.0587,
+   "oi_chg_7d_pct": 2.6,
    "drivers": "No clear catalyst; traded with the broad crypto market.",
-   "analysis": "Avalanche is in a downtrend: price is 12.5% below its 50-day average and the 20-day average is below the 50-day. It moved +5.8% over 7 days and -13.0% over 30 days (RSI 43). It follows BTC closely (30-day correlation 0.79, beta 0.60: about 0.6% per 1% BTC move) and lagged BTC by 2.6 points over 7 days. Funding is slightly negative (shorts pay) at -0.0046% per 8h; open interest +3.5% in 7 days. In similar past conditions (202 days), it closed higher 7 days later 42% of the time (all days: 44%); typical 7-day range $5.31–$6.14. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "analysis": "Avalanche is in a downtrend: price is 12.5% below its 50-day average and the 20-day average is below the 50-day. It moved +5.8% over 7 days and -13.0% over 30 days (RSI 43). It follows BTC closely (30-day correlation 0.79, beta 0.60: about 0.6% per 1% BTC move) and lagged BTC by 2.6 points over 7 days. Funding is neutral at 0.0085% per 8h; open interest +2.6% in 7 days. In similar past conditions (202 days), it closed higher 7 days later 42% of the time (all days: 44%); typical 7-day range $5.31–$6.14. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "GOLD",
@@ -353,8 +353,8 @@
    "funding_8h_pct": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Spot gold fell for a third session to about $3,595 (-0.6%) on 22 Dec as an 85% priced chance of a January Fed hike, 10-year yields near 5% and a dollar near a 21-month high weighed ahead of PCE [Eurasia Business News, FXBrokerTrust].",
-   "analysis": "Gold (PAXG) is in a downtrend: price is 4.4% below its 50-day average and the 20-day average is below the 50-day. It moved -2.4% over 7 days and +0.4% over 30 days (RSI 40). It barely moves with BTC (30-day correlation 0.07), so it diversifies a crypto book. In similar past conditions (237 days), it closed higher 7 days later 55% of the time (all days: 57%); typical 7-day range $3,461.0–$3,709.8. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "drivers": "Gold held near $3,585-3,600 on 23 Dec after three straight losses, close to its 15-month low and down nearly 17% this year, as 83% odds of a January Fed hike, a 10-year yield above 5% and a dollar near a 20-month high weighed [Trading Economics]. The slightly hot PCE (3.8% y/y) lifted the dollar further [Global View].",
+   "analysis": "Gold (PAXG) is in a downtrend: price is 4.4% below its 50-day average and the 20-day average is below the 50-day. It moved -2.4% over 7 days and +0.4% over 30 days (RSI 40). It barely moves with BTC (30-day correlation 0.07), so it diversifies a crypto book. In similar past conditions (237 days), it closed higher 7 days later 55% of the time (all days: 57%); typical 7-day range $3,461.0–$3,709.8. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "SPX",
@@ -388,8 +388,8 @@
    "funding_8h_pct": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "S&P 500 fell 0.42% to 7,318.07 on 22 Dec as chip stocks slid; Conference Board consumer confidence dropped 10.2 points to 92.2 [CEO Economy, StockTitan].",
-   "analysis": "S&P 500 is in a downtrend: price is 0.2% below its 50-day average and the 20-day average is below the 50-day. It moved +5.2% over 5 trading days and +2.4% over 30 days (RSI 54). Its 30-day correlation with BTC is 0.50. In similar past conditions (99 days), it closed higher 5 trading days later 48% of the time (all days: 57%); typical 5-session range 7,219.8–7,492.4. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "drivers": "S&P 500 fell 0.42% to 7,318.07 on 22 Dec, ending a four-day rally as chip stocks slid; Conference Board consumer confidence fell to 92.2 [Gotrade/CNBC, StockTitan]. Futures were flat after November PCE came in at 3.8% y/y (vs 3.7%) with core 3.4%, while durable goods fell 1.6% and jobless claims were 181k vs 190k expected [Fox Business, Global View, Investing.com].",
+   "analysis": "S&P 500 is in a downtrend: price is 0.2% below its 50-day average and the 20-day average is below the 50-day. It moved +5.2% over 5 trading days and +2.4% over 30 days (RSI 54). Its 30-day correlation with BTC is 0.50. In similar past conditions (99 days), it closed higher 5 trading days later 48% of the time (all days: 57%); typical 5-session range 7,219.8–7,492.4. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   },
   {
    "asset": "NDX",
@@ -423,8 +423,8 @@
    "funding_8h_pct": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Nasdaq Composite fell 1.08% and QQQ 1.30% on 22 Dec after the House passed a 331-0 bill restricting AI chip exports to China and S&P Global cut Nvidia's credit rating to AA- (Nvidia -4.6%, SOX -4.6%) [Eurasia Business News, StockTitan].",
-   "analysis": "Nasdaq 100 is mixed: price is +1.0% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +7.5% over 5 trading days and +5.2% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.50. In similar past conditions (572 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,189.9–28,860.2. Biggest event: US November PCE inflation and final Q3 GDP (plus durable goods, personal income/spending) today, 23 Dec, at 14:30 CET; US markets close early at 19:00 CET on 24 Dec and are shut 25 Dec."
+   "drivers": "Nasdaq Composite fell 1.08% to 24,745.98 on 22 Dec as Nvidia dropped 4.6% after S&P Global cut its rating to AA- and AMD fell 5.8% after the House passed the AI chip export package [Gotrade/CNBC]. Nasdaq 100 futures were about 0.2% lower after the PCE data, with the 10-year yield near 5.02% [Investing.com].",
+   "analysis": "Nasdaq 100 is mixed: price is +1.0% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +7.5% over 5 trading days and +5.2% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.50. In similar past conditions (572 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,189.9–28,860.2. Biggest event: US stock markets close early on 24 Dec at 19:00 CET and are shut on 25 Dec (next full session Monday 28 Dec); about $10B of BTC/ETH options expire on Friday 25 Dec [CoinReporter]."
   }
  ],
  "prices": [
@@ -11235,11 +11235,11 @@
   {
    "factor": "US10Y",
    "label": "US 10-year Treasury yield",
-   "as_of": "2026-12-21",
-   "level": 5.01,
+   "as_of": "2026-12-23",
+   "level": 5.024,
    "unit": "%",
-   "chg_1d": 3,
-   "chg_5d": 15,
+   "chg_1d": 1,
+   "chg_5d": 18,
    "chg_unit": "bp",
    "corr_btc_30d": 0.12,
    "effect": "Yields rose over 5 sessions: tighter money is usually a headwind for crypto, gold and growth stocks."
@@ -11248,10 +11248,10 @@
    "factor": "DXY",
    "label": "US dollar index",
    "as_of": "2026-12-23",
-   "level": 106.34,
+   "level": 106.37,
    "unit": "idx",
-   "chg_1d": 0.17,
-   "chg_5d": 0.59,
+   "chg_1d": 0.2,
+   "chg_5d": 0.61,
    "chg_unit": "%",
    "corr_btc_30d": -0.11,
    "effect": "The dollar firmed over 5 sessions: a stronger dollar usually weighs on crypto and gold."
@@ -11259,11 +11259,11 @@
   {
    "factor": "VIX",
    "label": "VIX (stock volatility)",
-   "as_of": "2026-12-21",
-   "level": 17.0,
+   "as_of": "2026-12-23",
+   "level": 17.27,
    "unit": "idx",
-   "chg_1d": -2.24,
-   "chg_5d": -30.92,
+   "chg_1d": 1.59,
+   "chg_5d": -32.01,
    "chg_unit": "%",
    "corr_btc_30d": -0.57,
    "effect": "Fear eased over 5 sessions: calmer stocks usually let crypto breathe."
@@ -11284,10 +11284,10 @@
    "factor": "WTI",
    "label": "WTI crude oil",
    "as_of": "2026-12-23",
-   "level": 83.75,
+   "level": 82.03,
    "unit": "idx",
-   "chg_1d": -0.7,
-   "chg_5d": 6.91,
+   "chg_1d": -2.74,
+   "chg_5d": 4.71,
    "chg_unit": "%",
    "corr_btc_30d": 0.2,
    "effect": "Oil rose over 5 sessions: higher energy prices feed inflation worries and yields."
@@ -11296,10 +11296,10 @@
    "factor": "GOLDF",
    "label": "Gold futures",
    "as_of": "2026-12-23",
-   "level": 3606.7,
+   "level": 3596.9,
    "unit": "idx",
-   "chg_1d": -0.02,
-   "chg_5d": -0.88,
+   "chg_1d": -0.29,
+   "chg_5d": -1.15,
    "chg_unit": "%",
    "corr_btc_30d": 0.12,
    "effect": "Gold fell over 5 sessions: less haven demand or a firmer dollar."
@@ -11310,8 +11310,8 @@
    "as_of": "2026-12-23",
    "level": 238.5,
    "unit": "$bn",
-   "chg_1d": -0.25,
-   "chg_5d": -0.89,
+   "chg_1d": -0.29,
+   "chg_5d": -0.93,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -11320,10 +11320,10 @@
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
    "as_of": "2026-12-23",
-   "level": 2.22,
+   "level": 2.26,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": 3.1,
+   "chg_5d": 4.9,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
    "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
