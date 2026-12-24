@@ -1,22 +1,22 @@
 [
  {
   "rank": 1,
-  "text": "High-impact US data at 14:30 CET (one alert set for 13:30): November core PCE (fcst 0.2% m/m, prev 0.3%), Q3 GDP third estimate (fcst 4.3%) and durable goods (fcst −0.5%), plus Canada GDP; new home sales 16:00. With the 10-year yield above 5% and Fed-hike bets, a hot core PCE is the biggest risk for crypto and gold; a soft one could extend Tuesday's squeeze."
+  "text": "No High-impact release today (US jobless claims came out Wednesday: 181K). Holiday-thin trading: Germany/Switzerland shut, UK closes 13:30, US stocks 19:00 CET, all closed Friday. Biggest risk: a squeeze in thin liquidity (Tuesday BTC +6%) and the record ~$10B Deribit BTC options expiry Fri 09:00 CET (puts clustered at $40–45k)."
  },
  {
   "rank": 2,
-  "text": "Open positions: Tuesday's BTC pivot-fade short filled at 47,334 at 22:00 CET in the evening squeeze (now about +0.09R, SL 49,614, TP1 44,186; closes at market Thu 24 Dec 06:46). The Watch-only BNB short also filled at 459.2 (+0.48R). DOGE and LINK orders were cancelled (TP1 first). Pattern E: 0 of 5 slots used. Open risk 0.5% of the 2% cap (BNB is Watch only)."
+  "text": "Thursday shorts are live: all 9 core coins below their 50-day EMA, sold at the 06:00 open (BTC 47,199), 0.11% risk each, 1% in total; they close Fri 25 Dec 06:00. US futures overnight n/a (Yahoo had no 06:00 CET S&P futures candle yet) — L14 observation only, trades are unchanged."
  },
  {
   "rank": 3,
-  "text": "Tomorrow is a Thursday-short day: all 9 core coins closed below their 50-day EMA, so 9 planned shorts at Thu 06:00 CET, risk 1% ÷ 9 ≈ 0.11% each (1% total). With the BTC pivot short still open until 06:46, total risk would be 1.5% of the 2% cap. Jobless claims Thu 14:30, US early close 19:00 CET."
+  "text": "Open positions: Tuesday's BTC pivot short (+0.04R) and Watch-only BNB short (+0.26R) closed at the 06:00 time limit. Now open: the 9 Thursday shorts only; 0 of 5 Pattern E slots used; total open risk 1.0% of the 2% cap."
  },
  {
   "rank": 4,
-  "text": "No setup for today: no pivot-fade level within 1 ATR (the 3rd level above price is 1.4–4.3 ATR away after Tuesday's wide range), no 5-day streak. Pattern E inactive: BTC closed 48,034, below its 50-day EMA (~56,630). Gold E inactive: PAXG closed 3,592.7, below its 20-day high (3,828.6) and 50-day EMA (~3,759)."
+  "text": "Pattern E inactive: BTC closed 23 Dec at 47,068, below its 50-day EMA 56,255. Gold E inactive: PAXG 3,596.5 below its 20-day high 3,828.6 and 50-day EMA ~3,752."
  },
  {
   "rank": 5,
-  "text": "Market backdrop: chip stocks slumped (SOX −4.6%, Nasdaq 100 −1.33%) after Congress passed chip export curbs and S&P cut Nvidia to AA−, while energy led (+1.5%) as oil jumped ~3.7% on Gulf tanker attacks. Holiday-thin liquidity (US early close Thu, closed Fri) can exaggerate moves."
+  "text": "8 pivot-fade buys at S2 (BTC 45,102 … ADA 0.1204) are Watch only under L7; a fill would net against the Thursday short on the same coin."
  }
 ]

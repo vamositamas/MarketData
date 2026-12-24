@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-23",
-  "generated_at": "2026-12-23T06:46:47+01:00",
-  "summary": "Wednesday: No backtested setup today; nothing to trade (no pivot level within 1 ATR after Tuesday's wide range, no streak; Pattern E and gold E inactive). 9 Thursday shorts planned for Thu 24 Dec 06:00 (all core coins below their 50-day EMA), 0.11% risk each. Tuesday's BTC pivot short filled at 47,334 in the evening squeeze (+0.09R open); Watch-only BNB filled too; DOGE and LINK cancelled. Open risk 0.5% of the 2% cap. BTC $47,022 (+4.6% 24h), ETH $1,519 (+3.6%). US Tue 22 Dec: S&P 500 −0.42%, Nasdaq 100 −1.33% (chip export curbs). High-impact: US core PCE, Q3 GDP, durable goods 14:30. Crypto data CoinGecko 06:40 CET.",
-  "prev_session": "2026-12-22",
-  "btc_price": 47022,
-  "btc_change_pct": 4.57,
-  "eth_price": 1519.23,
-  "eth_change_pct": 3.61,
-  "spx_change_pct": -0.42,
-  "ndx_change_pct": -1.33,
-  "today_orders": 0,
-  "today_tradable": 0,
-  "today_watch_only": 0,
-  "planned_orders": 9
+  "report_date": "2026-12-24",
+  "generated_at": "2026-12-24T06:47:57+01:00",
+  "summary": "Thursday: 9 Thursday shorts (Pattern B) sold at the 06:00 open, all core coins below their 50-day EMA, 0.11% risk each (1% total); top pick BTC 47,199 (SL 50,120, TP1 44,278), runner-up ETH. 8 pivot-fade buys Watch only (L7); no streak; Pattern E and gold E inactive. Tuesday's BTC pivot short closed +0.04R and Watch-only BNB +0.26R. Open risk 1.0% of the 2% cap. BTC $47,342 (+0.7% 24h), ETH $1,537 (+1.2%). US Wed 23 Dec: S&P 500 +0.82%, Nasdaq 100 +1.22% (US–China truce extended; Nvidia +4.4%). No High-impact release today; holiday early closes; ~$10B BTC options expiry Fri 09:00 CET. Crypto data CoinGecko 06:41 CET.",
+  "prev_session": "2026-12-23",
+  "btc_price": 47342,
+  "btc_change_pct": 0.73,
+  "eth_price": 1536.59,
+  "eth_change_pct": 1.19,
+  "spx_change_pct": 0.82,
+  "ndx_change_pct": 1.22,
+  "today_orders": 17,
+  "today_tradable": 9,
+  "today_watch_only": 8,
+  "planned_orders": 0
  }
 ]
