@@ -1,8 +1,8 @@
 {
  "meta": {
   "report_date": "2026-12-24",
-  "generated_at": "2026-12-24T07:08:41+01:00",
-  "summary": "Of the 11 markets, 7 in a downtrend, 1 in an uptrend, 3 mixed. Altcoins move with BTC (30-day correlations -0.29–0.92) and with the Nasdaq 100 (-0.01–0.63); gold's correlation with BTC is 0.07. Liquidity is thin over the holidays: US spot BTC ETFs have lost about $2B net in December, including -$216.6M on 21 Dec and -$77.3M on 22 Dec [Farside, investingLive]. The Fed hiked to 4.00-4.25% on 9 Dec and markets price about 83% odds of another hike in January; the 10-year yield is near 5.0% and the dollar index rose to 106.35 after a slightly hot November PCE (3.8% y/y) [Cointelegraph/CME FedWatch, Rio Times]. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec.",
+  "generated_at": "2026-12-24T14:51:01+01:00",
+  "summary": "Of the 12 markets, 8 in a downtrend, 1 in an uptrend, 3 mixed. Altcoins move with BTC (30-day correlations -0.29–0.92) and with the Nasdaq 100 (-0.01–0.63); gold's correlation with BTC is 0.07. No US data was released at 14:30 CET today: weekly jobless claims came out a day early on 23 Dec at 181,000 vs about 190,000 expected, alongside November PCE at 3.8% y/y (3.7% expected) and Q3 GDP at 4.3% [investingLive, Goodreturns]. Liquidity is thin over the holidays: US spot BTC ETFs took in about $19.8M on 23 Dec after about $2B of December outflows [Pomegra]; the Fed hiked to 4.00-4.25% on 9 Dec, markets price about 85% odds of another hike in January, the 10-year yield is near 5.02% and the dollar index near 106.3 [CME FedWatch via BBN Times, Goodreturns, Au79 Macro]. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec).",
   "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes.",
   "core": [
    "BTC",
@@ -18,17 +18,22 @@
    {
     "asset": "STRK",
     "name": "Starknet",
-    "why": "Biggest 7-day gain in the top 100 (about +47%) with volume near 27% of market cap; StarkWare is building a quantum-resistant layer-1, but no single new catalyst was confirmed, so this pick rests mainly on the move [CoinGecko, CoinCentral]."
+    "why": "Biggest 7-day gain in the top 100 (about +46%) and the highest volume relative to market cap (about 33%); no single new catalyst was confirmed, so the pick rests mainly on the move [CoinGecko, CoinCentral]."
    },
    {
     "asset": "WLD",
     "name": "Worldcoin",
-    "why": "Up about 33% in 7 days with volume near 15% of market cap and surging derivatives activity; sources name no confirmed catalyst, so the pick rests on the move [CoinGecko, crypto.news, Coin-Turk]."
+    "why": "Up about 31% in 7 days with volume near 17% of market cap and heavy derivatives activity; no confirmed catalyst, so the pick rests on the move [CoinGecko, crypto.news, Coin-Turk]."
    },
    {
     "asset": "ENA",
     "name": "Ethena",
-    "why": "Up about 19% in 7 days as USDe supply topped $5B again and Binance Wallet added direct USDe minting; a token unlock follows on 5 Jan 2027 [ETHNews, TronWeekly, CoinGecko]."
+    "why": "Up about 18% in 7 days with volume near 21% of market cap as USDe supply topped $5B again and Binance Wallet added direct USDe minting; a token unlock follows on 5 Jan 2027 [CoinGecko, ETHNews, TronWeekly]."
+   },
+   {
+    "asset": "PUMP",
+    "name": "Pump.fun",
+    "why": "Biggest 24h gain in the top 100 (about +16%) with volume near 15% of market cap; no announcement was found, so the pick rests on the move [CoinGecko, NewsBTC]."
    }
   ]
  },
@@ -62,13 +67,13 @@
    "beta_btc_30d": 1.0,
    "corr_ndx_30d": 0.44,
    "rel_vs_btc_7d_pct": null,
-   "funding_8h_pct": 0.0053,
+   "funding_8h_pct": 0.0097,
    "dynamic": false,
    "why": null,
-   "oi_usd": 2277054948.6039,
-   "oi_chg_7d_pct": 4.8,
-   "drivers": "Hit about $49,600 late on 22 Dec in a short squeeze (more than $600M liquidated, mostly shorts) and closed 22 Dec at $48,034 (+6.6%), then slipped about 2.5% to roughly $47,000 on 23 Dec [BBN Times]. US spot BTC ETFs lost $216.6M on 21 Dec and $77.3M on 22 Dec, about $2B net out in December [Farside, investingLive]; about $9B of BTC options expire on Deribit at 09:00 CET on 25 Dec [BBN Times].",
-   "analysis": "Bitcoin is in a downtrend: price is 16.3% below its 50-day average and the 20-day average is below the 50-day. It moved +6.9% over 7 days and -23.2% over 30 days (RSI 41). Its 30-day correlation with the Nasdaq 100 is 0.44, so tech stocks still matter. Funding is neutral at 0.0053% per 8h; open interest +4.8% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $44,337–$49,109. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "oi_usd": 2406167317.5968,
+   "oi_chg_7d_pct": 10.7,
+   "drivers": "Traded near $47,000 on 24 Dec after the 22 Dec squeeze toward $49,600 faded; US spot BTC ETFs took in about $19.8M on 23 Dec after outflows of about $216.7M and $77.4M on the two prior sessions, with about $2B out in December [Pomegra, Farside]. About $9-10B of Deribit BTC options settle at 09:00 CET on 25 Dec, with large puts at $40,000-45,000 [Bloomberg via TipRanks, Pomegra].",
+   "analysis": "Bitcoin is in a downtrend: price is 16.3% below its 50-day average and the 20-day average is below the 50-day. It moved +6.9% over 7 days and -23.2% over 30 days (RSI 41). Its 30-day correlation with the Nasdaq 100 is 0.44, so tech stocks still matter. Funding is neutral at 0.0097% per 8h; open interest +10.7% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $44,337–$49,109. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "ETH",
@@ -99,13 +104,13 @@
    "beta_btc_30d": 0.77,
    "corr_ndx_30d": 0.63,
    "rel_vs_btc_7d_pct": 5.31,
-   "funding_8h_pct": 0.0088,
+   "funding_8h_pct": 0.0058,
    "dynamic": false,
    "why": null,
-   "oi_usd": 1285130115.6176,
-   "oi_chg_7d_pct": -5.2,
-   "drivers": "Held around $1,500-1,520 on 23 Dec (-1.9% in 24h) after the 22 Dec squeeze [BBN Times]. Spot ETH ETFs took in about $26.6M on 21 Dec but saw about -$12M on 22 Dec [Farside, SoSoValue via Au79].",
-   "analysis": "Ethereum is in a downtrend: price is 9.9% below its 50-day average and the 20-day average is below the 50-day. It moved +12.2% over 7 days and -10.8% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.88, beta 0.77: about 0.8% per 1% BTC move) and beat BTC by 5.3 points over 7 days. Funding is neutral at 0.0088% per 8h; open interest -5.2% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,414–$1,621. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "oi_usd": 1388625987.2526,
+   "oi_chg_7d_pct": 2.4,
+   "drivers": "Around $1,490-1,520 on 23-24 Dec, drifting with BTC after the 22 Dec squeeze [Au79 Macro]. Spot ETH ETFs saw about -$12M on 22 Dec [SoSoValue via Au79]. No clear catalyst of its own.",
+   "analysis": "Ethereum is in a downtrend: price is 9.9% below its 50-day average and the 20-day average is below the 50-day. It moved +12.2% over 7 days and -10.8% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.88, beta 0.77: about 0.8% per 1% BTC move) and beat BTC by 5.3 points over 7 days. Funding is neutral at 0.0058% per 8h; open interest +2.4% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,414–$1,621. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "SOL",
@@ -136,13 +141,13 @@
    "beta_btc_30d": 0.83,
    "corr_ndx_30d": 0.57,
    "rel_vs_btc_7d_pct": 2.4,
-   "funding_8h_pct": 0.009,
+   "funding_8h_pct": 0.0029,
    "dynamic": false,
    "why": null,
-   "oi_usd": 196830189.2156,
-   "oi_chg_7d_pct": 7.8,
-   "drivers": "Traded about $58-60 on 23 Dec (-2.9% in 24h), still below its 20-, 50- and 200-day EMAs ($60.44, $69.76, $83.52) [BBN Times, Cryptonomist].",
-   "analysis": "Solana is in a downtrend: price is 14.6% below its 50-day average and the 20-day average is below the 50-day. It moved +9.3% over 7 days and -17.8% over 30 days (RSI 43). It follows BTC closely (30-day correlation 0.87, beta 0.83: about 0.8% per 1% BTC move) and beat BTC by 2.4 points over 7 days. Funding is neutral at 0.0090% per 8h; open interest +7.8% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $54.24–$63.11. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "oi_usd": 201646289.3393,
+   "oi_chg_7d_pct": 10.4,
+   "drivers": "About $58 on 23-24 Dec, still below its 20-, 50- and 200-day averages and moving with the broader market [Au79 Macro, Cryptonomist]. No clear catalyst of its own.",
+   "analysis": "Solana is in a downtrend: price is 14.6% below its 50-day average and the 20-day average is below the 50-day. It moved +9.3% over 7 days and -17.8% over 30 days (RSI 43). It follows BTC closely (30-day correlation 0.87, beta 0.83: about 0.8% per 1% BTC move) and beat BTC by 2.4 points over 7 days. Funding is neutral at 0.0029% per 8h; open interest +10.4% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $54.24–$63.11. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "XRP",
@@ -176,10 +181,10 @@
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 74180775.0694,
-   "oi_chg_7d_pct": 3.2,
-   "drivers": "Eased about 1% to roughly $0.77 on 23 Dec, moving with the broader market after the 22 Dec squeeze [BBN Times]. No clear catalyst of its own.",
-   "analysis": "XRP is in a downtrend: price is 14.9% below its 50-day average and the 20-day average is below the 50-day. It moved +5.7% over 7 days and -17.6% over 30 days (RSI 41). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 1.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +3.2% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7151–$0.8076. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "oi_usd": 78359826.987,
+   "oi_chg_7d_pct": 9.0,
+   "drivers": "Around $0.76 on 23-24 Dec, in a $0.76-0.78 range, moving with the broader market [Au79 Macro]. No clear catalyst of its own.",
+   "analysis": "XRP is in a downtrend: price is 14.9% below its 50-day average and the 20-day average is below the 50-day. It moved +5.7% over 7 days and -17.6% over 30 days (RSI 41). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 1.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +9.0% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7151–$0.8076. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "ZEC",
@@ -213,10 +218,10 @@
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 143199359.7822,
-   "oi_chg_7d_pct": 29.8,
-   "drivers": "Swung between $589 and $835 on 23 Dec and was about $726 (+16.7% in 24h) by midday, after Anthropic's 22 Dec GitHub research notes on post-quantum cryptography included a Zcash note; open interest reached $2.11B and $46.8M was liquidated, 65% shorts [CryptoTimes].",
-   "analysis": "Zcash is in a downtrend: price is 14.2% below its 50-day average and the 20-day average is below the 50-day. It moved +9.3% over 7 days and -8.2% over 30 days (RSI 47). It follows BTC closely (30-day correlation 0.17, beta 0.32: about 0.3% per 1% BTC move) and beat BTC by 2.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +29.8% in 7 days. In similar past conditions (134 days), it closed higher 7 days later 47% of the time (all days: 52%); typical 7-day range $611.21–$836.57. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "oi_usd": 154539886.6871,
+   "oi_chg_7d_pct": 40.1,
+   "drivers": "Up about 6% in 24h and 14% in 7 days [CoinGecko] after the 22-23 Dec swing between $589 and $835 driven by Anthropic's post-quantum cryptography notes that included Zcash; open interest reached $2.11B on 23 Dec [CryptoTimes]. No new catalyst found today.",
+   "analysis": "Zcash is in a downtrend: price is 14.2% below its 50-day average and the 20-day average is below the 50-day. It moved +9.3% over 7 days and -8.2% over 30 days (RSI 47). It follows BTC closely (30-day correlation 0.17, beta 0.32: about 0.3% per 1% BTC move) and beat BTC by 2.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +40.1% in 7 days. In similar past conditions (134 days), it closed higher 7 days later 47% of the time (all days: 52%); typical 7-day range $611.21–$836.57. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "GOLD",
@@ -252,8 +257,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Spot gold slipped 0.19% to about $3,600 on 23 Dec, a third straight loss and about 33% below its 28 Jan peak, as the 10-year yield held near 5.02%, the dollar index rose to 106.35 and PCE inflation came in at 3.8% y/y vs 3.7% expected [Rio Times].",
-   "analysis": "Gold (PAXG) is in a downtrend: price is 4.2% below its 50-day average and the 20-day average is below the 50-day. It moved -1.4% over 7 days and -0.8% over 30 days (RSI 41). It barely moves with BTC (30-day correlation 0.07), so it diversifies a crypto book. In similar past conditions (238 days), it closed higher 7 days later 55% of the time (all days: 57%); typical 7-day range $3,464.6–$3,713.3. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "drivers": "Gold hovered near $3,600 (PAXG about $3,586 on 23 Dec) after three straight losses, pressured by a 10-year yield near 5.02%, a dollar index near 106.3 and bets on another Fed hike after November PCE came in at 3.8% y/y [Au79 Macro, Goodreturns].",
+   "analysis": "Gold (PAXG) is in a downtrend: price is 4.2% below its 50-day average and the 20-day average is below the 50-day. It moved -1.4% over 7 days and -0.8% over 30 days (RSI 41). It barely moves with BTC (30-day correlation 0.07), so it diversifies a crypto book. In similar past conditions (238 days), it closed higher 7 days later 55% of the time (all days: 57%); typical 7-day range $3,464.6–$3,713.3. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "SPX",
@@ -289,8 +294,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "S&P 500 rose 0.82% to about 7,378 on 23 Dec as Nvidia jumped 4.4% on reports of a $250B SpaceX chip order and export-ban worries eased; the US-China trade truce was extended six months to 10 Jul 2027 late in the session [Motley Fool, Babypips].",
-   "analysis": "S&P 500 is mixed: price is +0.2% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +5.8% over 5 trading days and +1.9% over 30 days (RSI 55). Its 30-day correlation with BTC is 0.46. In similar past conditions (584 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,248.5–7,525.9. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "drivers": "S&P 500 futures were up about 0.1% near 7,450 before a shortened session (NYSE closes 19:00 CET today, shut 25 Dec) after the index rose 0.82% to 7,378.44 on 23 Dec on the US-China trade truce extension and an Nvidia-led chip rally [Goodreturns].",
+   "analysis": "S&P 500 is mixed: price is +0.2% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +5.8% over 5 trading days and +1.9% over 30 days (RSI 55). Its 30-day correlation with BTC is 0.46. In similar past conditions (584 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,248.5–7,525.9. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "NDX",
@@ -326,8 +331,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Nasdaq Composite gained 1.14% to 25,029 on 23 Dec as chip stocks rebounded from the 21-22 Dec selloff, led by Nvidia (+4.4%) [Motley Fool]; oil fell 3.7% after Trump said there was no immediate plan for military action against Iran [Babypips].",
-   "analysis": "Nasdaq 100 is mixed: price is +0.8% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +6.1% over 5 trading days and +4.2% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.44. In similar past conditions (570 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,157.9–28,841.4. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "drivers": "Nasdaq 100 futures were flat to slightly higher near 28,157 ahead of the early close, after the Nasdaq Composite gained 1.14% to 25,028.96 on 23 Dec as chip stocks rebounded led by Nvidia [Goodreturns]; oil eased to about $81-82 WTI as Washington signalled no immediate military action against Iran [Goodreturns].",
+   "analysis": "Nasdaq 100 is mixed: price is +0.8% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +6.1% over 5 trading days and +4.2% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.44. In similar past conditions (570 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,157.9–28,841.4. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "STRK",
@@ -358,13 +363,13 @@
    "beta_btc_30d": -1.0,
    "corr_ndx_30d": -0.01,
    "rel_vs_btc_7d_pct": 34.39,
-   "funding_8h_pct": 0.005,
+   "funding_8h_pct": -0.0062,
    "dynamic": true,
-   "why": "Biggest 7-day gain in the top 100 (about +47%) with volume near 27% of market cap; StarkWare is building a quantum-resistant layer-1, but no single new catalyst was confirmed, so this pick rests mainly on the move [CoinGecko, CoinCentral].",
-   "oi_usd": 15052696.8294,
-   "oi_chg_7d_pct": 11.3,
-   "drivers": "Up about 47% in 7 days with trading volume near 27% of its market cap, the highest in the top 100 [CoinGecko]; no single new catalyst beyond StarkWare's quantum-resistant layer-1 plans and an 18 Dec staking proposal, and up to 127M STRK unlock monthly, next on 15 Jan [CoinCentral].",
-   "analysis": "Starknet is in an uptrend: price is 29.1% above its 50-day average and the 20-day average is above the 50-day. It moved +41.3% over 7 days and +73.3% over 30 days (RSI 61). It follows BTC closely (30-day correlation -0.29, beta -1.00: about -1.0% per 1% BTC move) and beat BTC by 34.4 points over 7 days. Funding is neutral at 0.0050% per 8h; open interest +11.3% in 7 days. In similar past conditions (169 days), it closed higher 7 days later 38% of the time (all days: 39%); typical 7-day range $0.0478–$0.0610. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "why": "Biggest 7-day gain in the top 100 (about +46%) and the highest volume relative to market cap (about 33%); no single new catalyst was confirmed, so the pick rests mainly on the move [CoinGecko, CoinCentral].",
+   "oi_usd": 16925398.9652,
+   "oi_chg_7d_pct": 25.1,
+   "drivers": "Up about 46% in 7 days and 13% in 24h with trading volume near 33% of its market cap, the highest in the top 100 [CoinGecko]; no single new catalyst beyond StarkWare's quantum-resistant layer-1 plans and an 18 Dec staking proposal; the next monthly unlock of up to 127M STRK is on 15 Jan [CoinCentral].",
+   "analysis": "Starknet is in an uptrend: price is 29.1% above its 50-day average and the 20-day average is above the 50-day. It moved +41.3% over 7 days and +73.3% over 30 days (RSI 61). It follows BTC closely (30-day correlation -0.29, beta -1.00: about -1.0% per 1% BTC move) and beat BTC by 34.4 points over 7 days. Funding is slightly negative (shorts pay) at -0.0062% per 8h; open interest +25.1% in 7 days. In similar past conditions (169 days), it closed higher 7 days later 38% of the time (all days: 39%); typical 7-day range $0.0478–$0.0610. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "WLD",
@@ -395,13 +400,13 @@
    "beta_btc_30d": 0.92,
    "corr_ndx_30d": 0.63,
    "rel_vs_btc_7d_pct": 27.57,
-   "funding_8h_pct": -0.0117,
+   "funding_8h_pct": 0.0017,
    "dynamic": true,
-   "why": "Up about 33% in 7 days with volume near 15% of market cap and surging derivatives activity; sources name no confirmed catalyst, so the pick rests on the move [CoinGecko, crypto.news, Coin-Turk].",
-   "oi_usd": 21019068.7121,
-   "oi_chg_7d_pct": 25.5,
-   "drivers": "Up about 33% in 7 days to around $0.25 with futures volume about 7-8 times spot and open interest near $280-294M on 22 Dec; no confirmed catalyst [crypto.news, Coin-Turk, CoinGecko].",
-   "analysis": "Worldcoin is in a downtrend: price is 2.6% below its 50-day average and the 20-day average is below the 50-day. It moved +34.5% over 7 days and +8.0% over 30 days (RSI 58). It follows BTC closely (30-day correlation 0.70, beta 0.92: about 0.9% per 1% BTC move) and beat BTC by 27.6 points over 7 days. Funding is slightly negative (shorts pay) at -0.0117% per 8h; open interest +25.5% in 7 days. In similar past conditions (190 days), it closed higher 7 days later 37% of the time (all days: 39%); typical 7-day range $0.2212–$0.2957. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "why": "Up about 31% in 7 days with volume near 17% of market cap and heavy derivatives activity; no confirmed catalyst, so the pick rests on the move [CoinGecko, crypto.news, Coin-Turk].",
+   "oi_usd": 21856963.2124,
+   "oi_chg_7d_pct": 30.5,
+   "drivers": "Up about 31% in 7 days and 9% in 24h with volume near 17% of market cap and futures volume far above spot [CoinGecko, crypto.news, Coin-Turk]. No confirmed catalyst; the pick rests on the move.",
+   "analysis": "Worldcoin is in a downtrend: price is 2.6% below its 50-day average and the 20-day average is below the 50-day. It moved +34.5% over 7 days and +8.0% over 30 days (RSI 58). It follows BTC closely (30-day correlation 0.70, beta 0.92: about 0.9% per 1% BTC move) and beat BTC by 27.6 points over 7 days. Funding is neutral at 0.0017% per 8h; open interest +30.5% in 7 days. In similar past conditions (190 days), it closed higher 7 days later 37% of the time (all days: 39%); typical 7-day range $0.2212–$0.2957. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   },
   {
    "asset": "ENA",
@@ -432,13 +437,50 @@
    "beta_btc_30d": 0.64,
    "corr_ndx_30d": 0.52,
    "rel_vs_btc_7d_pct": 16.63,
-   "funding_8h_pct": -0.0003,
+   "funding_8h_pct": 0.01,
    "dynamic": true,
-   "why": "Up about 19% in 7 days as USDe supply topped $5B again and Binance Wallet added direct USDe minting; a token unlock follows on 5 Jan 2027 [ETHNews, TronWeekly, CoinGecko].",
-   "oi_usd": 15530685.288,
-   "oi_chg_7d_pct": 12.7,
-   "drivers": "Up about 19-20% in 7 days to roughly $0.12 as USDe supply climbed back above $5B on 23 Dec and Binance Wallet added direct USDe minting on 22 Dec; a token unlock is due 5 Jan 2027 [ETHNews, TronWeekly].",
-   "analysis": "Ethena is mixed: price is +3.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +23.5% over 7 days and +24.6% over 30 days (RSI 59). It follows BTC closely (30-day correlation 0.42, beta 0.64: about 0.6% per 1% BTC move) and beat BTC by 16.6 points over 7 days. Funding is slightly negative (shorts pay) at -0.0003% per 8h; open interest +12.7% in 7 days. In similar past conditions (206 days), it closed higher 7 days later 42% of the time (all days: 41%); typical 7-day range $0.1077–$0.1428. Biggest event: US stock markets close early today, 24 Dec, at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec); about $9B of BTC options expire on Deribit at 09:00 CET on Friday 25 Dec."
+   "why": "Up about 18% in 7 days with volume near 21% of market cap as USDe supply topped $5B again and Binance Wallet added direct USDe minting; a token unlock follows on 5 Jan 2027 [CoinGecko, ETHNews, TronWeekly].",
+   "oi_usd": 16247469.3988,
+   "oi_chg_7d_pct": 17.9,
+   "drivers": "Up about 18% in 7 days and 11% in 24h with volume near 21% of market cap, as USDe supply climbed back above $5B and Binance Wallet added direct USDe minting on 22 Dec; a token unlock is due 5 Jan 2027 [CoinGecko, ETHNews, TronWeekly].",
+   "analysis": "Ethena is mixed: price is +3.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +23.5% over 7 days and +24.6% over 30 days (RSI 59). It follows BTC closely (30-day correlation 0.42, beta 0.64: about 0.6% per 1% BTC move) and beat BTC by 16.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +17.9% in 7 days. In similar past conditions (206 days), it closed higher 7 days later 42% of the time (all days: 41%); typical 7-day range $0.1077–$0.1428. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
+  },
+  {
+   "asset": "PUMP",
+   "name": "Pump.fun",
+   "group": "Crypto",
+   "as_of": "2026-12-23",
+   "price": 0.002794,
+   "chg_1d_pct": 6.28,
+   "chg_7d_pct": 15.26,
+   "chg_30d_pct": 10.26,
+   "trend": "Downtrend",
+   "ema20": 0.002604,
+   "ema50": 0.002895,
+   "dist_ema50_pct": -3.5,
+   "rsi14": 55.0,
+   "atr_pct": 8.98,
+   "p_up_1d": 54,
+   "range_1d_low": 0.002649,
+   "range_1d_high": 0.002953,
+   "p_up_7d": 42,
+   "range_7d_low": 0.002435,
+   "range_7d_high": 0.003211,
+   "horizon_days": 7,
+   "similar_days": 83,
+   "base_up_7d": 45,
+   "lean_7d": "Leans down",
+   "corr_btc_30d": 0.79,
+   "beta_btc_30d": 0.92,
+   "corr_ndx_30d": 0.52,
+   "rel_vs_btc_7d_pct": 8.38,
+   "funding_8h_pct": 0.01,
+   "dynamic": true,
+   "why": "Biggest 24h gain in the top 100 (about +16%) with volume near 15% of market cap; no announcement was found, so the pick rests on the move [CoinGecko, NewsBTC].",
+   "oi_usd": 16070220.012,
+   "oi_chg_7d_pct": 17.6,
+   "drivers": "Up about 16% in 24h and 18% in 7 days, the biggest 24h gain in the top 100, with volume near 15% of market cap [CoinGecko]; it jumped about 10% in four hours on 23 Dec with Binance futures open interest up 6%, but no announcement was found, so this pick rests on the move [NewsBTC].",
+   "analysis": "Pump.fun is in a downtrend: price is 3.5% below its 50-day average and the 20-day average is below the 50-day. It moved +15.3% over 7 days and +10.3% over 30 days (RSI 55). It follows BTC closely (30-day correlation 0.79, beta 0.92: about 0.9% per 1% BTC move) and beat BTC by 8.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +17.6% in 7 days. In similar past conditions (83 days), it closed higher 7 days later 42% of the time (all days: 45%); typical 7-day range $0.0024–$0.0032. Biggest event: about $9-10B of Deribit BTC options expire at 09:00 CET on Friday 25 Dec, while US markets close early today at 19:00 CET and stay shut on 25 Dec (US ETFs reopen Monday 28 Dec)."
   }
  ],
  "prices": [
@@ -9681,6 +9723,846 @@
    "close": 0.1261,
    "ema20": 0.1127,
    "ema50": 0.1221
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-08-26",
+   "close": 0.00489,
+   "ema20": 0.003631,
+   "ema50": 0.002803
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-08-27",
+   "close": 0.004877,
+   "ema20": 0.00375,
+   "ema50": 0.002885
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-08-28",
+   "close": 0.004629,
+   "ema20": 0.003833,
+   "ema50": 0.002953
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-08-29",
+   "close": 0.005062,
+   "ema20": 0.00395,
+   "ema50": 0.003036
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-08-30",
+   "close": 0.004473,
+   "ema20": 0.004,
+   "ema50": 0.003092
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-08-31",
+   "close": 0.004453,
+   "ema20": 0.004043,
+   "ema50": 0.003145
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-01",
+   "close": 0.004379,
+   "ema20": 0.004075,
+   "ema50": 0.003194
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-02",
+   "close": 0.004089,
+   "ema20": 0.004077,
+   "ema50": 0.003229
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-03",
+   "close": 0.004321,
+   "ema20": 0.0041,
+   "ema50": 0.003272
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-04",
+   "close": 0.004242,
+   "ema20": 0.004113,
+   "ema50": 0.00331
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-05",
+   "close": 0.003841,
+   "ema20": 0.004087,
+   "ema50": 0.003331
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-06",
+   "close": 0.00402,
+   "ema20": 0.004081,
+   "ema50": 0.003358
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-07",
+   "close": 0.004364,
+   "ema20": 0.004108,
+   "ema50": 0.003397
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-08",
+   "close": 0.004317,
+   "ema20": 0.004128,
+   "ema50": 0.003433
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-09",
+   "close": 0.00409,
+   "ema20": 0.004124,
+   "ema50": 0.003459
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-10",
+   "close": 0.003652,
+   "ema20": 0.004079,
+   "ema50": 0.003466
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-11",
+   "close": 0.003588,
+   "ema20": 0.004032,
+   "ema50": 0.003471
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-12",
+   "close": 0.003778,
+   "ema20": 0.004008,
+   "ema50": 0.003483
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-13",
+   "close": 0.003472,
+   "ema20": 0.003957,
+   "ema50": 0.003483
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-14",
+   "close": 0.003682,
+   "ema20": 0.003931,
+   "ema50": 0.003491
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-15",
+   "close": 0.003518,
+   "ema20": 0.003892,
+   "ema50": 0.003492
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-16",
+   "close": 0.003623,
+   "ema20": 0.003866,
+   "ema50": 0.003497
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-17",
+   "close": 0.004088,
+   "ema20": 0.003887,
+   "ema50": 0.00352
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-18",
+   "close": 0.004243,
+   "ema20": 0.003921,
+   "ema50": 0.003548
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-19",
+   "close": 0.004253,
+   "ema20": 0.003953,
+   "ema50": 0.003576
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-20",
+   "close": 0.00423,
+   "ema20": 0.003979,
+   "ema50": 0.003602
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-21",
+   "close": 0.004377,
+   "ema20": 0.004017,
+   "ema50": 0.003632
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-22",
+   "close": 0.004484,
+   "ema20": 0.004061,
+   "ema50": 0.003665
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-23",
+   "close": 0.004004,
+   "ema20": 0.004056,
+   "ema50": 0.003679
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-24",
+   "close": 0.003853,
+   "ema20": 0.004037,
+   "ema50": 0.003686
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-25",
+   "close": 0.004194,
+   "ema20": 0.004052,
+   "ema50": 0.003706
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-26",
+   "close": 0.004394,
+   "ema20": 0.004084,
+   "ema50": 0.003733
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-27",
+   "close": 0.005155,
+   "ema20": 0.004186,
+   "ema50": 0.003788
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-28",
+   "close": 0.004928,
+   "ema20": 0.004257,
+   "ema50": 0.003833
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-29",
+   "close": 0.005889,
+   "ema20": 0.004412,
+   "ema50": 0.003914
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-09-30",
+   "close": 0.005925,
+   "ema20": 0.004556,
+   "ema50": 0.003993
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-01",
+   "close": 0.005826,
+   "ema20": 0.004677,
+   "ema50": 0.004064
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-02",
+   "close": 0.005384,
+   "ema20": 0.004745,
+   "ema50": 0.004116
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-03",
+   "close": 0.00627,
+   "ema20": 0.00489,
+   "ema50": 0.004201
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-04",
+   "close": 0.006521,
+   "ema20": 0.005045,
+   "ema50": 0.004292
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-05",
+   "close": 0.006466,
+   "ema20": 0.005181,
+   "ema50": 0.004377
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-06",
+   "close": 0.006184,
+   "ema20": 0.005276,
+   "ema50": 0.004448
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-07",
+   "close": 0.006238,
+   "ema20": 0.005368,
+   "ema50": 0.004518
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-08",
+   "close": 0.005538,
+   "ema20": 0.005384,
+   "ema50": 0.004558
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-09",
+   "close": 0.005461,
+   "ema20": 0.005391,
+   "ema50": 0.004593
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-10",
+   "close": 0.005502,
+   "ema20": 0.005402,
+   "ema50": 0.004629
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-11",
+   "close": 0.005631,
+   "ema20": 0.005424,
+   "ema50": 0.004668
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-12",
+   "close": 0.00497,
+   "ema20": 0.00538,
+   "ema50": 0.00468
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-13",
+   "close": 0.00502,
+   "ema20": 0.005346,
+   "ema50": 0.004693
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-14",
+   "close": 0.004777,
+   "ema20": 0.005292,
+   "ema50": 0.004697
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-15",
+   "close": 0.004541,
+   "ema20": 0.00522,
+   "ema50": 0.004691
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-16",
+   "close": 0.004539,
+   "ema20": 0.005156,
+   "ema50": 0.004685
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-17",
+   "close": 0.004344,
+   "ema20": 0.005078,
+   "ema50": 0.004671
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-18",
+   "close": 0.004167,
+   "ema20": 0.004991,
+   "ema50": 0.004652
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-19",
+   "close": 0.004484,
+   "ema20": 0.004943,
+   "ema50": 0.004645
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-20",
+   "close": 0.004868,
+   "ema20": 0.004936,
+   "ema50": 0.004654
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-21",
+   "close": 0.005131,
+   "ema20": 0.004955,
+   "ema50": 0.004672
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-22",
+   "close": 0.004551,
+   "ema20": 0.004916,
+   "ema50": 0.004668
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-23",
+   "close": 0.004294,
+   "ema20": 0.004857,
+   "ema50": 0.004653
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-24",
+   "close": 0.004315,
+   "ema20": 0.004805,
+   "ema50": 0.00464
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-25",
+   "close": 0.004237,
+   "ema20": 0.004751,
+   "ema50": 0.004624
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-26",
+   "close": 0.004287,
+   "ema20": 0.004707,
+   "ema50": 0.004611
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-27",
+   "close": 0.00436,
+   "ema20": 0.004674,
+   "ema50": 0.004601
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-28",
+   "close": 0.004536,
+   "ema20": 0.004661,
+   "ema50": 0.004598
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-29",
+   "close": 0.003949,
+   "ema20": 0.004593,
+   "ema50": 0.004573
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-30",
+   "close": 0.004173,
+   "ema20": 0.004553,
+   "ema50": 0.004557
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-10-31",
+   "close": 0.004205,
+   "ema20": 0.00452,
+   "ema50": 0.004543
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-01",
+   "close": 0.004189,
+   "ema20": 0.004488,
+   "ema50": 0.00453
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-02",
+   "close": 0.003974,
+   "ema20": 0.004439,
+   "ema50": 0.004508
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-03",
+   "close": 0.004326,
+   "ema20": 0.004429,
+   "ema50": 0.004501
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-04",
+   "close": 0.004249,
+   "ema20": 0.004411,
+   "ema50": 0.004491
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-05",
+   "close": 0.003867,
+   "ema20": 0.00436,
+   "ema50": 0.004466
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-06",
+   "close": 0.003917,
+   "ema20": 0.004317,
+   "ema50": 0.004445
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-07",
+   "close": 0.003723,
+   "ema20": 0.004261,
+   "ema50": 0.004416
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-08",
+   "close": 0.003529,
+   "ema20": 0.004191,
+   "ema50": 0.004382
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-09",
+   "close": 0.003619,
+   "ema20": 0.004137,
+   "ema50": 0.004352
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-10",
+   "close": 0.003507,
+   "ema20": 0.004077,
+   "ema50": 0.004319
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-11",
+   "close": 0.00347,
+   "ema20": 0.004019,
+   "ema50": 0.004285
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-12",
+   "close": 0.003486,
+   "ema20": 0.003968,
+   "ema50": 0.004254
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-13",
+   "close": 0.003448,
+   "ema20": 0.003919,
+   "ema50": 0.004222
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-14",
+   "close": 0.002917,
+   "ema20": 0.003823,
+   "ema50": 0.004171
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-15",
+   "close": 0.002971,
+   "ema20": 0.003742,
+   "ema50": 0.004124
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-16",
+   "close": 0.002837,
+   "ema20": 0.003656,
+   "ema50": 0.004074
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-17",
+   "close": 0.002818,
+   "ema20": 0.003576,
+   "ema50": 0.004024
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-18",
+   "close": 0.002599,
+   "ema20": 0.003483,
+   "ema50": 0.003968
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-19",
+   "close": 0.002648,
+   "ema20": 0.003403,
+   "ema50": 0.003917
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-20",
+   "close": 0.002429,
+   "ema20": 0.003311,
+   "ema50": 0.003858
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-21",
+   "close": 0.002354,
+   "ema20": 0.00322,
+   "ema50": 0.003799
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-22",
+   "close": 0.002604,
+   "ema20": 0.003161,
+   "ema50": 0.003753
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-23",
+   "close": 0.002534,
+   "ema20": 0.003101,
+   "ema50": 0.003705
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-24",
+   "close": 0.002446,
+   "ema20": 0.003039,
+   "ema50": 0.003655
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-25",
+   "close": 0.002579,
+   "ema20": 0.002995,
+   "ema50": 0.003613
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-26",
+   "close": 0.002583,
+   "ema20": 0.002956,
+   "ema50": 0.003573
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-27",
+   "close": 0.0026,
+   "ema20": 0.002922,
+   "ema50": 0.003535
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-28",
+   "close": 0.002545,
+   "ema20": 0.002886,
+   "ema50": 0.003496
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-29",
+   "close": 0.00267,
+   "ema20": 0.002865,
+   "ema50": 0.003463
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-11-30",
+   "close": 0.002807,
+   "ema20": 0.00286,
+   "ema50": 0.003438
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-01",
+   "close": 0.002888,
+   "ema20": 0.002863,
+   "ema50": 0.003416
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-02",
+   "close": 0.002826,
+   "ema20": 0.002859,
+   "ema50": 0.003393
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-03",
+   "close": 0.002597,
+   "ema20": 0.002834,
+   "ema50": 0.003362
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-04",
+   "close": 0.002205,
+   "ema20": 0.002774,
+   "ema50": 0.003316
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-05",
+   "close": 0.002203,
+   "ema20": 0.00272,
+   "ema50": 0.003273
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-06",
+   "close": 0.002368,
+   "ema20": 0.002686,
+   "ema50": 0.003237
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-07",
+   "close": 0.002327,
+   "ema20": 0.002652,
+   "ema50": 0.003202
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-08",
+   "close": 0.002375,
+   "ema20": 0.002626,
+   "ema50": 0.003169
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-09",
+   "close": 0.002504,
+   "ema20": 0.002614,
+   "ema50": 0.003143
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-10",
+   "close": 0.002384,
+   "ema20": 0.002592,
+   "ema50": 0.003113
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-11",
+   "close": 0.002351,
+   "ema20": 0.002569,
+   "ema50": 0.003083
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-12",
+   "close": 0.002358,
+   "ema20": 0.002549,
+   "ema50": 0.003055
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-13",
+   "close": 0.002422,
+   "ema20": 0.002537,
+   "ema50": 0.00303
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-14",
+   "close": 0.002318,
+   "ema20": 0.002516,
+   "ema50": 0.003002
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-15",
+   "close": 0.002307,
+   "ema20": 0.002496,
+   "ema50": 0.002975
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-16",
+   "close": 0.002424,
+   "ema20": 0.002489,
+   "ema50": 0.002953
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-17",
+   "close": 0.002529,
+   "ema20": 0.002493,
+   "ema50": 0.002937
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-18",
+   "close": 0.002745,
+   "ema20": 0.002517,
+   "ema50": 0.002929
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-19",
+   "close": 0.002902,
+   "ema20": 0.002554,
+   "ema50": 0.002928
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-20",
+   "close": 0.002804,
+   "ema20": 0.002578,
+   "ema50": 0.002923
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-21",
+   "close": 0.002595,
+   "ema20": 0.002579,
+   "ema50": 0.00291
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-22",
+   "close": 0.002629,
+   "ema20": 0.002584,
+   "ema50": 0.002899
+  },
+  {
+   "asset": "PUMP",
+   "date": "2026-12-23",
+   "close": 0.002794,
+   "ema20": 0.002604,
+   "ema50": 0.002895
   }
  ],
  "correlations": [
@@ -9740,6 +10622,11 @@
    "corr": 0.42
   },
   {
+   "a": "BTC",
+   "b": "PUMP",
+   "corr": 0.79
+  },
+  {
    "a": "ETH",
    "b": "BTC",
    "corr": 0.88
@@ -9793,6 +10680,11 @@
    "a": "ETH",
    "b": "ENA",
    "corr": 0.44
+  },
+  {
+   "a": "ETH",
+   "b": "PUMP",
+   "corr": 0.79
   },
   {
    "a": "SOL",
@@ -9850,6 +10742,11 @@
    "corr": 0.6
   },
   {
+   "a": "SOL",
+   "b": "PUMP",
+   "corr": 0.83
+  },
+  {
    "a": "XRP",
    "b": "BTC",
    "corr": 0.92
@@ -9903,6 +10800,11 @@
    "a": "XRP",
    "b": "ENA",
    "corr": 0.57
+  },
+  {
+   "a": "XRP",
+   "b": "PUMP",
+   "corr": 0.85
   },
   {
    "a": "ZEC",
@@ -9960,6 +10862,11 @@
    "corr": 0.17
   },
   {
+   "a": "ZEC",
+   "b": "PUMP",
+   "corr": 0.19
+  },
+  {
    "a": "GOLD",
    "b": "BTC",
    "corr": 0.07
@@ -10013,6 +10920,11 @@
    "a": "GOLD",
    "b": "ENA",
    "corr": -0.02
+  },
+  {
+   "a": "GOLD",
+   "b": "PUMP",
+   "corr": 0.03
   },
   {
    "a": "SPX",
@@ -10070,6 +10982,11 @@
    "corr": 0.52
   },
   {
+   "a": "SPX",
+   "b": "PUMP",
+   "corr": 0.51
+  },
+  {
    "a": "NDX",
    "b": "BTC",
    "corr": 0.44
@@ -10122,6 +11039,11 @@
   {
    "a": "NDX",
    "b": "ENA",
+   "corr": 0.52
+  },
+  {
+   "a": "NDX",
+   "b": "PUMP",
    "corr": 0.52
   },
   {
@@ -10180,6 +11102,11 @@
    "corr": 0.04
   },
   {
+   "a": "STRK",
+   "b": "PUMP",
+   "corr": -0.11
+  },
+  {
    "a": "WLD",
    "b": "BTC",
    "corr": 0.7
@@ -10235,6 +11162,11 @@
    "corr": 0.75
   },
   {
+   "a": "WLD",
+   "b": "PUMP",
+   "corr": 0.8
+  },
+  {
    "a": "ENA",
    "b": "BTC",
    "corr": 0.42
@@ -10287,6 +11219,71 @@
   {
    "a": "ENA",
    "b": "ENA",
+   "corr": 1.0
+  },
+  {
+   "a": "ENA",
+   "b": "PUMP",
+   "corr": 0.62
+  },
+  {
+   "a": "PUMP",
+   "b": "BTC",
+   "corr": 0.79
+  },
+  {
+   "a": "PUMP",
+   "b": "ETH",
+   "corr": 0.79
+  },
+  {
+   "a": "PUMP",
+   "b": "SOL",
+   "corr": 0.83
+  },
+  {
+   "a": "PUMP",
+   "b": "XRP",
+   "corr": 0.85
+  },
+  {
+   "a": "PUMP",
+   "b": "ZEC",
+   "corr": 0.19
+  },
+  {
+   "a": "PUMP",
+   "b": "GOLD",
+   "corr": 0.03
+  },
+  {
+   "a": "PUMP",
+   "b": "SPX",
+   "corr": 0.51
+  },
+  {
+   "a": "PUMP",
+   "b": "NDX",
+   "corr": 0.52
+  },
+  {
+   "a": "PUMP",
+   "b": "STRK",
+   "corr": -0.11
+  },
+  {
+   "a": "PUMP",
+   "b": "WLD",
+   "corr": 0.8
+  },
+  {
+   "a": "PUMP",
+   "b": "ENA",
+   "corr": 0.62
+  },
+  {
+   "a": "PUMP",
+   "b": "PUMP",
    "corr": 1.0
   }
  ],
@@ -10367,10 +11364,10 @@
    "factor": "STABLE",
    "label": "Stablecoin supply (USDT + USDC)",
    "as_of": "2026-12-24",
-   "level": 238.4,
+   "level": 238.5,
    "unit": "$bn",
-   "chg_1d": -0.1,
-   "chg_5d": -0.95,
+   "chg_1d": -0.06,
+   "chg_5d": -0.91,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -10379,10 +11376,10 @@
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
    "as_of": "2026-12-24",
-   "level": 2.28,
+   "level": 2.41,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": 4.8,
+   "chg_5d": 10.7,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
    "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
@@ -11482,6 +12479,30 @@
    "p_up_7d": 42,
    "range_7d_low": 0.1077,
    "range_7d_high": 0.1428,
+   "due_7d": "2026-12-30",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-24-PUMP",
+   "made_on": "2026-12-24",
+   "asset": "PUMP",
+   "base_date": "2026-12-23",
+   "base_price": 0.002794,
+   "p_up_1d": 54,
+   "range_1d_low": 0.002649,
+   "range_1d_high": 0.002953,
+   "due_1d": "2026-12-24",
+   "p_up_7d": 42,
+   "range_7d_low": 0.002435,
+   "range_7d_high": 0.003211,
    "due_7d": "2026-12-30",
    "close_1d": null,
    "up_1d": null,
