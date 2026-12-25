@@ -1,8 +1,8 @@
 {
  "meta": {
   "report_date": "2026-12-25",
-  "generated_at": "2026-12-25T07:09:25+01:00",
-  "summary": "Of the 11 markets, 6 in a downtrend, 1 in an uptrend, 4 mixed. Altcoins move with BTC (30-day correlations -0.25–0.92) and with the Nasdaq 100 (0.01–0.63); gold's correlation with BTC is 0.06. Wall Street closed the shortened 24 Dec session higher (S&P 500 +0.71% to 7,430.93) on the six-month US-China trade-truce extension, and BTC bounced about 3% toward $49,000 [Reuters via GSM Global News, Motley Fool]. Liquidity is thin over the holidays: US spot BTC ETFs took in $19.8M on 23 Dec after more than $2B of December outflows [Farside via crypto.news, Analytics Insight]; the Fed hiked to 4.00-4.25% on 9 Dec, CME FedWatch prices about 85% odds of another hike in January, and the 10-year yield is near 5.02% [Reuters via Khaleej Times, AAP]. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET.",
+  "generated_at": "2026-12-25T14:50:43+01:00",
+  "summary": "Of the 11 markets, 6 in a downtrend, 1 in an uptrend, 4 mixed. Altcoins move with BTC (30-day correlations -0.25–0.92) and with the Nasdaq 100 (0.01–0.63); gold's correlation with BTC is 0.06. No US data today: US markets are closed for Christmas, so there was no 14:30 CET release. BTC retook $50,000 after the Christmas options expiry in a short squeeze ($462M liquidated, 74% shorts) as US spot BTC ETFs took in $281.7M on 24 Dec, the most since 8 Dec [CryptoTimes/Farside, FXLeaders]; the Fed hiked to 4.00-4.25% on 9 Dec, markets price about 85% odds of another hike in January, and the 10-year yield is near 5.03% [CryptoTimes, Bullion By Post]. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET.",
   "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes.",
   "core": [
    "BTC",
@@ -18,17 +18,17 @@
    {
     "asset": "STRK",
     "name": "Starknet",
-    "why": "Biggest 24h (+18%) and 7-day (+54%) gain in the top 100 with volume near 56% of market cap; no new catalyst confirmed beyond its post-quantum and layer-1 plans, so the pick rests mainly on the move [CoinGecko, Crypto Briefing]."
+    "why": "Biggest 7-day gain in the top 100 (+56%) with volume near 45% of market cap; no new catalyst confirmed beyond its layer-1 and post-quantum plans, so the pick rests on the move [CoinGecko, Crypto Briefing]."
    },
    {
     "asset": "PUMP",
     "name": "Pump.fun",
-    "why": "Up about 11% in 24h and 21% in 7 days with volume near 18% of market cap; no announcement found, so the pick rests on the move [CoinGecko, CoinMarketCap]."
+    "why": "Up about 19% in 7 days with volume near 15% of market cap; no announcement found, so the pick rests on the move [CoinGecko]."
    },
    {
     "asset": "ENA",
     "name": "Ethena",
-    "why": "Up about 15% in 7 days with volume near 21% of market cap; no dated catalyst found, so the pick rests on the move [CoinGecko, CoinMarketCap]."
+    "why": "Up about 16% in 7 days with volume near 18% of market cap; no dated catalyst found, so the pick rests on the move [CoinGecko]."
    }
   ]
  },
@@ -62,13 +62,13 @@
    "beta_btc_30d": 1.0,
    "corr_ndx_30d": 0.43,
    "rel_vs_btc_7d_pct": null,
-   "funding_8h_pct": -0.0001,
+   "funding_8h_pct": 0.0026,
    "dynamic": false,
    "why": null,
-   "oi_usd": 2409783469.2639,
-   "oi_chg_7d_pct": 10.4,
-   "drivers": "Rose about 3% on 24 Dec to around $48,400-49,200 after briefly touching $49,756 but failing to reclaim $50,000, helped by the US-China trade-truce extension; 24h liquidations were about $284M, 82.5% of them shorts [Motley Fool, The Crypto Basic, CoinDesk]. US spot BTC ETFs took in $19.8M on 23 Dec after $274M out over 21-23 Dec, and about $10B of Deribit BTC options settle at 09:00 CET today with put interest concentrated at $35,000-45,000 [crypto.news/Farside, QCP, Crypto Briefing].",
-   "analysis": "Bitcoin is in a downtrend: price is 12.1% below its 50-day average and the 20-day average is below the 50-day. It moved +9.7% over 7 days and -17.8% over 30 days (RSI 47). Its 30-day correlation with the Nasdaq 100 is 0.43, so tech stocks still matter. Funding is slightly negative (shorts pay) at -0.0001% per 8h; open interest +10.4% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $46,358–$51,409. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "oi_usd": 2437380304.1077,
+   "oi_chg_7d_pct": 11.6,
+   "drivers": "Retook $50,000 on Christmas Day (about $50,340 at 12:26 CET, +4.5% in 24h) in a short squeeze in thin holiday trading after about $9-10B of Deribit options (about 195,000 BTC) settled at 09:00 CET; 24h liquidations were $462M, 74% of them shorts [CryptoTimes/CoinGlass, FXLeaders]. US spot BTC ETFs took in $281.7M on 24 Dec, the largest daily inflow since 8 Dec, led by FBTC and IBIT [Farside via CryptoTimes].",
+   "analysis": "Bitcoin is in a downtrend: price is 12.1% below its 50-day average and the 20-day average is below the 50-day. It moved +9.7% over 7 days and -17.8% over 30 days (RSI 47). Its 30-day correlation with the Nasdaq 100 is 0.43, so tech stocks still matter. Funding is neutral at 0.0026% per 8h; open interest +11.6% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $46,358–$51,409. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "ETH",
@@ -99,13 +99,13 @@
    "beta_btc_30d": 0.75,
    "corr_ndx_30d": 0.63,
    "rel_vs_btc_7d_pct": -1.17,
-   "funding_8h_pct": 0.0006,
+   "funding_8h_pct": -0.0011,
    "dynamic": false,
    "why": null,
-   "oi_usd": 1304138094.0343,
-   "oi_chg_7d_pct": -2.5,
-   "drivers": "Up about 1.4-2.6% on 24 Dec to roughly $1,545-1,565, moving with BTC [Motley Fool, The Crypto Basic]. No clear catalyst of its own; Bitmine's ETH bet showed about $11B of losses as Tom Lee's pay package drew attention [CoinDesk].",
-   "analysis": "Ethereum is in a downtrend: price is 7.6% below its 50-day average and the 20-day average is below the 50-day. It moved +8.6% over 7 days and -7.1% over 30 days (RSI 51). It follows BTC closely (30-day correlation 0.88, beta 0.75: about 0.8% per 1% BTC move) and lagged BTC by 1.2 points over 7 days. Funding is neutral at 0.0006% per 8h; open interest -2.5% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,446–$1,659. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "oi_usd": 1356069376.3697,
+   "oi_chg_7d_pct": 1.3,
+   "drivers": "Up about 1% in 24h to around $1,560-1,590, following BTC; about $99M of ETH positions were liquidated in 24h, 60% of them shorts [CoinGecko, CryptoTimes/CoinGlass]. No clear catalyst of its own.",
+   "analysis": "Ethereum is in a downtrend: price is 7.6% below its 50-day average and the 20-day average is below the 50-day. It moved +8.6% over 7 days and -7.1% over 30 days (RSI 51). It follows BTC closely (30-day correlation 0.88, beta 0.75: about 0.8% per 1% BTC move) and lagged BTC by 1.2 points over 7 days. Funding is slightly negative (shorts pay) at -0.0011% per 8h; open interest +1.3% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,446–$1,659. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "SOL",
@@ -136,13 +136,13 @@
    "beta_btc_30d": 0.82,
    "corr_ndx_30d": 0.57,
    "rel_vs_btc_7d_pct": -0.64,
-   "funding_8h_pct": 0.0099,
+   "funding_8h_pct": 0.0015,
    "dynamic": false,
    "why": null,
-   "oi_usd": 208456364.6661,
-   "oi_chg_7d_pct": 10.0,
-   "drivers": "Up about 1.7-3.9% on 24 Dec to around $60-62, moving with the broader crypto bounce [Motley Fool, CoinDesk]. No clear catalyst of its own.",
-   "analysis": "Solana is in a downtrend: price is 11.3% below its 50-day average and the 20-day average is below the 50-day. It moved +9.1% over 7 days and -12.2% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.87, beta 0.82: about 0.8% per 1% BTC move) and lagged BTC by 0.6 points over 7 days. Funding is neutral at 0.0099% per 8h; open interest +10.0% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $56.05–$65.27. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "oi_usd": 209133415.7258,
+   "oi_chg_7d_pct": 10.3,
+   "drivers": "Up about 1.5% in 24h and 13% in 7 days, moving with the broader crypto bounce [CoinGecko]. No clear catalyst of its own.",
+   "analysis": "Solana is in a downtrend: price is 11.3% below its 50-day average and the 20-day average is below the 50-day. It moved +9.1% over 7 days and -12.2% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.87, beta 0.82: about 0.8% per 1% BTC move) and lagged BTC by 0.6 points over 7 days. Funding is neutral at 0.0015% per 8h; open interest +10.3% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $56.05–$65.27. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "XRP",
@@ -176,10 +176,10 @@
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 83145892.5365,
-   "oi_chg_7d_pct": 15.8,
-   "drivers": "Up about 3.7-5.1% on 24 Dec to about $0.80-0.81, one of the stronger large caps in the holiday bounce [Motley Fool, The Crypto Basic]; cumulative US XRP ETF inflows are about $1.76B since launch [The Crypto Basic]. No clear catalyst of its own.",
-   "analysis": "XRP is in a downtrend: price is 10.5% below its 50-day average and the 20-day average is below the 50-day. It moved +6.4% over 7 days and -12.3% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 3.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +15.8% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7481–$0.8451. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "oi_usd": 82592450.8746,
+   "oi_chg_7d_pct": 15.0,
+   "drivers": "Up about 3% in 24h and 9% in 7 days, among the stronger large caps [CoinGecko]; Ripple and the XRPL Foundation are targeting a post-quantum signature proposal for validator voting in Q1 2027 [KuCoin daily report]. No clear catalyst for today's move.",
+   "analysis": "XRP is in a downtrend: price is 10.5% below its 50-day average and the 20-day average is below the 50-day. It moved +6.4% over 7 days and -12.3% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 3.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +15.0% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7481–$0.8451. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "ZEC",
@@ -213,10 +213,10 @@
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 159136036.897,
-   "oi_chg_7d_pct": 42.1,
-   "drivers": "Up about 13% in 24h and 25% in 7 days, the second-biggest 24h gain in the top 100 [CoinGecko], extending the 22-23 Dec short squeeze ($589-845 range, about $30M of shorts liquidated) that followed Anthropic's research notes on Zcash's shielded design and the 17 Dec NU8 upgrade with quantum-resistant 'Bonsai' addresses [Crypto Briefing].",
-   "analysis": "Zcash is in a downtrend: price is 2.7% below its 50-day average and the 20-day average is below the 50-day. It moved +23.0% over 7 days and +9.2% over 30 days (RSI 54). It follows BTC closely (30-day correlation 0.21, beta 0.39: about 0.4% per 1% BTC move) and beat BTC by 13.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +42.1% in 7 days. In similar past conditions (134 days), it closed higher 7 days later 47% of the time (all days: 52%); typical 7-day range $692.93–$948.42. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "oi_usd": 157437186.2539,
+   "oi_chg_7d_pct": 40.6,
+   "drivers": "Up about 6% in 24h and 28% in 7 days, again one of the biggest gainers in the top 100, extending the late-December short squeeze around its quantum-resistant 'Bonsai' upgrade narrative [CoinGecko, Crypto Briefing]. No new catalyst confirmed today.",
+   "analysis": "Zcash is in a downtrend: price is 2.7% below its 50-day average and the 20-day average is below the 50-day. It moved +23.0% over 7 days and +9.2% over 30 days (RSI 54). It follows BTC closely (30-day correlation 0.21, beta 0.39: about 0.4% per 1% BTC move) and beat BTC by 13.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +40.6% in 7 days. In similar past conditions (134 days), it closed higher 7 days later 47% of the time (all days: 52%); typical 7-day range $692.93–$948.42. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "GOLD",
@@ -252,8 +252,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Spot gold fell 0.6% to about $3,578 on 23 Dec, its lowest since 27 Nov and a fourth straight loss, more than 36% below January's record, as CME FedWatch priced about 85% odds of a January Fed hike [Reuters via Khaleej Times]. The 10-year Treasury yield is near 5.02% [AAP via CommBank].",
-   "analysis": "Gold (PAXG) is in a downtrend: price is 3.6% below its 50-day average and the 20-day average is below the 50-day. It moved -1.6% over 7 days and +1.9% over 30 days (RSI 43). It barely moves with BTC (30-day correlation 0.06), so it diversifies a crypto book. In similar past conditions (238 days), it closed higher 7 days later 55% of the time (all days: 57%); typical 7-day range $3,480.6–$3,730.4. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "drivers": "CME gold futures and the London auctions are closed today (25 Dec) and CME reopens Sunday 27 Dec at 00:00 CET [MQL5/CME hours]; PAXG trades on, with spot near $3,640 this morning after core PCE came in at 3.4% on 23 Dec [Bullion By Post, FinanceFeeds]. Markets price about 85% odds of a January Fed hike with the 10-year yield above 5%, a headwind for gold [Bullion By Post].",
+   "analysis": "Gold (PAXG) is in a downtrend: price is 3.6% below its 50-day average and the 20-day average is below the 50-day. It moved -1.6% over 7 days and +1.9% over 30 days (RSI 43). It barely moves with BTC (30-day correlation 0.06), so it diversifies a crypto book. In similar past conditions (238 days), it closed higher 7 days later 55% of the time (all days: 57%); typical 7-day range $3,480.6–$3,730.4. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "SPX",
@@ -289,8 +289,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Rose 0.71% to 7,430.93 in the shortened 24 Dec session, its highest close since 13 Nov, on the six-month US-China trade-truce extension and megacap gains; the index gained 6.6% over the six pre-Christmas sessions, its best such run on record [Reuters/WSJ via GSM Global News]. US markets are closed today and reopen Monday 28 Dec.",
-   "analysis": "S&P 500 is mixed: price is +0.9% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +3.3% over 5 trading days and +3.2% over 30 days (RSI 57). Its 30-day correlation with BTC is 0.46. In similar past conditions (584 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,300.1–7,580.1. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "drivers": "US markets are closed for Christmas and reopen Monday 28 Dec at 15:30 CET; the last close was 7,430.93 (+0.71%) on the shortened 24 Dec session, its second straight gain, on the US-China trade-truce extension to 10 July 2027 [KuCoin daily report, CryptoTimes].",
+   "analysis": "S&P 500 is mixed: price is +0.9% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +3.3% over 5 trading days and +3.2% over 30 days (RSI 57). Its 30-day correlation with BTC is 0.46. In similar past conditions (584 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,300.1–7,580.1. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "NDX",
@@ -326,8 +326,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "The Nasdaq Composite rose 0.63% to 25,187.15 on 24 Dec, highest close since 12 Nov, on the trade-truce extension; Trump said he will sign a bill banning sales of the most powerful AI chips to China, and Beijing threatened countermeasures including rare-earth limits [GSM Global News, StockTitan].",
-   "analysis": "Nasdaq 100 is mixed: price is +1.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +2.2% over 5 trading days and +6.8% over 30 days (RSI 57). Its 30-day correlation with BTC is 0.43. In similar past conditions (570 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,292.8–28,984.7. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "drivers": "US markets are closed for Christmas; on 24 Dec the Nasdaq Composite rose 0.63% to 25,187.15 with Microsoft +1.4%, Google +1.2% and Nvidia +0.7%, while the Philadelphia Semiconductor Index fell 0.9% and Treasury yields sat near three-week highs [KuCoin daily report].",
+   "analysis": "Nasdaq 100 is mixed: price is +1.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +2.2% over 5 trading days and +6.8% over 30 days (RSI 57). Its 30-day correlation with BTC is 0.43. In similar past conditions (570 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,292.8–28,984.7. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "STRK",
@@ -358,13 +358,13 @@
    "beta_btc_30d": -0.85,
    "corr_ndx_30d": 0.01,
    "rel_vs_btc_7d_pct": 52.93,
-   "funding_8h_pct": 0.005,
+   "funding_8h_pct": 0.0018,
    "dynamic": true,
-   "why": "Biggest 24h (+18%) and 7-day (+54%) gain in the top 100 with volume near 56% of market cap; no new catalyst confirmed beyond its post-quantum and layer-1 plans, so the pick rests mainly on the move [CoinGecko, Crypto Briefing].",
-   "oi_usd": 18668237.4278,
-   "oi_chg_7d_pct": 59.8,
-   "drivers": "Up about 18% in 24h and 54% in 7 days, the biggest gain in the top 100 on both, with volume near 56% of market cap [CoinGecko]. Background themes are StarkWare's 2027 post-quantum plan and exploring an independent layer 1 [Crypto Briefing, AMBCrypto]; no new catalyst was confirmed for the latest leg.",
-   "analysis": "Starknet is in an uptrend: price is 52.2% above its 50-day average and the 20-day average is above the 50-day. It moved +62.7% over 7 days and +121.7% over 30 days (RSI 68). It follows BTC closely (30-day correlation -0.25, beta -0.85: about -0.8% per 1% BTC move) and beat BTC by 52.9 points over 7 days. Funding is neutral at 0.0050% per 8h; open interest +59.8% in 7 days. In similar past conditions (169 days), it closed higher 7 days later 38% of the time (all days: 39%); typical 7-day range $0.0576–$0.0740. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "why": "Biggest 7-day gain in the top 100 (+56%) with volume near 45% of market cap; no new catalyst confirmed beyond its layer-1 and post-quantum plans, so the pick rests on the move [CoinGecko, Crypto Briefing].",
+   "oi_usd": 16460256.232,
+   "oi_chg_7d_pct": 40.9,
+   "drivers": "Up about 3% in 24h and 56% in 7 days, still the biggest 7-day gain in the top 100, with volume near 45% of market cap [CoinGecko]; background themes are StarkWare's independent layer-1 exploration and 2027 post-quantum plan [Crypto Briefing]. No new catalyst confirmed; the pick rests on the move.",
+   "analysis": "Starknet is in an uptrend: price is 52.2% above its 50-day average and the 20-day average is above the 50-day. It moved +62.7% over 7 days and +121.7% over 30 days (RSI 68). It follows BTC closely (30-day correlation -0.25, beta -0.85: about -0.8% per 1% BTC move) and beat BTC by 52.9 points over 7 days. Funding is neutral at 0.0018% per 8h; open interest +40.9% in 7 days. In similar past conditions (169 days), it closed higher 7 days later 38% of the time (all days: 39%); typical 7-day range $0.0576–$0.0740. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "PUMP",
@@ -397,11 +397,11 @@
    "rel_vs_btc_7d_pct": 16.2,
    "funding_8h_pct": 0.01,
    "dynamic": true,
-   "why": "Up about 11% in 24h and 21% in 7 days with volume near 18% of market cap; no announcement found, so the pick rests on the move [CoinGecko, CoinMarketCap].",
-   "oi_usd": 16362576.123,
-   "oi_chg_7d_pct": 16.0,
-   "drivers": "Up about 11% in 24h and 21% in 7 days with volume near 18% of market cap [CoinGecko]; CoinMarketCap's 23 Dec review found no announcement behind the rise, and Pump.fun's November DEX volume fell to $284M a day from $446M in October [CoinMarketCap, The Block]. The pick rests on the move.",
-   "analysis": "Pump.fun is mixed: price is +9.6% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +25.9% over 7 days and +30.2% over 30 days (RSI 64). It follows BTC closely (30-day correlation 0.79, beta 0.98: about 1.0% per 1% BTC move) and beat BTC by 16.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +16.0% in 7 days. In similar past conditions (94 days), it closed higher 7 days later 47% of the time (all days: 45%); typical 7-day range $0.0028–$0.0037. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "why": "Up about 19% in 7 days with volume near 15% of market cap; no announcement found, so the pick rests on the move [CoinGecko].",
+   "oi_usd": 15944011.948,
+   "oi_chg_7d_pct": 13.0,
+   "drivers": "Up about 3% in 24h and 19% in 7 days with volume near 15% of market cap [CoinGecko]. No announcement found; the pick rests on the move.",
+   "analysis": "Pump.fun is mixed: price is +9.6% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +25.9% over 7 days and +30.2% over 30 days (RSI 64). It follows BTC closely (30-day correlation 0.79, beta 0.98: about 1.0% per 1% BTC move) and beat BTC by 16.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +13.0% in 7 days. In similar past conditions (94 days), it closed higher 7 days later 47% of the time (all days: 45%); typical 7-day range $0.0028–$0.0037. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   },
   {
    "asset": "ENA",
@@ -434,11 +434,11 @@
    "rel_vs_btc_7d_pct": 3.38,
    "funding_8h_pct": 0.01,
    "dynamic": true,
-   "why": "Up about 15% in 7 days with volume near 21% of market cap; no dated catalyst found, so the pick rests on the move [CoinGecko, CoinMarketCap].",
-   "oi_usd": 16067938.92,
-   "oi_chg_7d_pct": 13.0,
-   "drivers": "Up about 6% in 24h and 15% in 7 days with volume near 21% of market cap [CoinGecko]; CoinMarketCap's 23 Dec review found no dated news explaining the move, and ENA is about 58% below its September high [CoinMarketCap]. The pick rests on the move.",
-   "analysis": "Ethena is mixed: price is +7.0% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +13.1% over 7 days and +33.3% over 30 days (RSI 62). It follows BTC closely (30-day correlation 0.42, beta 0.63: about 0.6% per 1% BTC move) and beat BTC by 3.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +13.0% in 7 days. In similar past conditions (206 days), it closed higher 7 days later 42% of the time (all days: 41%); typical 7-day range $0.1119–$0.1484. Biggest event: about $10B of Deribit BTC options expire at 09:00 CET today (25 Dec) while US markets are shut until Monday 28 Dec; the Fed's December meeting minutes follow on Wednesday 30 Dec at 20:00 CET."
+   "why": "Up about 16% in 7 days with volume near 18% of market cap; no dated catalyst found, so the pick rests on the move [CoinGecko].",
+   "oi_usd": 15675873.638,
+   "oi_chg_7d_pct": 10.2,
+   "drivers": "Down about 2% in 24h but up 16% in 7 days with volume near 18% of market cap [CoinGecko]. No dated catalyst found; the pick rests on the move.",
+   "analysis": "Ethena is mixed: price is +7.0% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +13.1% over 7 days and +33.3% over 30 days (RSI 62). It follows BTC closely (30-day correlation 0.42, beta 0.63: about 0.6% per 1% BTC move) and beat BTC by 3.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +10.2% in 7 days. In similar past conditions (206 days), it closed higher 7 days later 42% of the time (all days: 41%); typical 7-day range $0.1119–$0.1484. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
   }
  ],
  "prices": [
@@ -10367,10 +10367,10 @@
    "factor": "STABLE",
    "label": "Stablecoin supply (USDT + USDC)",
    "as_of": "2026-12-25",
-   "level": 239.1,
+   "level": 239.2,
    "unit": "$bn",
-   "chg_1d": 0.31,
-   "chg_5d": -0.7,
+   "chg_1d": 0.35,
+   "chg_5d": -0.65,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -10379,10 +10379,10 @@
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
    "as_of": "2026-12-25",
-   "level": 2.41,
+   "level": 2.44,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": 10.4,
+   "chg_5d": 11.6,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
    "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
