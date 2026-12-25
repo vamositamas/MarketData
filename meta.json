@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-24",
-  "generated_at": "2026-12-24T06:47:57+01:00",
-  "summary": "Thursday: 9 Thursday shorts (Pattern B) sold at the 06:00 open, all core coins below their 50-day EMA, 0.11% risk each (1% total); top pick BTC 47,199 (SL 50,120, TP1 44,278), runner-up ETH. 8 pivot-fade buys Watch only (L7); no streak; Pattern E and gold E inactive. Tuesday's BTC pivot short closed +0.04R and Watch-only BNB +0.26R. Open risk 1.0% of the 2% cap. BTC $47,342 (+0.7% 24h), ETH $1,537 (+1.2%). US Wed 23 Dec: S&P 500 +0.82%, Nasdaq 100 +1.22% (US–China truce extended; Nvidia +4.4%). No High-impact release today; holiday early closes; ~$10B BTC options expiry Fri 09:00 CET. Crypto data CoinGecko 06:41 CET.",
-  "prev_session": "2026-12-23",
-  "btc_price": 47342,
-  "btc_change_pct": 0.73,
-  "eth_price": 1536.59,
-  "eth_change_pct": 1.19,
-  "spx_change_pct": 0.82,
-  "ndx_change_pct": 1.22,
-  "today_orders": 17,
-  "today_tradable": 9,
-  "today_watch_only": 8,
+  "report_date": "2026-12-25",
+  "generated_at": "2026-12-25T06:47:32+01:00",
+  "summary": "Christmas Day: no backtested trade today — no pivot-fade shorts qualify (Thursday closed near its high), 5 pivot-fade buys at S2 are Watch only (L7), no streaks, Pattern E and gold E inactive. Thursday's 9 Pattern B shorts closed at the 06:00 time limit all in the red, net −3.95R (Bybit; Coinbase −4.14R, OKX −4.03R), about −0.44% of the account at 0.11% each, as BTC jumped 4.6% on Christmas Eve. BTC $49,700 (+4.8% 24h), ETH $1,574 (+2.4%). US Thu 24 Dec (half day): S&P 500 +0.71% (7,430.93), Nasdaq 100 +0.50%. Markets closed today; no High-impact release; Deribit quarterly BTC options expiry (~$9.3–9.8B) at 09:00 CET. Open risk 0% of the 2% cap. Crypto data CoinGecko 06:41 CET.",
+  "prev_session": "2026-12-24",
+  "btc_price": 49700,
+  "btc_change_pct": 4.82,
+  "eth_price": 1574.14,
+  "eth_change_pct": 2.39,
+  "spx_change_pct": 0.71,
+  "ndx_change_pct": 0.5,
+  "today_orders": 5,
+  "today_tradable": 0,
+  "today_watch_only": 5,
   "planned_orders": 0
  }
 ]

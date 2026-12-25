@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "BE",
-  "company": "Bloom Energy Corporation",
-  "sector": "Industrials",
-  "change_pct": 5.07,
-  "reason": "AI data-centre power play; +5.1% (TheStreet)."
+  "ticker": "CHTR",
+  "company": "Charter Communications, Inc.",
+  "sector": "Communication Services",
+  "change_pct": 2.95,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
  },
  {
-  "ticker": "LUV",
-  "company": "Southwest Airlines Co.",
-  "sector": "Industrials",
-  "change_pct": 3.76,
-  "reason": "Airlines rallied with oil down 3.5%; no company news."
+  "ticker": "TMUS",
+  "company": "T-Mobile US, Inc.",
+  "sector": "Communication Services",
+  "change_pct": 2.01,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
  },
  {
-  "ticker": "HUBB",
-  "company": "Hubbell Incorporated",
-  "sector": "Industrials",
-  "change_pct": 2.48,
-  "reason": "No clear catalyst; electrical-grid names rose with the broad rally."
+  "ticker": "MTCH",
+  "company": "Match Group, Inc.",
+  "sector": "Communication Services",
+  "change_pct": 2.0,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
  },
  {
-  "ticker": "URI",
-  "company": "United Rentals, Inc.",
-  "sector": "Industrials",
-  "change_pct": 2.46,
-  "reason": "No clear catalyst; cyclicals rose as all 11 sectors gained."
+  "ticker": "OMC",
+  "company": "Omnicom Group Inc.",
+  "sector": "Communication Services",
+  "change_pct": 1.93,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
  },
  {
-  "ticker": "GE",
-  "company": "GE Aerospace",
-  "sector": "Industrials",
-  "change_pct": 2.35,
-  "reason": "No clear catalyst; broad industrial rally."
+  "ticker": "FOXA",
+  "company": "Fox Corporation",
+  "sector": "Communication Services",
+  "change_pct": 1.85,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
  },
  {
-  "ticker": "SMCI",
-  "company": "Super Micro Computer, Inc.",
-  "sector": "Technology",
-  "change_pct": 5.47,
-  "reason": "AI hardware rally after the NYT report that SpaceX plans ~$250B of Nvidia chip purchases in 2027."
- },
- {
-  "ticker": "NVDA",
-  "company": "NVIDIA Corporation",
-  "sector": "Technology",
-  "change_pct": 4.36,
-  "reason": "NYT: SpaceX plans to buy about $250B of its chips in 2027; also the US–China truce extension."
- },
- {
-  "ticker": "DELL",
-  "company": "Dell Technologies Inc.",
-  "sector": "Technology",
-  "change_pct": 3.46,
-  "reason": "AI-server names rose with Nvidia and Super Micro."
- },
- {
-  "ticker": "WDC",
-  "company": "Western Digital Corporation",
-  "sector": "Technology",
-  "change_pct": 3.16,
-  "reason": "No clear catalyst; storage names rose with the AI-hardware rally."
- },
- {
-  "ticker": "HPE",
-  "company": "Hewlett Packard Enterprise Company",
-  "sector": "Technology",
-  "change_pct": 2.93,
-  "reason": "AI-server names rose with Nvidia and Super Micro."
- },
- {
-  "ticker": "WY",
-  "company": "Weyerhaeuser Company",
+  "ticker": "CSGP",
+  "company": "CoStar Group, Inc.",
   "sector": "Real Estate",
+  "change_pct": 2.55,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+ },
+ {
+  "ticker": "INVH",
+  "company": "Invitation Homes Inc.",
+  "sector": "Real Estate",
+  "change_pct": 1.95,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+ },
+ {
+  "ticker": "UDR",
+  "company": "UDR, Inc.",
+  "sector": "Real Estate",
+  "change_pct": 1.95,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+ },
+ {
+  "ticker": "ARE",
+  "company": "Alexandria Real Estate Equities, Inc.",
+  "sector": "Real Estate",
+  "change_pct": 1.93,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+ },
+ {
+  "ticker": "SBAC",
+  "company": "SBA Communications Corporation",
+  "sector": "Real Estate",
+  "change_pct": 1.86,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+ },
+ {
+  "ticker": "COIN",
+  "company": "Coinbase Global, Inc.",
+  "sector": "Financials",
+  "change_pct": 3.55,
+  "reason": "Rose with Thursday's crypto rebound (BTC +4.6% on 24 Dec); no company news found."
+ },
+ {
+  "ticker": "FDS",
+  "company": "FactSet Research Systems Inc.",
+  "sector": "Financials",
+  "change_pct": 2.41,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+ },
+ {
+  "ticker": "BX",
+  "company": "Blackstone Inc.",
+  "sector": "Financials",
+  "change_pct": 1.88,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+ },
+ {
+  "ticker": "JKHY",
+  "company": "Jack Henry & Associates, Inc.",
+  "sector": "Financials",
+  "change_pct": 1.83,
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+ },
+ {
+  "ticker": "MA",
+  "company": "Mastercard Incorporated",
+  "sector": "Financials",
   "change_pct": 1.8,
-  "reason": "No clear catalyst; rate-sensitive sectors rose broadly."
- },
- {
-  "ticker": "IRM",
-  "company": "Iron Mountain Incorporated",
-  "sector": "Real Estate",
-  "change_pct": 1.64,
-  "reason": "No clear catalyst; data-centre REITs rose with the AI rally."
- },
- {
-  "ticker": "WELL",
-  "company": "Welltower Inc.",
-  "sector": "Real Estate",
-  "change_pct": 1.61,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "DLR",
-  "company": "Digital Realty Trust, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 1.55,
-  "reason": "No clear catalyst; data-centre REITs rose with the AI rally."
- },
- {
-  "ticker": "PLD",
-  "company": "Prologis, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 1.46,
-  "reason": "No clear catalyst."
+  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
  }
 ]

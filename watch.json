@@ -1,22 +1,22 @@
 [
  {
   "rank": 1,
-  "text": "No High-impact release today (US jobless claims came out Wednesday: 181K). Holiday-thin trading: Germany/Switzerland shut, UK closes 13:30, US stocks 19:00 CET, all closed Friday. Biggest risk: a squeeze in thin liquidity (Tuesday BTC +6%) and the record ~$10B Deribit BTC options expiry Fri 09:00 CET (puts clustered at $40–45k)."
+  "text": "No High-impact release today: Christmas Day, US, European, UK and FX markets are shut; only Japan reported overnight (Tokyo core CPI 3.1% vs 3.2% forecast, unemployment 2.5%). Biggest risk: the quarterly Deribit BTC options expiry (about $9.3–9.8B, max pain near $60k) settles at 09:00 CET in very thin liquidity, right after BTC's +4.6% Christmas Eve jump."
  },
  {
   "rank": 2,
-  "text": "Thursday shorts are live: all 9 core coins below their 50-day EMA, sold at the 06:00 open (BTC 47,199), 0.11% risk each, 1% in total; they close Fri 25 Dec 06:00. US futures overnight n/a (Yahoo had no 06:00 CET S&P futures candle yet) — L14 observation only, trades are unchanged."
+  "text": "Open positions: Thursday's 9 Pattern B shorts closed at the 06:00 time limit, all below zero, net −3.95R (about −0.44% of the account at 0.11% each); none hit its SL or TP1. Nothing is open or resting now; 0 of 5 Pattern E slots used; total open risk 0% of the 2% cap."
  },
  {
   "rank": 3,
-  "text": "Open positions: Tuesday's BTC pivot short (+0.04R) and Watch-only BNB short (+0.26R) closed at the 06:00 time limit. Now open: the 9 Thursday shorts only; 0 of 5 Pattern E slots used; total open risk 1.0% of the 2% cap."
+  "text": "Today's 5 pivot-fade buys at S2 (LINK 7.495, AVAX 5.656, DOGE 0.0478, ADA 0.123, ETH 1,479.91) are Watch only under L7 / negative backtests. No pivot short qualifies: price sits above R2, so the 3rd level above does not exist."
  },
  {
   "rank": 4,
-  "text": "Pattern E inactive: BTC closed 23 Dec at 47,068, below its 50-day EMA 56,255. Gold E inactive: PAXG 3,596.5 below its 20-day high 3,828.6 and 50-day EMA ~3,752."
+  "text": "Pattern E inactive: BTC closed 24 Dec at 49,213, below its 50-day EMA 55,978. Gold E inactive: PAXG 3,613.1 is below its 20-day high 3,828.6 and 50-day EMA 3,746.9."
  },
  {
   "rank": 5,
-  "text": "8 pivot-fade buys at S2 (BTC 45,102 … ADA 0.1204) are Watch only under L7; a fill would net against the Thursday short on the same coin."
+  "text": "Friday L14 update skipped: Thursday's overnight S&P futures move was n/a (no 06:00 CET ES candle), as the rule requires. Thursday shorts have now lost 2 Thursdays in a row (net −3.61R over 27 live trades vs +0.21R per trade in the backtest); 30 live trades will be reached next Thursday."
  }
 ]
