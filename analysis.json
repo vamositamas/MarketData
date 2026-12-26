@@ -1,8 +1,8 @@
 {
  "meta": {
-  "report_date": "2026-12-25",
-  "generated_at": "2026-12-25T14:50:43+01:00",
-  "summary": "Of the 11 markets, 6 in a downtrend, 1 in an uptrend, 4 mixed. Altcoins move with BTC (30-day correlations -0.25–0.92) and with the Nasdaq 100 (0.01–0.63); gold's correlation with BTC is 0.06. No US data today: US markets are closed for Christmas, so there was no 14:30 CET release. BTC retook $50,000 after the Christmas options expiry in a short squeeze ($462M liquidated, 74% shorts) as US spot BTC ETFs took in $281.7M on 24 Dec, the most since 8 Dec [CryptoTimes/Farside, FXLeaders]; the Fed hiked to 4.00-4.25% on 9 Dec, markets price about 85% odds of another hike in January, and the 10-year yield is near 5.03% [CryptoTimes, Bullion By Post]. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET.",
+  "report_date": "2026-12-26",
+  "generated_at": "2026-12-26T07:08:05+01:00",
+  "summary": "Of the 10 markets, 7 in a downtrend, 1 in an uptrend, 2 mixed. Altcoins move with BTC (30-day correlations -0.25–0.92) and with the Nasdaq 100 (0.01–0.63); gold's correlation with BTC is 0.06. Thin holiday liquidity: crypto ETFs took in $326.7M on 24 Dec after weeks of outflows, while US 10-year yields near 5.03% and markets pricing a likely Fed hike in January keep financial conditions tight (FinanceFeeds, Kalkine, Unusual Whales). Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET.",
   "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes.",
   "core": [
    "BTC",
@@ -18,17 +18,12 @@
    {
     "asset": "STRK",
     "name": "Starknet",
-    "why": "Biggest 7-day gain in the top 100 (+56%) with volume near 45% of market cap; no new catalyst confirmed beyond its layer-1 and post-quantum plans, so the pick rests on the move [CoinGecko, Crypto Briefing]."
+    "why": "Biggest 7-day gainer in the top 100 (~+37-42%) with volume near 28% of market cap, driven by StarkWare's planned Bitcoin-merge-mined Layer 1 targeted for Q1 2027 (Crypto Times, CoinGecko)."
    },
    {
-    "asset": "PUMP",
-    "name": "Pump.fun",
-    "why": "Up about 19% in 7 days with volume near 15% of market cap; no announcement found, so the pick rests on the move [CoinGecko]."
-   },
-   {
-    "asset": "ENA",
-    "name": "Ethena",
-    "why": "Up about 16% in 7 days with volume near 18% of market cap; no dated catalyst found, so the pick rests on the move [CoinGecko]."
+    "asset": "ONDO",
+    "name": "Ondo",
+    "why": "Down about 30% in a week to 2026 lows after a Delaware court ruling in the Ondo Finance leadership and estate dispute, with a trial in late January (Bitcoin.com, Solana Compass)."
    }
   ]
  },
@@ -37,23 +32,23 @@
    "asset": "BTC",
    "name": "Bitcoin",
    "group": "Crypto",
-   "as_of": "2026-12-24",
-   "price": 49213.0,
-   "chg_1d_pct": 4.56,
-   "chg_7d_pct": 9.74,
-   "chg_30d_pct": -17.75,
+   "as_of": "2026-12-25",
+   "price": 49907.0,
+   "chg_1d_pct": 1.41,
+   "chg_7d_pct": 9.11,
+   "chg_30d_pct": -17.45,
    "trend": "Downtrend",
-   "ema20": 48537.0,
-   "ema50": 55983.0,
-   "dist_ema50_pct": -12.09,
-   "rsi14": 47.3,
-   "atr_pct": 5.96,
+   "ema20": 48667.0,
+   "ema50": 55744.0,
+   "dist_ema50_pct": -10.47,
+   "rsi14": 49.1,
+   "atr_pct": 5.69,
    "p_up_1d": 43,
-   "range_1d_low": 48224.0,
-   "range_1d_high": 50005.0,
+   "range_1d_low": 48904.0,
+   "range_1d_high": 50711.0,
    "p_up_7d": 50,
-   "range_7d_low": 46358.0,
-   "range_7d_high": 51409.0,
+   "range_7d_low": 47012.0,
+   "range_7d_high": 52184.0,
    "horizon_days": 7,
    "similar_days": 145,
    "base_up_7d": 49,
@@ -62,109 +57,109 @@
    "beta_btc_30d": 1.0,
    "corr_ndx_30d": 0.43,
    "rel_vs_btc_7d_pct": null,
-   "funding_8h_pct": 0.0026,
+   "funding_8h_pct": -0.0008,
    "dynamic": false,
    "why": null,
-   "oi_usd": 2437380304.1077,
-   "oi_chg_7d_pct": 11.6,
-   "drivers": "Retook $50,000 on Christmas Day (about $50,340 at 12:26 CET, +4.5% in 24h) in a short squeeze in thin holiday trading after about $9-10B of Deribit options (about 195,000 BTC) settled at 09:00 CET; 24h liquidations were $462M, 74% of them shorts [CryptoTimes/CoinGlass, FXLeaders]. US spot BTC ETFs took in $281.7M on 24 Dec, the largest daily inflow since 8 Dec, led by FBTC and IBIT [Farside via CryptoTimes].",
-   "analysis": "Bitcoin is in a downtrend: price is 12.1% below its 50-day average and the 20-day average is below the 50-day. It moved +9.7% over 7 days and -17.8% over 30 days (RSI 47). Its 30-day correlation with the Nasdaq 100 is 0.43, so tech stocks still matter. Funding is neutral at 0.0026% per 8h; open interest +11.6% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $46,358–$51,409. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "oi_usd": 2386487735.699,
+   "oi_chg_7d_pct": 5.4,
+   "drivers": "Rose about 5.9% on 24 Dec to near $49.8k as the US-China trade truce was extended to 10 Jul 2027 (Cointelegraph), ahead of a ~$9B Deribit options expiry on 25 Dec; spot BTC ETFs took in $281.7M on Christmas Eve, the most since 8 Dec, though December outflows are still about $2B (crypto.news, BBN Times).",
+   "analysis": "Bitcoin is in a downtrend: price is 10.5% below its 50-day average and the 20-day average is below the 50-day. It moved +9.1% over 7 days and -17.4% over 30 days (RSI 49). Its 30-day correlation with the Nasdaq 100 is 0.43, so tech stocks still matter. Funding is slightly negative (shorts pay) at -0.0008% per 8h; open interest +5.4% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $47,012–$52,184. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   },
   {
    "asset": "ETH",
    "name": "Ethereum",
    "group": "Crypto",
-   "as_of": "2026-12-24",
-   "price": 1561.0,
-   "chg_1d_pct": 2.27,
-   "chg_7d_pct": 8.57,
-   "chg_30d_pct": -7.1,
+   "as_of": "2026-12-25",
+   "price": 1589.0,
+   "chg_1d_pct": 1.81,
+   "chg_7d_pct": 4.84,
+   "chg_30d_pct": -6.11,
    "trend": "Downtrend",
-   "ema20": 1520.0,
-   "ema50": 1689.0,
-   "dist_ema50_pct": -7.59,
-   "rsi14": 50.9,
-   "atr_pct": 6.35,
+   "ema20": 1526.0,
+   "ema50": 1685.0,
+   "dist_ema50_pct": -5.7,
+   "rsi14": 53.3,
+   "atr_pct": 6.1,
    "p_up_1d": 49,
-   "range_1d_low": 1519.0,
-   "range_1d_high": 1594.0,
+   "range_1d_low": 1547.0,
+   "range_1d_high": 1623.0,
    "p_up_7d": 57,
-   "range_7d_low": 1446.0,
-   "range_7d_high": 1659.0,
+   "range_7d_low": 1472.0,
+   "range_7d_high": 1689.0,
    "horizon_days": 7,
-   "similar_days": 176,
+   "similar_days": 177,
    "base_up_7d": 47,
    "lean_7d": "Leans up",
    "corr_btc_30d": 0.88,
-   "beta_btc_30d": 0.75,
+   "beta_btc_30d": 0.76,
    "corr_ndx_30d": 0.63,
-   "rel_vs_btc_7d_pct": -1.17,
-   "funding_8h_pct": -0.0011,
+   "rel_vs_btc_7d_pct": -4.26,
+   "funding_8h_pct": 0.0034,
    "dynamic": false,
    "why": null,
-   "oi_usd": 1356069376.3697,
-   "oi_chg_7d_pct": 1.3,
-   "drivers": "Up about 1% in 24h to around $1,560-1,590, following BTC; about $99M of ETH positions were liquidated in 24h, 60% of them shorts [CoinGecko, CryptoTimes/CoinGlass]. No clear catalyst of its own.",
-   "analysis": "Ethereum is in a downtrend: price is 7.6% below its 50-day average and the 20-day average is below the 50-day. It moved +8.6% over 7 days and -7.1% over 30 days (RSI 51). It follows BTC closely (30-day correlation 0.88, beta 0.75: about 0.8% per 1% BTC move) and lagged BTC by 1.2 points over 7 days. Funding is slightly negative (shorts pay) at -0.0011% per 8h; open interest +1.3% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,446–$1,659. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "oi_usd": 1298568500.0391,
+   "oi_chg_7d_pct": -8.5,
+   "drivers": "Traded near $1,560 after the Christmas Eve rebound; US ether ETFs drew $36.4M on 24 Dec, all into Grayscale's Ethereum Mini Trust, and +$16.8M for the holiday week (FinanceFeeds, crypto.news).",
+   "analysis": "Ethereum is in a downtrend: price is 5.7% below its 50-day average and the 20-day average is below the 50-day. It moved +4.8% over 7 days and -6.1% over 30 days (RSI 53). It follows BTC closely (30-day correlation 0.88, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 4.3 points over 7 days. Funding is neutral at 0.0034% per 8h; open interest -8.5% in 7 days. In similar past conditions (177 days), it closed higher 7 days later 57% of the time (all days: 47%); typical 7-day range $1,472–$1,689. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   },
   {
    "asset": "SOL",
    "name": "Solana",
    "group": "Crypto",
-   "as_of": "2026-12-24",
-   "price": 61.22,
-   "chg_1d_pct": 3.34,
-   "chg_7d_pct": 9.11,
-   "chg_30d_pct": -12.15,
+   "as_of": "2026-12-25",
+   "price": 61.38,
+   "chg_1d_pct": 0.26,
+   "chg_7d_pct": 6.32,
+   "chg_30d_pct": -12.9,
    "trend": "Downtrend",
-   "ema20": 60.41,
-   "ema50": 69.03,
-   "dist_ema50_pct": -11.31,
-   "rsi14": 47.9,
-   "atr_pct": 6.49,
+   "ema20": 60.5,
+   "ema50": 68.73,
+   "dist_ema50_pct": -10.69,
+   "rsi14": 48.2,
+   "atr_pct": 6.25,
    "p_up_1d": 47,
-   "range_1d_low": 59.44,
-   "range_1d_high": 62.96,
+   "range_1d_low": 59.6,
+   "range_1d_high": 63.12,
    "p_up_7d": 46,
-   "range_7d_low": 56.05,
-   "range_7d_high": 65.27,
+   "range_7d_low": 56.2,
+   "range_7d_high": 65.44,
    "horizon_days": 7,
-   "similar_days": 167,
+   "similar_days": 168,
    "base_up_7d": 46,
    "lean_7d": "No clear edge",
    "corr_btc_30d": 0.87,
    "beta_btc_30d": 0.82,
    "corr_ndx_30d": 0.57,
-   "rel_vs_btc_7d_pct": -0.64,
-   "funding_8h_pct": 0.0015,
+   "rel_vs_btc_7d_pct": -2.78,
+   "funding_8h_pct": -0.0017,
    "dynamic": false,
    "why": null,
-   "oi_usd": 209133415.7258,
-   "oi_chg_7d_pct": 10.3,
-   "drivers": "Up about 1.5% in 24h and 13% in 7 days, moving with the broader crypto bounce [CoinGecko]. No clear catalyst of its own.",
-   "analysis": "Solana is in a downtrend: price is 11.3% below its 50-day average and the 20-day average is below the 50-day. It moved +9.1% over 7 days and -12.2% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.87, beta 0.82: about 0.8% per 1% BTC move) and lagged BTC by 0.6 points over 7 days. Funding is neutral at 0.0015% per 8h; open interest +10.3% in 7 days. In similar past conditions (167 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $56.05–$65.27. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "oi_usd": 203715759.4918,
+   "oi_chg_7d_pct": 0.3,
+   "drivers": "Near $60 after following BTC higher on 24 Dec; Solana ETFs added about $4.1M (Grayscale GSOL) on Christmas Eve (FinanceFeeds).",
+   "analysis": "Solana is in a downtrend: price is 10.7% below its 50-day average and the 20-day average is below the 50-day. It moved +6.3% over 7 days and -12.9% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.87, beta 0.82: about 0.8% per 1% BTC move) and lagged BTC by 2.8 points over 7 days. Funding is slightly negative (shorts pay) at -0.0017% per 8h; open interest +0.3% in 7 days. In similar past conditions (168 days), it closed higher 7 days later 46% of the time (all days: 46%); typical 7-day range $56.20–$65.44. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   },
   {
    "asset": "XRP",
    "name": "XRP",
    "group": "Crypto",
-   "as_of": "2026-12-24",
-   "price": 0.811,
-   "chg_1d_pct": 4.62,
-   "chg_7d_pct": 6.37,
-   "chg_30d_pct": -12.33,
+   "as_of": "2026-12-25",
+   "price": 0.8191,
+   "chg_1d_pct": 1.0,
+   "chg_7d_pct": 6.28,
+   "chg_30d_pct": -12.67,
    "trend": "Downtrend",
-   "ema20": 0.7976,
-   "ema50": 0.9066,
-   "dist_ema50_pct": -10.54,
-   "rsi14": 48.3,
-   "atr_pct": 5.72,
+   "ema20": 0.7996,
+   "ema50": 0.9031,
+   "dist_ema50_pct": -9.3,
+   "rsi14": 49.8,
+   "atr_pct": 5.5,
    "p_up_1d": 45,
-   "range_1d_low": 0.7897,
-   "range_1d_high": 0.828,
+   "range_1d_low": 0.7975,
+   "range_1d_high": 0.8363,
    "p_up_7d": 35,
-   "range_7d_low": 0.7481,
-   "range_7d_high": 0.8451,
+   "range_7d_low": 0.7556,
+   "range_7d_high": 0.854,
    "horizon_days": 7,
    "similar_days": 173,
    "base_up_7d": 44,
@@ -172,77 +167,77 @@
    "corr_btc_30d": 0.92,
    "beta_btc_30d": 0.76,
    "corr_ndx_30d": 0.45,
-   "rel_vs_btc_7d_pct": -3.37,
-   "funding_8h_pct": 0.01,
+   "rel_vs_btc_7d_pct": -2.83,
+   "funding_8h_pct": 0.0056,
    "dynamic": false,
    "why": null,
-   "oi_usd": 82592450.8746,
-   "oi_chg_7d_pct": 15.0,
-   "drivers": "Up about 3% in 24h and 9% in 7 days, among the stronger large caps [CoinGecko]; Ripple and the XRPL Foundation are targeting a post-quantum signature proposal for validator voting in Q1 2027 [KuCoin daily report]. No clear catalyst for today's move.",
-   "analysis": "XRP is in a downtrend: price is 10.5% below its 50-day average and the 20-day average is below the 50-day. It moved +6.4% over 7 days and -12.3% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 3.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +15.0% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7481–$0.8451. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "oi_usd": 79964118.8778,
+   "oi_chg_7d_pct": 0.8,
+   "drivers": "Near $0.80; the Bitwise XRP ETF took in about $4.4M on 24 Dec, the first positive XRP ETF flow day since 3 Dec (FinanceFeeds).",
+   "analysis": "XRP is in a downtrend: price is 9.3% below its 50-day average and the 20-day average is below the 50-day. It moved +6.3% over 7 days and -12.7% over 30 days (RSI 50). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 2.8 points over 7 days. Funding is neutral at 0.0056% per 8h; open interest +0.8% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 35% of the time (all days: 44%); typical 7-day range $0.7556–$0.8540. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   },
   {
    "asset": "ZEC",
    "name": "Zcash",
    "group": "Crypto",
-   "as_of": "2026-12-24",
-   "price": 808.1,
-   "chg_1d_pct": 13.37,
-   "chg_7d_pct": 22.96,
-   "chg_30d_pct": 9.24,
+   "as_of": "2026-12-25",
+   "price": 811.3,
+   "chg_1d_pct": 0.4,
+   "chg_7d_pct": 20.14,
+   "chg_30d_pct": 5.17,
    "trend": "Downtrend",
-   "ema20": 729.46,
-   "ema50": 830.36,
-   "dist_ema50_pct": -2.68,
-   "rsi14": 54.2,
-   "atr_pct": 11.51,
+   "ema20": 737.25,
+   "ema50": 829.61,
+   "dist_ema50_pct": -2.21,
+   "rsi14": 54.4,
+   "atr_pct": 11.08,
    "p_up_1d": 46,
-   "range_1d_low": 760.63,
-   "range_1d_high": 858.57,
+   "range_1d_low": 763.65,
+   "range_1d_high": 861.97,
    "p_up_7d": 47,
-   "range_7d_low": 692.93,
-   "range_7d_high": 948.42,
+   "range_7d_low": 695.67,
+   "range_7d_high": 953.69,
    "horizon_days": 7,
    "similar_days": 134,
    "base_up_7d": 52,
    "lean_7d": "No clear edge",
-   "corr_btc_30d": 0.21,
-   "beta_btc_30d": 0.39,
+   "corr_btc_30d": 0.2,
+   "beta_btc_30d": 0.38,
    "corr_ndx_30d": 0.31,
-   "rel_vs_btc_7d_pct": 13.22,
-   "funding_8h_pct": 0.01,
+   "rel_vs_btc_7d_pct": 11.03,
+   "funding_8h_pct": 0.009,
    "dynamic": false,
    "why": null,
-   "oi_usd": 157437186.2539,
-   "oi_chg_7d_pct": 40.6,
-   "drivers": "Up about 6% in 24h and 28% in 7 days, again one of the biggest gainers in the top 100, extending the late-December short squeeze around its quantum-resistant 'Bonsai' upgrade narrative [CoinGecko, Crypto Briefing]. No new catalyst confirmed today.",
-   "analysis": "Zcash is in a downtrend: price is 2.7% below its 50-day average and the 20-day average is below the 50-day. It moved +23.0% over 7 days and +9.2% over 30 days (RSI 54). It follows BTC closely (30-day correlation 0.21, beta 0.39: about 0.4% per 1% BTC move) and beat BTC by 13.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +40.6% in 7 days. In similar past conditions (134 days), it closed higher 7 days later 47% of the time (all days: 52%); typical 7-day range $692.93–$948.42. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "oi_usd": 153970159.5051,
+   "oi_chg_7d_pct": 37.0,
+   "drivers": "Rebounded after an 8.7% drop on 21 Dec (Solana Compass); Grayscale's ZCSH ETF saw $20.5M inflows on 23 Dec and community polls on pausing Sapling withdrawals from 12 Jan 2027 run until 5 Jan (CoinMarketCap AI summary, low reliability).",
+   "analysis": "Zcash is in a downtrend: price is 2.2% below its 50-day average and the 20-day average is below the 50-day. It moved +20.1% over 7 days and +5.2% over 30 days (RSI 54). It follows BTC closely (30-day correlation 0.20, beta 0.38: about 0.4% per 1% BTC move) and beat BTC by 11.0 points over 7 days. Funding is neutral at 0.0090% per 8h; open interest +37.0% in 7 days. In similar past conditions (134 days), it closed higher 7 days later 47% of the time (all days: 52%); typical 7-day range $695.67–$953.69. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   },
   {
    "asset": "GOLD",
    "name": "Gold (PAXG)",
    "group": "Gold",
-   "as_of": "2026-12-24",
-   "price": 3613.1,
-   "chg_1d_pct": 0.46,
-   "chg_7d_pct": -1.64,
-   "chg_30d_pct": 1.86,
+   "as_of": "2026-12-25",
+   "price": 3614.4,
+   "chg_1d_pct": 0.03,
+   "chg_7d_pct": -0.54,
+   "chg_30d_pct": 1.1,
    "trend": "Downtrend",
-   "ema20": 3656.9,
-   "ema50": 3747.0,
-   "dist_ema50_pct": -3.57,
-   "rsi14": 42.9,
-   "atr_pct": 1.92,
+   "ema20": 3652.8,
+   "ema50": 3741.8,
+   "dist_ema50_pct": -3.41,
+   "rsi14": 43.0,
+   "atr_pct": 1.79,
    "p_up_1d": 48,
-   "range_1d_low": 3569.5,
-   "range_1d_high": 3657.9,
+   "range_1d_low": 3570.7,
+   "range_1d_high": 3659.1,
    "p_up_7d": 55,
-   "range_7d_low": 3480.6,
-   "range_7d_high": 3730.4,
+   "range_7d_low": 3481.8,
+   "range_7d_high": 3731.3,
    "horizon_days": 7,
-   "similar_days": 238,
+   "similar_days": 239,
    "base_up_7d": 57,
-   "lean_7d": "Leans up",
+   "lean_7d": "No clear edge",
    "corr_btc_30d": 0.06,
    "beta_btc_30d": 0.02,
    "corr_ndx_30d": 0.51,
@@ -252,8 +247,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "CME gold futures and the London auctions are closed today (25 Dec) and CME reopens Sunday 27 Dec at 00:00 CET [MQL5/CME hours]; PAXG trades on, with spot near $3,640 this morning after core PCE came in at 3.4% on 23 Dec [Bullion By Post, FinanceFeeds]. Markets price about 85% odds of a January Fed hike with the 10-year yield above 5%, a headwind for gold [Bullion By Post].",
-   "analysis": "Gold (PAXG) is in a downtrend: price is 3.6% below its 50-day average and the 20-day average is below the 50-day. It moved -1.6% over 7 days and +1.9% over 30 days (RSI 43). It barely moves with BTC (30-day correlation 0.06), so it diversifies a crypto book. In similar past conditions (238 days), it closed higher 7 days later 55% of the time (all days: 57%); typical 7-day range $3,480.6–$3,730.4. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "drivers": "Spot gold eased 0.3% to about $3,638/oz on 24 Dec in thin holiday trade, well below its early-December high near $3,796 (pricegold.net); gold is on course for a weak 2026 with US 10-year yields near 5% (Kalkine).",
+   "analysis": "Gold (PAXG) is in a downtrend: price is 3.4% below its 50-day average and the 20-day average is below the 50-day. It moved -0.5% over 7 days and +1.1% over 30 days (RSI 43). It barely moves with BTC (30-day correlation 0.06), so it diversifies a crypto book. In similar past conditions (239 days), it closed higher 7 days later 55% of the time (all days: 57%); typical 7-day range $3,481.8–$3,731.3. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   },
   {
    "asset": "SPX",
@@ -289,8 +284,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "US markets are closed for Christmas and reopen Monday 28 Dec at 15:30 CET; the last close was 7,430.93 (+0.71%) on the shortened 24 Dec session, its second straight gain, on the US-China trade-truce extension to 10 July 2027 [KuCoin daily report, CryptoTimes].",
-   "analysis": "S&P 500 is mixed: price is +0.9% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +3.3% over 5 trading days and +3.2% over 30 days (RSI 57). Its 30-day correlation with BTC is 0.46. In similar past conditions (584 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,300.1–7,580.1. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "drivers": "S&P 500 rose 0.71% to 7,430.93 in the 24 Dec half-day session, a six-week closing high and a second weekly gain, after the US-China trade truce extension; still about 5% below its 6 Oct record (Kalkine, La Nacion/AP). US markets were closed 25 Dec.",
+   "analysis": "S&P 500 is mixed: price is +0.9% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +3.3% over 5 trading days and +3.2% over 30 days (RSI 57). Its 30-day correlation with BTC is 0.46. In similar past conditions (584 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,300.1–7,580.1. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   },
   {
    "asset": "NDX",
@@ -326,129 +321,85 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "US markets are closed for Christmas; on 24 Dec the Nasdaq Composite rose 0.63% to 25,187.15 with Microsoft +1.4%, Google +1.2% and Nvidia +0.7%, while the Philadelphia Semiconductor Index fell 0.9% and Treasury yields sat near three-week highs [KuCoin daily report].",
-   "analysis": "Nasdaq 100 is mixed: price is +1.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +2.2% over 5 trading days and +6.8% over 30 days (RSI 57). Its 30-day correlation with BTC is 0.43. In similar past conditions (570 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,292.8–28,984.7. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "drivers": "QQQ gained 0.5% on 24 Dec as megacaps such as Meta and Alphabet led, while chip stocks lagged (Philadelphia Semiconductor Index -4.4% on the week) (Unusual Whales, Kalkine).",
+   "analysis": "Nasdaq 100 is mixed: price is +1.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +2.2% over 5 trading days and +6.8% over 30 days (RSI 57). Its 30-day correlation with BTC is 0.43. In similar past conditions (570 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,292.8–28,984.7. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   },
   {
    "asset": "STRK",
    "name": "Starknet",
    "group": "Crypto",
-   "as_of": "2026-12-24",
-   "price": 0.06634,
-   "chg_1d_pct": 20.44,
-   "chg_7d_pct": 62.68,
-   "chg_30d_pct": 121.65,
+   "as_of": "2026-12-25",
+   "price": 0.06255,
+   "chg_1d_pct": -5.71,
+   "chg_7d_pct": 41.2,
+   "chg_30d_pct": 101.0,
    "trend": "Uptrend",
-   "ema20": 0.04731,
-   "ema50": 0.04358,
-   "dist_ema50_pct": 52.23,
-   "rsi14": 67.8,
-   "atr_pct": 12.79,
+   "ema20": 0.04876,
+   "ema50": 0.04432,
+   "dist_ema50_pct": 41.12,
+   "rsi14": 63.6,
+   "atr_pct": 13.35,
    "p_up_1d": 44,
-   "range_1d_low": 0.06304,
-   "range_1d_high": 0.0689,
+   "range_1d_low": 0.05942,
+   "range_1d_high": 0.06497,
    "p_up_7d": 38,
-   "range_7d_low": 0.0576,
-   "range_7d_high": 0.07403,
+   "range_7d_low": 0.05431,
+   "range_7d_high": 0.07032,
    "horizon_days": 7,
-   "similar_days": 169,
+   "similar_days": 170,
    "base_up_7d": 39,
    "lean_7d": "Leans down",
    "corr_btc_30d": -0.25,
-   "beta_btc_30d": -0.85,
+   "beta_btc_30d": -0.88,
    "corr_ndx_30d": 0.01,
-   "rel_vs_btc_7d_pct": 52.93,
-   "funding_8h_pct": 0.0018,
+   "rel_vs_btc_7d_pct": 32.09,
+   "funding_8h_pct": 0.0012,
    "dynamic": true,
-   "why": "Biggest 7-day gain in the top 100 (+56%) with volume near 45% of market cap; no new catalyst confirmed beyond its layer-1 and post-quantum plans, so the pick rests on the move [CoinGecko, Crypto Briefing].",
-   "oi_usd": 16460256.232,
-   "oi_chg_7d_pct": 40.9,
-   "drivers": "Up about 3% in 24h and 56% in 7 days, still the biggest 7-day gain in the top 100, with volume near 45% of market cap [CoinGecko]; background themes are StarkWare's independent layer-1 exploration and 2027 post-quantum plan [Crypto Briefing]. No new catalyst confirmed; the pick rests on the move.",
-   "analysis": "Starknet is in an uptrend: price is 52.2% above its 50-day average and the 20-day average is above the 50-day. It moved +62.7% over 7 days and +121.7% over 30 days (RSI 68). It follows BTC closely (30-day correlation -0.25, beta -0.85: about -0.8% per 1% BTC move) and beat BTC by 52.9 points over 7 days. Funding is neutral at 0.0018% per 8h; open interest +40.9% in 7 days. In similar past conditions (169 days), it closed higher 7 days later 38% of the time (all days: 39%); typical 7-day range $0.0576–$0.0740. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "why": "Biggest 7-day gainer in the top 100 (~+37-42%) with volume near 28% of market cap, driven by StarkWare's planned Bitcoin-merge-mined Layer 1 targeted for Q1 2027 (Crypto Times, CoinGecko).",
+   "oi_usd": 17672942.4913,
+   "oi_chg_7d_pct": 30.7,
+   "drivers": "Up about 42% in a week and ~95% in a month to around $0.06 on StarkWare's Layer 1 plans (code released 9 Dec, Bitcoin merge-mining plan 22 Dec; L1 targeted for Q1 2027) (Crypto Times).",
+   "analysis": "Starknet is in an uptrend: price is 41.1% above its 50-day average and the 20-day average is above the 50-day. It moved +41.2% over 7 days and +101.0% over 30 days (RSI 64). It follows BTC closely (30-day correlation -0.25, beta -0.88: about -0.9% per 1% BTC move) and beat BTC by 32.1 points over 7 days. Funding is neutral at 0.0012% per 8h; open interest +30.7% in 7 days. In similar past conditions (170 days), it closed higher 7 days later 38% of the time (all days: 39%); typical 7-day range $0.0543–$0.0703. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   },
   {
-   "asset": "PUMP",
-   "name": "Pump.fun",
+   "asset": "ONDO",
+   "name": "Ondo",
    "group": "Crypto",
-   "as_of": "2026-12-24",
-   "price": 0.003185,
-   "chg_1d_pct": 13.99,
-   "chg_7d_pct": 25.94,
-   "chg_30d_pct": 30.21,
-   "trend": "Mixed",
-   "ema20": 0.002659,
-   "ema50": 0.002907,
-   "dist_ema50_pct": 9.58,
-   "rsi14": 64.2,
-   "atr_pct": 8.32,
-   "p_up_1d": 44,
-   "range_1d_low": 0.00302,
-   "range_1d_high": 0.003368,
-   "p_up_7d": 47,
-   "range_7d_low": 0.002779,
-   "range_7d_high": 0.003665,
-   "horizon_days": 7,
-   "similar_days": 94,
-   "base_up_7d": 45,
-   "lean_7d": "No clear edge",
-   "corr_btc_30d": 0.79,
-   "beta_btc_30d": 0.98,
-   "corr_ndx_30d": 0.51,
-   "rel_vs_btc_7d_pct": 16.2,
-   "funding_8h_pct": 0.01,
-   "dynamic": true,
-   "why": "Up about 19% in 7 days with volume near 15% of market cap; no announcement found, so the pick rests on the move [CoinGecko].",
-   "oi_usd": 15944011.948,
-   "oi_chg_7d_pct": 13.0,
-   "drivers": "Up about 3% in 24h and 19% in 7 days with volume near 15% of market cap [CoinGecko]. No announcement found; the pick rests on the move.",
-   "analysis": "Pump.fun is mixed: price is +9.6% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +25.9% over 7 days and +30.2% over 30 days (RSI 64). It follows BTC closely (30-day correlation 0.79, beta 0.98: about 1.0% per 1% BTC move) and beat BTC by 16.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +13.0% in 7 days. In similar past conditions (94 days), it closed higher 7 days later 47% of the time (all days: 45%); typical 7-day range $0.0028–$0.0037. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
-  },
-  {
-   "asset": "ENA",
-   "name": "Ethena",
-   "group": "Crypto",
-   "as_of": "2026-12-24",
-   "price": 0.131,
-   "chg_1d_pct": 3.89,
-   "chg_7d_pct": 13.13,
-   "chg_30d_pct": 33.27,
-   "trend": "Mixed",
-   "ema20": 0.1144,
-   "ema50": 0.1224,
-   "dist_ema50_pct": 7.0,
-   "rsi14": 61.7,
-   "atr_pct": 9.22,
+   "as_of": "2026-12-25",
+   "price": 0.1594,
+   "chg_1d_pct": -3.16,
+   "chg_7d_pct": -26.54,
+   "chg_30d_pct": -43.64,
+   "trend": "Downtrend",
+   "ema20": 0.2003,
+   "ema50": 0.2565,
+   "dist_ema50_pct": -37.85,
+   "rsi14": 28.0,
+   "atr_pct": 11.96,
    "p_up_1d": 46,
-   "range_1d_low": 0.1245,
-   "range_1d_high": 0.1369,
-   "p_up_7d": 42,
-   "range_7d_low": 0.1119,
-   "range_7d_high": 0.1484,
+   "range_1d_low": 0.153,
+   "range_1d_high": 0.165,
+   "p_up_7d": 44,
+   "range_7d_low": 0.1418,
+   "range_7d_high": 0.1751,
    "horizon_days": 7,
-   "similar_days": 206,
-   "base_up_7d": 41,
+   "similar_days": 279,
+   "base_up_7d": 40,
    "lean_7d": "Leans down",
-   "corr_btc_30d": 0.42,
-   "beta_btc_30d": 0.63,
-   "corr_ndx_30d": 0.54,
-   "rel_vs_btc_7d_pct": 3.38,
-   "funding_8h_pct": 0.01,
+   "corr_btc_30d": 0.57,
+   "beta_btc_30d": 0.79,
+   "corr_ndx_30d": 0.28,
+   "rel_vs_btc_7d_pct": -35.65,
+   "funding_8h_pct": -0.0112,
    "dynamic": true,
-   "why": "Up about 16% in 7 days with volume near 18% of market cap; no dated catalyst found, so the pick rests on the move [CoinGecko].",
-   "oi_usd": 15675873.638,
-   "oi_chg_7d_pct": 10.2,
-   "drivers": "Down about 2% in 24h but up 16% in 7 days with volume near 18% of market cap [CoinGecko]. No dated catalyst found; the pick rests on the move.",
-   "analysis": "Ethena is mixed: price is +7.0% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +13.1% over 7 days and +33.3% over 30 days (RSI 62). It follows BTC closely (30-day correlation 0.42, beta 0.63: about 0.6% per 1% BTC move) and beat BTC by 3.4 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +10.2% in 7 days. In similar past conditions (206 days), it closed higher 7 days later 42% of the time (all days: 41%); typical 7-day range $0.1119–$0.1484. Biggest event: the Fed's December meeting minutes on Wednesday 30 Dec at 20:00 CET; US markets and spot ETF trading reopen Monday 28 Dec at 15:30 CET."
+   "why": "Down about 30% in a week to 2026 lows after a Delaware court ruling in the Ondo Finance leadership and estate dispute, with a trial in late January (Bitcoin.com, Solana Compass).",
+   "oi_usd": 8775927.594,
+   "oi_chg_7d_pct": 10.9,
+   "drivers": "Down about 30% in a week to 2026 lows near $0.16 after a Delaware court ruled on 18 Dec in the leadership dispute over Ondo Finance and the late founder's ~$1.1B estate; remaining claims go to trial in late January (Bitcoin.com, Solana Compass).",
+   "analysis": "Ondo is in a downtrend: price is 37.9% below its 50-day average and the 20-day average is below the 50-day. It moved -26.5% over 7 days and -43.6% over 30 days (RSI 28). It follows BTC closely (30-day correlation 0.57, beta 0.79: about 0.8% per 1% BTC move) and lagged BTC by 35.6 points over 7 days. Funding is slightly negative (shorts pay) at -0.0112% per 8h; open interest +10.9% in 7 days. In similar past conditions (279 days), it closed higher 7 days later 44% of the time (all days: 40%); typical 7-day range $0.1418–$0.1751. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
   }
  ],
  "prices": [
-  {
-   "asset": "BTC",
-   "date": "2026-08-27",
-   "close": 80250.0,
-   "ema20": 72047.0,
-   "ema50": 68254.0
-  },
   {
    "asset": "BTC",
    "date": "2026-08-28",
@@ -1283,11 +1234,11 @@
    "ema50": 55983.0
   },
   {
-   "asset": "ETH",
-   "date": "2026-08-27",
-   "close": 2511.0,
-   "ema20": 2223.0,
-   "ema50": 2043.0
+   "asset": "BTC",
+   "date": "2026-12-25",
+   "close": 49907.0,
+   "ema20": 48667.0,
+   "ema50": 55744.0
   },
   {
    "asset": "ETH",
@@ -2123,11 +2074,11 @@
    "ema50": 1689.0
   },
   {
-   "asset": "SOL",
-   "date": "2026-08-27",
-   "close": 109.14,
-   "ema20": 88.52,
-   "ema50": 81.91
+   "asset": "ETH",
+   "date": "2026-12-25",
+   "close": 1589.0,
+   "ema20": 1526.0,
+   "ema50": 1685.0
   },
   {
    "asset": "SOL",
@@ -2963,11 +2914,11 @@
    "ema50": 69.03
   },
   {
-   "asset": "XRP",
-   "date": "2026-08-27",
-   "close": 1.4534,
-   "ema20": 1.2604,
-   "ema50": 1.1753
+   "asset": "SOL",
+   "date": "2026-12-25",
+   "close": 61.38,
+   "ema20": 60.5,
+   "ema50": 68.73
   },
   {
    "asset": "XRP",
@@ -3803,11 +3754,11 @@
    "ema50": 0.9066
   },
   {
-   "asset": "ZEC",
-   "date": "2026-08-27",
-   "close": 810.0,
-   "ema20": 657.92,
-   "ema50": 571.89
+   "asset": "XRP",
+   "date": "2026-12-25",
+   "close": 0.8191,
+   "ema20": 0.7996,
+   "ema50": 0.9031
   },
   {
    "asset": "ZEC",
@@ -4643,11 +4594,11 @@
    "ema50": 830.36
   },
   {
-   "asset": "GOLD",
-   "date": "2026-08-27",
-   "close": 4586.6,
-   "ema20": 4475.1,
-   "ema50": 4337.5
+   "asset": "ZEC",
+   "date": "2026-12-25",
+   "close": 811.3,
+   "ema20": 737.25,
+   "ema50": 829.61
   },
   {
    "asset": "GOLD",
@@ -5481,6 +5432,13 @@
    "close": 3613.1,
    "ema20": 3656.9,
    "ema50": 3747.0
+  },
+  {
+   "asset": "GOLD",
+   "date": "2026-12-25",
+   "close": 3614.4,
+   "ema20": 3652.8,
+   "ema50": 3741.8
   },
   {
    "asset": "SPX",
@@ -7164,13 +7122,6 @@
   },
   {
    "asset": "STRK",
-   "date": "2026-08-27",
-   "close": 0.02665,
-   "ema20": 0.02577,
-   "ema50": 0.02706
-  },
-  {
-   "asset": "STRK",
    "date": "2026-08-28",
    "close": 0.02467,
    "ema20": 0.02567,
@@ -8003,1684 +7954,851 @@
    "ema50": 0.04358
   },
   {
-   "asset": "PUMP",
-   "date": "2026-08-27",
-   "close": 0.004877,
-   "ema20": 0.00375,
-   "ema50": 0.002885
+   "asset": "STRK",
+   "date": "2026-12-25",
+   "close": 0.06255,
+   "ema20": 0.04876,
+   "ema50": 0.04432
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-08-28",
-   "close": 0.004629,
-   "ema20": 0.003833,
-   "ema50": 0.002953
+   "close": 0.3564,
+   "ema20": 0.3616,
+   "ema50": 0.3584
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-08-29",
-   "close": 0.005062,
-   "ema20": 0.00395,
-   "ema50": 0.003036
+   "close": 0.3532,
+   "ema20": 0.3608,
+   "ema50": 0.3582
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-08-30",
-   "close": 0.004473,
-   "ema20": 0.004,
-   "ema50": 0.003092
+   "close": 0.3441,
+   "ema20": 0.3592,
+   "ema50": 0.3576
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-08-31",
-   "close": 0.004453,
-   "ema20": 0.004043,
-   "ema50": 0.003145
+   "close": 0.3461,
+   "ema20": 0.3579,
+   "ema50": 0.3572
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-01",
-   "close": 0.004379,
-   "ema20": 0.004075,
-   "ema50": 0.003194
+   "close": 0.3406,
+   "ema20": 0.3563,
+   "ema50": 0.3565
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-02",
-   "close": 0.004089,
-   "ema20": 0.004077,
-   "ema50": 0.003229
+   "close": 0.3484,
+   "ema20": 0.3555,
+   "ema50": 0.3562
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-03",
-   "close": 0.004321,
-   "ema20": 0.0041,
-   "ema50": 0.003272
+   "close": 0.363,
+   "ema20": 0.3563,
+   "ema50": 0.3565
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-04",
-   "close": 0.004242,
-   "ema20": 0.004113,
-   "ema50": 0.00331
+   "close": 0.3576,
+   "ema20": 0.3564,
+   "ema50": 0.3565
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-05",
-   "close": 0.003841,
-   "ema20": 0.004087,
-   "ema50": 0.003331
+   "close": 0.3701,
+   "ema20": 0.3577,
+   "ema50": 0.3571
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-06",
-   "close": 0.00402,
-   "ema20": 0.004081,
-   "ema50": 0.003358
+   "close": 0.3876,
+   "ema20": 0.3605,
+   "ema50": 0.3583
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-07",
-   "close": 0.004364,
-   "ema20": 0.004108,
-   "ema50": 0.003397
+   "close": 0.3838,
+   "ema20": 0.3628,
+   "ema50": 0.3593
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-08",
-   "close": 0.004317,
-   "ema20": 0.004128,
-   "ema50": 0.003433
+   "close": 0.3747,
+   "ema20": 0.3639,
+   "ema50": 0.3599
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-09",
-   "close": 0.00409,
-   "ema20": 0.004124,
-   "ema50": 0.003459
+   "close": 0.3597,
+   "ema20": 0.3635,
+   "ema50": 0.3599
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-10",
-   "close": 0.003652,
-   "ema20": 0.004079,
-   "ema50": 0.003466
+   "close": 0.3426,
+   "ema20": 0.3615,
+   "ema50": 0.3592
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-11",
-   "close": 0.003588,
-   "ema20": 0.004032,
-   "ema50": 0.003471
+   "close": 0.3506,
+   "ema20": 0.3605,
+   "ema50": 0.3588
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-12",
-   "close": 0.003778,
-   "ema20": 0.004008,
-   "ema50": 0.003483
+   "close": 0.3487,
+   "ema20": 0.3593,
+   "ema50": 0.3584
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-13",
-   "close": 0.003472,
-   "ema20": 0.003957,
-   "ema50": 0.003483
+   "close": 0.3426,
+   "ema20": 0.3577,
+   "ema50": 0.3578
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-14",
-   "close": 0.003682,
-   "ema20": 0.003931,
-   "ema50": 0.003491
+   "close": 0.3548,
+   "ema20": 0.3575,
+   "ema50": 0.3577
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-15",
-   "close": 0.003518,
-   "ema20": 0.003892,
-   "ema50": 0.003492
+   "close": 0.3282,
+   "ema20": 0.3547,
+   "ema50": 0.3565
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-16",
-   "close": 0.003623,
-   "ema20": 0.003866,
-   "ema50": 0.003497
+   "close": 0.3475,
+   "ema20": 0.354,
+   "ema50": 0.3562
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-17",
-   "close": 0.004088,
-   "ema20": 0.003887,
-   "ema50": 0.00352
+   "close": 0.3723,
+   "ema20": 0.3557,
+   "ema50": 0.3568
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-18",
-   "close": 0.004243,
-   "ema20": 0.003921,
-   "ema50": 0.003548
+   "close": 0.3987,
+   "ema20": 0.3598,
+   "ema50": 0.3585
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-19",
-   "close": 0.004253,
-   "ema20": 0.003953,
-   "ema50": 0.003576
+   "close": 0.4203,
+   "ema20": 0.3656,
+   "ema50": 0.3609
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-20",
-   "close": 0.00423,
-   "ema20": 0.003979,
-   "ema50": 0.003602
+   "close": 0.4326,
+   "ema20": 0.372,
+   "ema50": 0.3637
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-21",
-   "close": 0.004377,
-   "ema20": 0.004017,
-   "ema50": 0.003632
+   "close": 0.4579,
+   "ema20": 0.3802,
+   "ema50": 0.3674
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-22",
-   "close": 0.004484,
-   "ema20": 0.004061,
-   "ema50": 0.003665
+   "close": 0.4413,
+   "ema20": 0.386,
+   "ema50": 0.3703
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-23",
-   "close": 0.004004,
-   "ema20": 0.004056,
-   "ema50": 0.003679
+   "close": 0.4126,
+   "ema20": 0.3885,
+   "ema50": 0.372
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-24",
-   "close": 0.003853,
-   "ema20": 0.004037,
-   "ema50": 0.003686
+   "close": 0.522,
+   "ema20": 0.4012,
+   "ema50": 0.3778
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-25",
-   "close": 0.004194,
-   "ema20": 0.004052,
-   "ema50": 0.003706
+   "close": 0.5492,
+   "ema20": 0.4153,
+   "ema50": 0.3846
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-26",
-   "close": 0.004394,
-   "ema20": 0.004084,
-   "ema50": 0.003733
+   "close": 0.5378,
+   "ema20": 0.427,
+   "ema50": 0.3906
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-27",
-   "close": 0.005155,
-   "ema20": 0.004186,
-   "ema50": 0.003788
+   "close": 0.5877,
+   "ema20": 0.4423,
+   "ema50": 0.3983
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-28",
-   "close": 0.004928,
-   "ema20": 0.004257,
-   "ema50": 0.003833
+   "close": 0.5199,
+   "ema20": 0.4497,
+   "ema50": 0.4031
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-29",
-   "close": 0.005889,
-   "ema20": 0.004412,
-   "ema50": 0.003914
+   "close": 0.502,
+   "ema20": 0.4547,
+   "ema50": 0.4069
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-09-30",
-   "close": 0.005925,
-   "ema20": 0.004556,
-   "ema50": 0.003993
+   "close": 0.4998,
+   "ema20": 0.459,
+   "ema50": 0.4106
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-01",
-   "close": 0.005826,
-   "ema20": 0.004677,
-   "ema50": 0.004064
+   "close": 0.4973,
+   "ema20": 0.4626,
+   "ema50": 0.414
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-02",
-   "close": 0.005384,
-   "ema20": 0.004745,
-   "ema50": 0.004116
+   "close": 0.4927,
+   "ema20": 0.4655,
+   "ema50": 0.4171
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-03",
-   "close": 0.00627,
-   "ema20": 0.00489,
-   "ema50": 0.004201
+   "close": 0.5016,
+   "ema20": 0.4689,
+   "ema50": 0.4204
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-04",
-   "close": 0.006521,
-   "ema20": 0.005045,
-   "ema50": 0.004292
+   "close": 0.4986,
+   "ema20": 0.4717,
+   "ema50": 0.4235
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-05",
-   "close": 0.006466,
-   "ema20": 0.005181,
-   "ema50": 0.004377
+   "close": 0.4993,
+   "ema20": 0.4744,
+   "ema50": 0.4264
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-06",
-   "close": 0.006184,
-   "ema20": 0.005276,
-   "ema50": 0.004448
+   "close": 0.4914,
+   "ema20": 0.476,
+   "ema50": 0.429
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-07",
-   "close": 0.006238,
-   "ema20": 0.005368,
-   "ema50": 0.004518
+   "close": 0.4702,
+   "ema20": 0.4754,
+   "ema50": 0.4306
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-08",
-   "close": 0.005538,
-   "ema20": 0.005384,
-   "ema50": 0.004558
+   "close": 0.4705,
+   "ema20": 0.475,
+   "ema50": 0.4322
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-09",
-   "close": 0.005461,
-   "ema20": 0.005391,
-   "ema50": 0.004593
+   "close": 0.4824,
+   "ema20": 0.4757,
+   "ema50": 0.4341
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-10",
-   "close": 0.005502,
-   "ema20": 0.005402,
-   "ema50": 0.004629
+   "close": 0.4958,
+   "ema20": 0.4776,
+   "ema50": 0.4365
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-11",
-   "close": 0.005631,
-   "ema20": 0.005424,
-   "ema50": 0.004668
+   "close": 0.5218,
+   "ema20": 0.4818,
+   "ema50": 0.4399
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-12",
-   "close": 0.00497,
-   "ema20": 0.00538,
-   "ema50": 0.00468
+   "close": 0.4696,
+   "ema20": 0.4806,
+   "ema50": 0.4411
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-13",
-   "close": 0.00502,
-   "ema20": 0.005346,
-   "ema50": 0.004693
+   "close": 0.4683,
+   "ema20": 0.4795,
+   "ema50": 0.4421
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-14",
-   "close": 0.004777,
-   "ema20": 0.005292,
-   "ema50": 0.004697
+   "close": 0.4455,
+   "ema20": 0.4762,
+   "ema50": 0.4423
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-15",
-   "close": 0.004541,
-   "ema20": 0.00522,
-   "ema50": 0.004691
+   "close": 0.4688,
+   "ema20": 0.4755,
+   "ema50": 0.4433
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-16",
-   "close": 0.004539,
-   "ema20": 0.005156,
-   "ema50": 0.004685
+   "close": 0.4543,
+   "ema20": 0.4735,
+   "ema50": 0.4437
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-17",
-   "close": 0.004344,
-   "ema20": 0.005078,
-   "ema50": 0.004671
+   "close": 0.4389,
+   "ema20": 0.4702,
+   "ema50": 0.4435
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-18",
-   "close": 0.004167,
-   "ema20": 0.004991,
-   "ema50": 0.004652
+   "close": 0.4346,
+   "ema20": 0.4668,
+   "ema50": 0.4432
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-19",
-   "close": 0.004484,
-   "ema20": 0.004943,
-   "ema50": 0.004645
+   "close": 0.4355,
+   "ema20": 0.4638,
+   "ema50": 0.4429
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-20",
-   "close": 0.004868,
-   "ema20": 0.004936,
-   "ema50": 0.004654
+   "close": 0.4535,
+   "ema20": 0.4628,
+   "ema50": 0.4433
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-21",
-   "close": 0.005131,
-   "ema20": 0.004955,
-   "ema50": 0.004672
+   "close": 0.4605,
+   "ema20": 0.4626,
+   "ema50": 0.444
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-22",
-   "close": 0.004551,
-   "ema20": 0.004916,
-   "ema50": 0.004668
+   "close": 0.4287,
+   "ema20": 0.4594,
+   "ema50": 0.4434
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-23",
-   "close": 0.004294,
-   "ema20": 0.004857,
-   "ema50": 0.004653
+   "close": 0.4189,
+   "ema20": 0.4555,
+   "ema50": 0.4424
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-24",
-   "close": 0.004315,
-   "ema20": 0.004805,
-   "ema50": 0.00464
+   "close": 0.4099,
+   "ema20": 0.4512,
+   "ema50": 0.4411
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-25",
-   "close": 0.004237,
-   "ema20": 0.004751,
-   "ema50": 0.004624
+   "close": 0.4077,
+   "ema20": 0.447,
+   "ema50": 0.4398
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-26",
-   "close": 0.004287,
-   "ema20": 0.004707,
-   "ema50": 0.004611
+   "close": 0.4159,
+   "ema20": 0.4441,
+   "ema50": 0.4389
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-27",
-   "close": 0.00436,
-   "ema20": 0.004674,
-   "ema50": 0.004601
+   "close": 0.4209,
+   "ema20": 0.4419,
+   "ema50": 0.4382
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-28",
-   "close": 0.004536,
-   "ema20": 0.004661,
-   "ema50": 0.004598
+   "close": 0.4219,
+   "ema20": 0.44,
+   "ema50": 0.4375
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-29",
-   "close": 0.003949,
-   "ema20": 0.004593,
-   "ema50": 0.004573
+   "close": 0.3806,
+   "ema20": 0.4343,
+   "ema50": 0.4353
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-30",
-   "close": 0.004173,
-   "ema20": 0.004553,
-   "ema50": 0.004557
+   "close": 0.4161,
+   "ema20": 0.4326,
+   "ema50": 0.4346
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-10-31",
-   "close": 0.004205,
-   "ema20": 0.00452,
-   "ema50": 0.004543
+   "close": 0.4102,
+   "ema20": 0.4305,
+   "ema50": 0.4336
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-01",
-   "close": 0.004189,
-   "ema20": 0.004488,
-   "ema50": 0.00453
+   "close": 0.4047,
+   "ema20": 0.428,
+   "ema50": 0.4325
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-02",
-   "close": 0.003974,
-   "ema20": 0.004439,
-   "ema50": 0.004508
+   "close": 0.3862,
+   "ema20": 0.424,
+   "ema50": 0.4307
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-03",
-   "close": 0.004326,
-   "ema20": 0.004429,
-   "ema50": 0.004501
+   "close": 0.3903,
+   "ema20": 0.4208,
+   "ema50": 0.4291
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-04",
-   "close": 0.004249,
-   "ema20": 0.004411,
-   "ema50": 0.004491
+   "close": 0.4086,
+   "ema20": 0.4196,
+   "ema50": 0.4283
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-05",
-   "close": 0.003867,
-   "ema20": 0.00436,
-   "ema50": 0.004466
+   "close": 0.3664,
+   "ema20": 0.4146,
+   "ema50": 0.4258
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-06",
-   "close": 0.003917,
-   "ema20": 0.004317,
-   "ema50": 0.004445
+   "close": 0.3709,
+   "ema20": 0.4104,
+   "ema50": 0.4237
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-07",
-   "close": 0.003723,
-   "ema20": 0.004261,
-   "ema50": 0.004416
+   "close": 0.3645,
+   "ema20": 0.406,
+   "ema50": 0.4214
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-08",
-   "close": 0.003529,
-   "ema20": 0.004191,
-   "ema50": 0.004382
+   "close": 0.3516,
+   "ema20": 0.4009,
+   "ema50": 0.4186
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-09",
-   "close": 0.003619,
-   "ema20": 0.004137,
-   "ema50": 0.004352
+   "close": 0.3742,
+   "ema20": 0.3983,
+   "ema50": 0.4169
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-10",
-   "close": 0.003507,
-   "ema20": 0.004077,
-   "ema50": 0.004319
+   "close": 0.3672,
+   "ema20": 0.3954,
+   "ema50": 0.4149
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-11",
-   "close": 0.00347,
-   "ema20": 0.004019,
-   "ema50": 0.004285
+   "close": 0.3586,
+   "ema20": 0.3919,
+   "ema50": 0.4127
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-12",
-   "close": 0.003486,
-   "ema20": 0.003968,
-   "ema50": 0.004254
+   "close": 0.353,
+   "ema20": 0.3882,
+   "ema50": 0.4104
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-13",
-   "close": 0.003448,
-   "ema20": 0.003919,
-   "ema50": 0.004222
+   "close": 0.3391,
+   "ema20": 0.3835,
+   "ema50": 0.4076
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-14",
-   "close": 0.002917,
-   "ema20": 0.003823,
-   "ema50": 0.004171
+   "close": 0.2979,
+   "ema20": 0.3753,
+   "ema50": 0.4033
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-15",
-   "close": 0.002971,
-   "ema20": 0.003742,
-   "ema50": 0.004124
+   "close": 0.3119,
+   "ema20": 0.3693,
+   "ema50": 0.3997
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-16",
-   "close": 0.002837,
-   "ema20": 0.003656,
-   "ema50": 0.004074
+   "close": 0.3074,
+   "ema20": 0.3634,
+   "ema50": 0.3961
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-17",
-   "close": 0.002818,
-   "ema20": 0.003576,
-   "ema50": 0.004024
+   "close": 0.3121,
+   "ema20": 0.3585,
+   "ema50": 0.3928
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-18",
-   "close": 0.002599,
-   "ema20": 0.003483,
-   "ema50": 0.003968
+   "close": 0.2981,
+   "ema20": 0.3528,
+   "ema50": 0.3891
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-19",
-   "close": 0.002648,
-   "ema20": 0.003403,
-   "ema50": 0.003917
+   "close": 0.2981,
+   "ema20": 0.3476,
+   "ema50": 0.3855
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-20",
-   "close": 0.002429,
-   "ema20": 0.003311,
-   "ema50": 0.003858
+   "close": 0.282,
+   "ema20": 0.3413,
+   "ema50": 0.3815
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-21",
-   "close": 0.002354,
-   "ema20": 0.00322,
-   "ema50": 0.003799
+   "close": 0.2823,
+   "ema20": 0.3357,
+   "ema50": 0.3776
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-22",
-   "close": 0.002604,
-   "ema20": 0.003161,
-   "ema50": 0.003753
+   "close": 0.2836,
+   "ema20": 0.3307,
+   "ema50": 0.3739
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-23",
-   "close": 0.002534,
-   "ema20": 0.003101,
-   "ema50": 0.003705
+   "close": 0.2894,
+   "ema20": 0.3268,
+   "ema50": 0.3706
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-24",
-   "close": 0.002446,
-   "ema20": 0.003039,
-   "ema50": 0.003655
+   "close": 0.2784,
+   "ema20": 0.3222,
+   "ema50": 0.367
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-25",
-   "close": 0.002579,
-   "ema20": 0.002995,
-   "ema50": 0.003613
+   "close": 0.2828,
+   "ema20": 0.3184,
+   "ema50": 0.3637
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-26",
-   "close": 0.002583,
-   "ema20": 0.002956,
-   "ema50": 0.003573
+   "close": 0.2874,
+   "ema20": 0.3155,
+   "ema50": 0.3607
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-27",
-   "close": 0.0026,
-   "ema20": 0.002922,
-   "ema50": 0.003535
+   "close": 0.2875,
+   "ema20": 0.3128,
+   "ema50": 0.3578
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-28",
-   "close": 0.002545,
-   "ema20": 0.002886,
-   "ema50": 0.003496
+   "close": 0.2869,
+   "ema20": 0.3103,
+   "ema50": 0.355
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-29",
-   "close": 0.00267,
-   "ema20": 0.002865,
-   "ema50": 0.003463
+   "close": 0.278,
+   "ema20": 0.3073,
+   "ema50": 0.352
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-11-30",
-   "close": 0.002807,
-   "ema20": 0.00286,
-   "ema50": 0.003438
+   "close": 0.2799,
+   "ema20": 0.3047,
+   "ema50": 0.3492
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-12-01",
-   "close": 0.002888,
-   "ema20": 0.002863,
-   "ema50": 0.003416
+   "close": 0.2807,
+   "ema20": 0.3024,
+   "ema50": 0.3465
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-12-02",
-   "close": 0.002826,
-   "ema20": 0.002859,
-   "ema50": 0.003393
+   "close": 0.2762,
+   "ema20": 0.2999,
+   "ema50": 0.3437
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-12-03",
-   "close": 0.002597,
-   "ema20": 0.002834,
-   "ema50": 0.003362
+   "close": 0.2669,
+   "ema20": 0.2967,
+   "ema50": 0.3407
   },
   {
-   "asset": "PUMP",
+   "asset": "ONDO",
    "date": "2026-12-04",
-   "close": 0.002205,
-   "ema20": 0.002774,
-   "ema50": 0.003316
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-05",
-   "close": 0.002203,
-   "ema20": 0.00272,
-   "ema50": 0.003273
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-06",
-   "close": 0.002368,
-   "ema20": 0.002686,
-   "ema50": 0.003237
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-07",
-   "close": 0.002327,
-   "ema20": 0.002652,
-   "ema50": 0.003202
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-08",
-   "close": 0.002375,
-   "ema20": 0.002626,
-   "ema50": 0.003169
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-09",
-   "close": 0.002504,
-   "ema20": 0.002614,
-   "ema50": 0.003143
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-10",
-   "close": 0.002384,
-   "ema20": 0.002592,
-   "ema50": 0.003113
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-11",
-   "close": 0.002351,
-   "ema20": 0.002569,
-   "ema50": 0.003083
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-12",
-   "close": 0.002358,
-   "ema20": 0.002549,
-   "ema50": 0.003055
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-13",
-   "close": 0.002422,
-   "ema20": 0.002537,
-   "ema50": 0.00303
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-14",
-   "close": 0.002318,
-   "ema20": 0.002516,
-   "ema50": 0.003002
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-15",
-   "close": 0.002307,
-   "ema20": 0.002496,
-   "ema50": 0.002975
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-16",
-   "close": 0.002424,
-   "ema20": 0.002489,
-   "ema50": 0.002953
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-17",
-   "close": 0.002529,
-   "ema20": 0.002493,
-   "ema50": 0.002937
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-18",
-   "close": 0.002745,
-   "ema20": 0.002517,
-   "ema50": 0.002929
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-19",
-   "close": 0.002902,
-   "ema20": 0.002554,
-   "ema50": 0.002928
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-20",
-   "close": 0.002804,
-   "ema20": 0.002578,
-   "ema50": 0.002923
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-21",
-   "close": 0.002595,
-   "ema20": 0.002579,
-   "ema50": 0.00291
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-22",
-   "close": 0.002629,
-   "ema20": 0.002584,
-   "ema50": 0.002899
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-23",
-   "close": 0.002794,
-   "ema20": 0.002604,
-   "ema50": 0.002895
-  },
-  {
-   "asset": "PUMP",
-   "date": "2026-12-24",
-   "close": 0.003185,
-   "ema20": 0.002659,
-   "ema50": 0.002907
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-08-27",
-   "close": 0.1701,
-   "ema20": 0.122,
-   "ema50": 0.1036
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-08-28",
-   "close": 0.1624,
-   "ema20": 0.1259,
-   "ema50": 0.1059
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-08-29",
-   "close": 0.1596,
-   "ema20": 0.1291,
-   "ema50": 0.108
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-08-30",
-   "close": 0.1482,
-   "ema20": 0.1309,
-   "ema50": 0.1096
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-08-31",
-   "close": 0.1495,
-   "ema20": 0.1327,
-   "ema50": 0.1112
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-01",
-   "close": 0.1594,
-   "ema20": 0.1352,
-   "ema50": 0.1131
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-02",
-   "close": 0.1492,
-   "ema20": 0.1365,
-   "ema50": 0.1145
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-03",
-   "close": 0.1684,
-   "ema20": 0.1396,
-   "ema50": 0.1166
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-04",
-   "close": 0.1628,
-   "ema20": 0.1418,
-   "ema50": 0.1184
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-05",
-   "close": 0.1719,
-   "ema20": 0.1447,
-   "ema50": 0.1205
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-06",
-   "close": 0.1762,
-   "ema20": 0.1477,
-   "ema50": 0.1227
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-07",
-   "close": 0.1642,
-   "ema20": 0.1492,
-   "ema50": 0.1243
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-08",
-   "close": 0.1592,
-   "ema20": 0.1502,
-   "ema50": 0.1257
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-09",
-   "close": 0.1521,
-   "ema20": 0.1504,
-   "ema50": 0.1267
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-10",
-   "close": 0.1429,
-   "ema20": 0.1497,
-   "ema50": 0.1273
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-11",
-   "close": 0.1404,
-   "ema20": 0.1488,
-   "ema50": 0.1279
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-12",
-   "close": 0.1424,
-   "ema20": 0.1482,
-   "ema50": 0.1284
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-13",
-   "close": 0.1361,
-   "ema20": 0.147,
-   "ema50": 0.1287
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-14",
-   "close": 0.1432,
-   "ema20": 0.1467,
-   "ema50": 0.1293
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-15",
-   "close": 0.1396,
-   "ema20": 0.146,
-   "ema50": 0.1297
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-16",
-   "close": 0.1489,
-   "ema20": 0.1463,
-   "ema50": 0.1305
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-17",
-   "close": 0.1546,
-   "ema20": 0.1471,
-   "ema50": 0.1314
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-18",
-   "close": 0.1684,
-   "ema20": 0.1491,
-   "ema50": 0.1329
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-19",
-   "close": 0.2043,
-   "ema20": 0.1543,
-   "ema50": 0.1357
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-20",
-   "close": 0.2169,
-   "ema20": 0.1603,
-   "ema50": 0.1388
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-21",
-   "close": 0.2127,
-   "ema20": 0.1653,
-   "ema50": 0.1417
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-22",
-   "close": 0.2165,
-   "ema20": 0.1702,
-   "ema50": 0.1447
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-23",
-   "close": 0.2061,
-   "ema20": 0.1736,
-   "ema50": 0.1471
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-24",
-   "close": 0.2246,
-   "ema20": 0.1785,
-   "ema50": 0.1501
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-25",
-   "close": 0.268,
-   "ema20": 0.187,
-   "ema50": 0.1547
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-26",
-   "close": 0.2696,
-   "ema20": 0.1948,
-   "ema50": 0.1592
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-27",
-   "close": 0.2725,
-   "ema20": 0.2022,
-   "ema50": 0.1637
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-28",
-   "close": 0.2566,
-   "ema20": 0.2074,
-   "ema50": 0.1673
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-29",
-   "close": 0.2484,
-   "ema20": 0.2113,
-   "ema50": 0.1705
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-09-30",
-   "close": 0.2649,
-   "ema20": 0.2164,
-   "ema50": 0.1742
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-01",
-   "close": 0.2432,
-   "ema20": 0.219,
-   "ema50": 0.1769
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-02",
-   "close": 0.2324,
-   "ema20": 0.2203,
-   "ema50": 0.1791
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-03",
-   "close": 0.2392,
-   "ema20": 0.2221,
-   "ema50": 0.1814
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-04",
-   "close": 0.2414,
-   "ema20": 0.2239,
-   "ema50": 0.1838
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-05",
-   "close": 0.2494,
-   "ema20": 0.2263,
-   "ema50": 0.1864
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-06",
-   "close": 0.2403,
-   "ema20": 0.2277,
-   "ema50": 0.1885
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-07",
    "close": 0.2264,
-   "ema20": 0.2275,
-   "ema50": 0.19
+   "ema20": 0.29,
+   "ema50": 0.3362
   },
   {
-   "asset": "ENA",
-   "date": "2026-10-08",
-   "close": 0.2066,
-   "ema20": 0.2255,
-   "ema50": 0.1906
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-09",
-   "close": 0.2151,
-   "ema20": 0.2246,
-   "ema50": 0.1916
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-10",
-   "close": 0.2206,
-   "ema20": 0.2242,
-   "ema50": 0.1927
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-11",
-   "close": 0.2375,
-   "ema20": 0.2254,
-   "ema50": 0.1945
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-12",
-   "close": 0.2059,
-   "ema20": 0.2236,
-   "ema50": 0.1949
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-13",
-   "close": 0.2095,
-   "ema20": 0.2222,
-   "ema50": 0.1955
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-14",
-   "close": 0.1958,
-   "ema20": 0.2197,
-   "ema50": 0.1955
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-15",
-   "close": 0.205,
-   "ema20": 0.2183,
-   "ema50": 0.1959
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-16",
-   "close": 0.1989,
-   "ema20": 0.2165,
-   "ema50": 0.196
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-17",
-   "close": 0.1883,
-   "ema20": 0.2138,
-   "ema50": 0.1957
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-18",
-   "close": 0.1884,
-   "ema20": 0.2114,
-   "ema50": 0.1954
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-19",
-   "close": 0.1893,
-   "ema20": 0.2093,
-   "ema50": 0.1952
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-20",
-   "close": 0.1961,
-   "ema20": 0.208,
-   "ema50": 0.1952
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-21",
-   "close": 0.2138,
-   "ema20": 0.2086,
-   "ema50": 0.1959
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-22",
-   "close": 0.1983,
-   "ema20": 0.2076,
-   "ema50": 0.196
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-23",
-   "close": 0.1992,
-   "ema20": 0.2068,
-   "ema50": 0.1962
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-24",
-   "close": 0.1954,
-   "ema20": 0.2057,
-   "ema50": 0.1961
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-25",
-   "close": 0.2069,
-   "ema20": 0.2058,
-   "ema50": 0.1965
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-26",
-   "close": 0.2072,
-   "ema20": 0.2059,
-   "ema50": 0.197
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-27",
-   "close": 0.2087,
-   "ema20": 0.2062,
-   "ema50": 0.1974
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-28",
-   "close": 0.2097,
-   "ema20": 0.2065,
-   "ema50": 0.1979
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-29",
-   "close": 0.1755,
-   "ema20": 0.2036,
-   "ema50": 0.197
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-30",
-   "close": 0.1902,
-   "ema20": 0.2023,
-   "ema50": 0.1968
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-10-31",
-   "close": 0.1889,
-   "ema20": 0.201,
-   "ema50": 0.1965
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-01",
-   "close": 0.1832,
-   "ema20": 0.1993,
-   "ema50": 0.1959
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-02",
-   "close": 0.1707,
-   "ema20": 0.1966,
-   "ema50": 0.1949
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-03",
-   "close": 0.1748,
-   "ema20": 0.1945,
-   "ema50": 0.1942
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-04",
-   "close": 0.181,
-   "ema20": 0.1932,
-   "ema50": 0.1936
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-05",
-   "close": 0.1603,
-   "ema20": 0.1901,
-   "ema50": 0.1923
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-06",
-   "close": 0.1637,
-   "ema20": 0.1876,
-   "ema50": 0.1912
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-07",
-   "close": 0.1588,
-   "ema20": 0.1848,
-   "ema50": 0.1899
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-08",
-   "close": 0.1488,
-   "ema20": 0.1814,
-   "ema50": 0.1883
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-09",
-   "close": 0.1534,
-   "ema20": 0.1787,
-   "ema50": 0.187
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-10",
-   "close": 0.1501,
-   "ema20": 0.176,
-   "ema50": 0.1855
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-11",
-   "close": 0.1456,
-   "ema20": 0.1731,
-   "ema50": 0.1839
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-12",
-   "close": 0.1404,
-   "ema20": 0.17,
-   "ema50": 0.1822
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-13",
-   "close": 0.1345,
-   "ema20": 0.1666,
-   "ema50": 0.1804
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-14",
-   "close": 0.1151,
-   "ema20": 0.1617,
-   "ema50": 0.1778
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-15",
-   "close": 0.1214,
-   "ema20": 0.1579,
-   "ema50": 0.1756
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-16",
-   "close": 0.1148,
-   "ema20": 0.1538,
-   "ema50": 0.1732
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-17",
-   "close": 0.1181,
-   "ema20": 0.1504,
-   "ema50": 0.171
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-18",
-   "close": 0.112,
-   "ema20": 0.1467,
-   "ema50": 0.1687
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-19",
-   "close": 0.1049,
-   "ema20": 0.1427,
-   "ema50": 0.1662
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-20",
-   "close": 0.0991,
-   "ema20": 0.1386,
-   "ema50": 0.1636
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-21",
-   "close": 0.0986,
-   "ema20": 0.1348,
-   "ema50": 0.161
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-22",
-   "close": 0.1013,
-   "ema20": 0.1316,
-   "ema50": 0.1587
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-23",
-   "close": 0.1012,
-   "ema20": 0.1287,
-   "ema50": 0.1564
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-24",
-   "close": 0.0983,
-   "ema20": 0.1258,
-   "ema50": 0.1542
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-25",
-   "close": 0.1009,
-   "ema20": 0.1234,
-   "ema50": 0.1521
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-26",
-   "close": 0.1003,
-   "ema20": 0.1212,
-   "ema50": 0.15
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-27",
-   "close": 0.1042,
-   "ema20": 0.1196,
-   "ema50": 0.1483
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-28",
-   "close": 0.1011,
-   "ema20": 0.1178,
-   "ema50": 0.1464
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-29",
-   "close": 0.0996,
-   "ema20": 0.1161,
-   "ema50": 0.1446
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-11-30",
-   "close": 0.104,
-   "ema20": 0.115,
-   "ema50": 0.143
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-12-01",
-   "close": 0.1054,
-   "ema20": 0.114,
-   "ema50": 0.1415
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-12-02",
-   "close": 0.1048,
-   "ema20": 0.1132,
-   "ema50": 0.1401
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-12-03",
-   "close": 0.102,
-   "ema20": 0.1121,
-   "ema50": 0.1386
-  },
-  {
-   "asset": "ENA",
-   "date": "2026-12-04",
-   "close": 0.0852,
-   "ema20": 0.1095,
-   "ema50": 0.1365
-  },
-  {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-05",
-   "close": 0.0885,
-   "ema20": 0.1075,
-   "ema50": 0.1346
+   "close": 0.2234,
+   "ema20": 0.2837,
+   "ema50": 0.3318
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-06",
-   "close": 0.0918,
-   "ema20": 0.106,
-   "ema50": 0.1329
+   "close": 0.2306,
+   "ema20": 0.2786,
+   "ema50": 0.3278
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-07",
-   "close": 0.0883,
-   "ema20": 0.1043,
-   "ema50": 0.1312
+   "close": 0.2258,
+   "ema20": 0.2736,
+   "ema50": 0.3238
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-08",
-   "close": 0.1098,
-   "ema20": 0.1049,
-   "ema50": 0.1303
+   "close": 0.2251,
+   "ema20": 0.269,
+   "ema50": 0.32
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-09",
-   "close": 0.1002,
-   "ema20": 0.1044,
-   "ema50": 0.1291
+   "close": 0.232,
+   "ema20": 0.2655,
+   "ema50": 0.3165
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-10",
-   "close": 0.0931,
-   "ema20": 0.1033,
-   "ema50": 0.1277
+   "close": 0.221,
+   "ema20": 0.2612,
+   "ema50": 0.3128
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-11",
-   "close": 0.0964,
-   "ema20": 0.1027,
-   "ema50": 0.1265
+   "close": 0.2173,
+   "ema20": 0.257,
+   "ema50": 0.309
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-12",
-   "close": 0.097,
-   "ema20": 0.1021,
-   "ema50": 0.1253
+   "close": 0.214,
+   "ema20": 0.2529,
+   "ema50": 0.3053
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-13",
-   "close": 0.1009,
-   "ema20": 0.102,
-   "ema50": 0.1244
+   "close": 0.2136,
+   "ema20": 0.2492,
+   "ema50": 0.3017
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-14",
-   "close": 0.0993,
-   "ema20": 0.1018,
-   "ema50": 0.1234
+   "close": 0.2036,
+   "ema20": 0.2449,
+   "ema50": 0.2979
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-15",
-   "close": 0.0968,
-   "ema20": 0.1013,
-   "ema50": 0.1224
+   "close": 0.2002,
+   "ema20": 0.2406,
+   "ema50": 0.294
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-16",
-   "close": 0.1021,
-   "ema20": 0.1014,
-   "ema50": 0.1216
+   "close": 0.1995,
+   "ema20": 0.2367,
+   "ema50": 0.2903
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-17",
-   "close": 0.1158,
-   "ema20": 0.1027,
-   "ema50": 0.1213
+   "close": 0.2062,
+   "ema20": 0.2338,
+   "ema50": 0.287
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-18",
-   "close": 0.1205,
-   "ema20": 0.1044,
-   "ema50": 0.1213
+   "close": 0.217,
+   "ema20": 0.2322,
+   "ema50": 0.2843
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-19",
-   "close": 0.1333,
-   "ema20": 0.1072,
-   "ema50": 0.1218
+   "close": 0.2231,
+   "ema20": 0.2313,
+   "ema50": 0.2819
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-20",
-   "close": 0.1252,
-   "ema20": 0.1089,
-   "ema50": 0.1219
+   "close": 0.1883,
+   "ema20": 0.2272,
+   "ema50": 0.2782
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-21",
-   "close": 0.1219,
-   "ema20": 0.1101,
-   "ema50": 0.1219
+   "close": 0.1478,
+   "ema20": 0.2197,
+   "ema50": 0.2731
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-22",
-   "close": 0.1219,
-   "ema20": 0.1113,
-   "ema50": 0.1219
+   "close": 0.1573,
+   "ema20": 0.2137,
+   "ema50": 0.2686
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-23",
-   "close": 0.1261,
-   "ema20": 0.1127,
-   "ema50": 0.1221
+   "close": 0.1617,
+   "ema20": 0.2088,
+   "ema50": 0.2644
   },
   {
-   "asset": "ENA",
+   "asset": "ONDO",
    "date": "2026-12-24",
-   "close": 0.131,
-   "ema20": 0.1144,
-   "ema50": 0.1224
+   "close": 0.1646,
+   "ema20": 0.2046,
+   "ema50": 0.2604
+  },
+  {
+   "asset": "ONDO",
+   "date": "2026-12-25",
+   "close": 0.1594,
+   "ema20": 0.2003,
+   "ema50": 0.2565
   }
  ],
  "correlations": [
@@ -9707,7 +8825,7 @@
   {
    "a": "BTC",
    "b": "ZEC",
-   "corr": 0.21
+   "corr": 0.2
   },
   {
    "a": "BTC",
@@ -9731,13 +8849,8 @@
   },
   {
    "a": "BTC",
-   "b": "PUMP",
-   "corr": 0.79
-  },
-  {
-   "a": "BTC",
-   "b": "ENA",
-   "corr": 0.42
+   "b": "ONDO",
+   "corr": 0.57
   },
   {
    "a": "ETH",
@@ -9752,7 +8865,7 @@
   {
    "a": "ETH",
    "b": "SOL",
-   "corr": 0.9
+   "corr": 0.89
   },
   {
    "a": "ETH",
@@ -9767,7 +8880,7 @@
   {
    "a": "ETH",
    "b": "GOLD",
-   "corr": 0.15
+   "corr": 0.14
   },
   {
    "a": "ETH",
@@ -9782,17 +8895,12 @@
   {
    "a": "ETH",
    "b": "STRK",
-   "corr": -0.19
+   "corr": -0.2
   },
   {
    "a": "ETH",
-   "b": "PUMP",
-   "corr": 0.76
-  },
-  {
-   "a": "ETH",
-   "b": "ENA",
-   "corr": 0.44
+   "b": "ONDO",
+   "corr": 0.64
   },
   {
    "a": "SOL",
@@ -9802,7 +8910,7 @@
   {
    "a": "SOL",
    "b": "ETH",
-   "corr": 0.9
+   "corr": 0.89
   },
   {
    "a": "SOL",
@@ -9822,7 +8930,7 @@
   {
    "a": "SOL",
    "b": "GOLD",
-   "corr": 0.14
+   "corr": 0.13
   },
   {
    "a": "SOL",
@@ -9837,17 +8945,12 @@
   {
    "a": "SOL",
    "b": "STRK",
-   "corr": 0.03
+   "corr": 0.02
   },
   {
    "a": "SOL",
-   "b": "PUMP",
-   "corr": 0.82
-  },
-  {
-   "a": "SOL",
-   "b": "ENA",
-   "corr": 0.6
+   "b": "ONDO",
+   "corr": 0.62
   },
   {
    "a": "XRP",
@@ -9872,12 +8975,12 @@
   {
    "a": "XRP",
    "b": "ZEC",
-   "corr": 0.16
+   "corr": 0.15
   },
   {
    "a": "XRP",
    "b": "GOLD",
-   "corr": 0.03
+   "corr": 0.02
   },
   {
    "a": "XRP",
@@ -9892,22 +8995,17 @@
   {
    "a": "XRP",
    "b": "STRK",
-   "corr": -0.04
+   "corr": -0.05
   },
   {
    "a": "XRP",
-   "b": "PUMP",
-   "corr": 0.85
-  },
-  {
-   "a": "XRP",
-   "b": "ENA",
-   "corr": 0.56
+   "b": "ONDO",
+   "corr": 0.64
   },
   {
    "a": "ZEC",
    "b": "BTC",
-   "corr": 0.21
+   "corr": 0.2
   },
   {
    "a": "ZEC",
@@ -9922,7 +9020,7 @@
   {
    "a": "ZEC",
    "b": "XRP",
-   "corr": 0.16
+   "corr": 0.15
   },
   {
    "a": "ZEC",
@@ -9951,13 +9049,8 @@
   },
   {
    "a": "ZEC",
-   "b": "PUMP",
-   "corr": 0.27
-  },
-  {
-   "a": "ZEC",
-   "b": "ENA",
-   "corr": 0.17
+   "b": "ONDO",
+   "corr": 0.32
   },
   {
    "a": "GOLD",
@@ -9967,17 +9060,17 @@
   {
    "a": "GOLD",
    "b": "ETH",
-   "corr": 0.15
-  },
-  {
-   "a": "GOLD",
-   "b": "SOL",
    "corr": 0.14
   },
   {
    "a": "GOLD",
+   "b": "SOL",
+   "corr": 0.13
+  },
+  {
+   "a": "GOLD",
    "b": "XRP",
-   "corr": 0.03
+   "corr": 0.02
   },
   {
    "a": "GOLD",
@@ -10006,13 +9099,8 @@
   },
   {
    "a": "GOLD",
-   "b": "PUMP",
-   "corr": 0.02
-  },
-  {
-   "a": "GOLD",
-   "b": "ENA",
-   "corr": -0.05
+   "b": "ONDO",
+   "corr": 0.09
   },
   {
    "a": "SPX",
@@ -10061,13 +9149,8 @@
   },
   {
    "a": "SPX",
-   "b": "PUMP",
-   "corr": 0.52
-  },
-  {
-   "a": "SPX",
-   "b": "ENA",
-   "corr": 0.54
+   "b": "ONDO",
+   "corr": 0.23
   },
   {
    "a": "NDX",
@@ -10116,13 +9199,8 @@
   },
   {
    "a": "NDX",
-   "b": "PUMP",
-   "corr": 0.51
-  },
-  {
-   "a": "NDX",
-   "b": "ENA",
-   "corr": 0.54
+   "b": "ONDO",
+   "corr": 0.28
   },
   {
    "a": "STRK",
@@ -10132,17 +9210,17 @@
   {
    "a": "STRK",
    "b": "ETH",
-   "corr": -0.19
+   "corr": -0.2
   },
   {
    "a": "STRK",
    "b": "SOL",
-   "corr": 0.03
+   "corr": 0.02
   },
   {
    "a": "STRK",
    "b": "XRP",
-   "corr": -0.04
+   "corr": -0.05
   },
   {
    "a": "STRK",
@@ -10171,122 +9249,57 @@
   },
   {
    "a": "STRK",
-   "b": "PUMP",
-   "corr": -0.03
+   "b": "ONDO",
+   "corr": 0.04
   },
   {
-   "a": "STRK",
-   "b": "ENA",
-   "corr": 0.05
-  },
-  {
-   "a": "PUMP",
+   "a": "ONDO",
    "b": "BTC",
-   "corr": 0.79
+   "corr": 0.57
   },
   {
-   "a": "PUMP",
+   "a": "ONDO",
    "b": "ETH",
-   "corr": 0.76
+   "corr": 0.64
   },
   {
-   "a": "PUMP",
+   "a": "ONDO",
    "b": "SOL",
-   "corr": 0.82
+   "corr": 0.62
   },
   {
-   "a": "PUMP",
+   "a": "ONDO",
    "b": "XRP",
-   "corr": 0.85
+   "corr": 0.64
   },
   {
-   "a": "PUMP",
+   "a": "ONDO",
    "b": "ZEC",
-   "corr": 0.27
+   "corr": 0.32
   },
   {
-   "a": "PUMP",
+   "a": "ONDO",
    "b": "GOLD",
-   "corr": 0.02
+   "corr": 0.09
   },
   {
-   "a": "PUMP",
+   "a": "ONDO",
    "b": "SPX",
-   "corr": 0.52
+   "corr": 0.23
   },
   {
-   "a": "PUMP",
+   "a": "ONDO",
    "b": "NDX",
-   "corr": 0.51
+   "corr": 0.28
   },
   {
-   "a": "PUMP",
+   "a": "ONDO",
    "b": "STRK",
-   "corr": -0.03
+   "corr": 0.04
   },
   {
-   "a": "PUMP",
-   "b": "PUMP",
-   "corr": 1.0
-  },
-  {
-   "a": "PUMP",
-   "b": "ENA",
-   "corr": 0.59
-  },
-  {
-   "a": "ENA",
-   "b": "BTC",
-   "corr": 0.42
-  },
-  {
-   "a": "ENA",
-   "b": "ETH",
-   "corr": 0.44
-  },
-  {
-   "a": "ENA",
-   "b": "SOL",
-   "corr": 0.6
-  },
-  {
-   "a": "ENA",
-   "b": "XRP",
-   "corr": 0.56
-  },
-  {
-   "a": "ENA",
-   "b": "ZEC",
-   "corr": 0.17
-  },
-  {
-   "a": "ENA",
-   "b": "GOLD",
-   "corr": -0.05
-  },
-  {
-   "a": "ENA",
-   "b": "SPX",
-   "corr": 0.54
-  },
-  {
-   "a": "ENA",
-   "b": "NDX",
-   "corr": 0.54
-  },
-  {
-   "a": "ENA",
-   "b": "STRK",
-   "corr": 0.05
-  },
-  {
-   "a": "ENA",
-   "b": "PUMP",
-   "corr": 0.59
-  },
-  {
-   "a": "ENA",
-   "b": "ENA",
+   "a": "ONDO",
+   "b": "ONDO",
    "corr": 1.0
   }
  ],
@@ -10366,11 +9379,11 @@
   {
    "factor": "STABLE",
    "label": "Stablecoin supply (USDT + USDC)",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "level": 239.2,
    "unit": "$bn",
-   "chg_1d": 0.35,
-   "chg_5d": -0.65,
+   "chg_1d": 0.03,
+   "chg_5d": -0.03,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -10378,11 +9391,11 @@
   {
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
-   "as_of": "2026-12-25",
-   "level": 2.44,
+   "as_of": "2026-12-26",
+   "level": 2.39,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": 11.6,
+   "chg_5d": 5.4,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
    "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
@@ -11531,15 +10544,15 @@
    "range_7d_low": 46358.0,
    "range_7d_high": 51409.0,
    "due_7d": "2026-12-31",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 49907.12,
+   "up_1d": true,
+   "in_range_1d": true,
+   "brier_1d": 0.3249,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-25-ETH",
@@ -11555,15 +10568,15 @@
    "range_7d_low": 1446.0,
    "range_7d_high": 1659.0,
    "due_7d": "2026-12-31",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 1589.23,
+   "up_1d": true,
+   "in_range_1d": true,
+   "brier_1d": 0.2601,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-25-SOL",
@@ -11579,15 +10592,15 @@
    "range_7d_low": 56.05,
    "range_7d_high": 65.27,
    "due_7d": "2026-12-31",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 61.38,
+   "up_1d": true,
+   "in_range_1d": true,
+   "brier_1d": 0.2809,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-25-XRP",
@@ -11603,15 +10616,15 @@
    "range_7d_low": 0.7481,
    "range_7d_high": 0.8451,
    "due_7d": "2026-12-31",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 0.8191,
+   "up_1d": true,
+   "in_range_1d": true,
+   "brier_1d": 0.3025,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-25-ZEC",
@@ -11627,15 +10640,15 @@
    "range_7d_low": 692.93,
    "range_7d_high": 948.42,
    "due_7d": "2026-12-31",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 811.3,
+   "up_1d": true,
+   "in_range_1d": true,
+   "brier_1d": 0.2916,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-25-GOLD",
@@ -11651,15 +10664,15 @@
    "range_7d_low": 3480.6,
    "range_7d_high": 3730.4,
    "due_7d": "2026-12-31",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 3614.36,
+   "up_1d": true,
+   "in_range_1d": true,
+   "brier_1d": 0.2704,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-25-SPX",
@@ -11723,15 +10736,15 @@
    "range_7d_low": 0.0576,
    "range_7d_high": 0.07403,
    "due_7d": "2026-12-31",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 0.06255,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.1936,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-25-PUMP",
@@ -11747,15 +10760,15 @@
    "range_7d_low": 0.002779,
    "range_7d_high": 0.003665,
    "due_7d": "2026-12-31",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 0.003177,
+   "up_1d": false,
+   "in_range_1d": true,
+   "brier_1d": 0.1936,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2026-12-25-ENA",
@@ -11771,6 +10784,246 @@
    "range_7d_low": 0.1119,
    "range_7d_high": 0.1484,
    "due_7d": "2026-12-31",
+   "close_1d": 0.1299,
+   "up_1d": false,
+   "in_range_1d": true,
+   "brier_1d": 0.2116,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "1-day scored"
+  },
+  {
+   "id": "2026-12-26-BTC",
+   "made_on": "2026-12-26",
+   "asset": "BTC",
+   "base_date": "2026-12-25",
+   "base_price": 49907.0,
+   "p_up_1d": 43,
+   "range_1d_low": 48904.0,
+   "range_1d_high": 50711.0,
+   "due_1d": "2026-12-26",
+   "p_up_7d": 50,
+   "range_7d_low": 47012.0,
+   "range_7d_high": 52184.0,
+   "due_7d": "2027-01-01",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-26-ETH",
+   "made_on": "2026-12-26",
+   "asset": "ETH",
+   "base_date": "2026-12-25",
+   "base_price": 1589.0,
+   "p_up_1d": 49,
+   "range_1d_low": 1547.0,
+   "range_1d_high": 1623.0,
+   "due_1d": "2026-12-26",
+   "p_up_7d": 57,
+   "range_7d_low": 1472.0,
+   "range_7d_high": 1689.0,
+   "due_7d": "2027-01-01",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-26-SOL",
+   "made_on": "2026-12-26",
+   "asset": "SOL",
+   "base_date": "2026-12-25",
+   "base_price": 61.38,
+   "p_up_1d": 47,
+   "range_1d_low": 59.6,
+   "range_1d_high": 63.12,
+   "due_1d": "2026-12-26",
+   "p_up_7d": 46,
+   "range_7d_low": 56.2,
+   "range_7d_high": 65.44,
+   "due_7d": "2027-01-01",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-26-XRP",
+   "made_on": "2026-12-26",
+   "asset": "XRP",
+   "base_date": "2026-12-25",
+   "base_price": 0.8191,
+   "p_up_1d": 45,
+   "range_1d_low": 0.7975,
+   "range_1d_high": 0.8363,
+   "due_1d": "2026-12-26",
+   "p_up_7d": 35,
+   "range_7d_low": 0.7556,
+   "range_7d_high": 0.854,
+   "due_7d": "2027-01-01",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-26-ZEC",
+   "made_on": "2026-12-26",
+   "asset": "ZEC",
+   "base_date": "2026-12-25",
+   "base_price": 811.3,
+   "p_up_1d": 46,
+   "range_1d_low": 763.65,
+   "range_1d_high": 861.97,
+   "due_1d": "2026-12-26",
+   "p_up_7d": 47,
+   "range_7d_low": 695.67,
+   "range_7d_high": 953.69,
+   "due_7d": "2027-01-01",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-26-GOLD",
+   "made_on": "2026-12-26",
+   "asset": "GOLD",
+   "base_date": "2026-12-25",
+   "base_price": 3614.4,
+   "p_up_1d": 48,
+   "range_1d_low": 3570.7,
+   "range_1d_high": 3659.1,
+   "due_1d": "2026-12-26",
+   "p_up_7d": 55,
+   "range_7d_low": 3481.8,
+   "range_7d_high": 3731.3,
+   "due_7d": "2027-01-01",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-26-SPX",
+   "made_on": "2026-12-26",
+   "asset": "SPX",
+   "base_date": "2026-12-24",
+   "base_price": 7430.9,
+   "p_up_1d": 52,
+   "range_1d_low": 7378.4,
+   "range_1d_high": 7490.2,
+   "due_1d": "2026-12-28",
+   "p_up_7d": 56,
+   "range_7d_low": 7300.1,
+   "range_7d_high": 7580.1,
+   "due_7d": "2027-01-04",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-26-NDX",
+   "made_on": "2026-12-26",
+   "asset": "NDX",
+   "base_date": "2026-12-24",
+   "base_price": 28003.5,
+   "p_up_1d": 53,
+   "range_1d_low": 27621.2,
+   "range_1d_high": 28364.1,
+   "due_1d": "2026-12-28",
+   "p_up_7d": 58,
+   "range_7d_low": 27292.8,
+   "range_7d_high": 28984.7,
+   "due_7d": "2027-01-04",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-26-STRK",
+   "made_on": "2026-12-26",
+   "asset": "STRK",
+   "base_date": "2026-12-25",
+   "base_price": 0.06255,
+   "p_up_1d": 44,
+   "range_1d_low": 0.05942,
+   "range_1d_high": 0.06497,
+   "due_1d": "2026-12-26",
+   "p_up_7d": 38,
+   "range_7d_low": 0.05431,
+   "range_7d_high": 0.07032,
+   "due_7d": "2027-01-01",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-26-ONDO",
+   "made_on": "2026-12-26",
+   "asset": "ONDO",
+   "base_date": "2026-12-25",
+   "base_price": 0.1594,
+   "p_up_1d": 46,
+   "range_1d_low": 0.153,
+   "range_1d_high": 0.165,
+   "due_1d": "2026-12-26",
+   "p_up_7d": 44,
+   "range_7d_low": 0.1418,
+   "range_7d_high": 0.1751,
+   "due_7d": "2027-01-01",
    "close_1d": null,
    "up_1d": null,
    "in_range_1d": null,
