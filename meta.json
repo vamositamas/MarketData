@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-25",
-  "generated_at": "2026-12-25T06:47:32+01:00",
-  "summary": "Christmas Day: no backtested trade today — no pivot-fade shorts qualify (Thursday closed near its high), 5 pivot-fade buys at S2 are Watch only (L7), no streaks, Pattern E and gold E inactive. Thursday's 9 Pattern B shorts closed at the 06:00 time limit all in the red, net −3.95R (Bybit; Coinbase −4.14R, OKX −4.03R), about −0.44% of the account at 0.11% each, as BTC jumped 4.6% on Christmas Eve. BTC $49,700 (+4.8% 24h), ETH $1,574 (+2.4%). US Thu 24 Dec (half day): S&P 500 +0.71% (7,430.93), Nasdaq 100 +0.50%. Markets closed today; no High-impact release; Deribit quarterly BTC options expiry (~$9.3–9.8B) at 09:00 CET. Open risk 0% of the 2% cap. Crypto data CoinGecko 06:41 CET.",
+  "report_date": "2026-12-28",
+  "generated_at": "2026-12-28T06:48:18+01:00",
+  "summary": "Monday: 4 pivot-fade shorts to trade (top pick ADA sell 0.1306, runner-up DOGE sell 0.04997, plus SOL and AVAX), 0.5% each = 2.0% of the 2% cap; BTC, ETH and XRP shorts skipped by the cap, BNB Watch only (L13). The five Watch-only pivot buys from 25 Dec expired unfilled. BTC $48,318 (-1.85% 24h), ETH $1,555.15 (-1.45%). No US session since Thu 24 Dec (S&P 500 +0.71%, Nasdaq 100 +0.50%); US futures −0.3% on the AI-chip bill. No High-impact release today; FOMC minutes Wed. Pattern E and gold E inactive. Crypto data CoinGecko 06:44 CET.",
   "prev_session": "2026-12-24",
-  "btc_price": 49700,
-  "btc_change_pct": 4.82,
-  "eth_price": 1574.14,
-  "eth_change_pct": 2.39,
+  "btc_price": 48318,
+  "btc_change_pct": -1.85,
+  "eth_price": 1555.15,
+  "eth_change_pct": -1.45,
   "spx_change_pct": 0.71,
   "ndx_change_pct": 0.5,
-  "today_orders": 5,
-  "today_tradable": 0,
-  "today_watch_only": 5,
+  "today_orders": 8,
+  "today_tradable": 7,
+  "today_watch_only": 1,
   "planned_orders": 0
  }
 ]
