@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-28",
-  "generated_at": "2026-12-28T06:48:18+01:00",
-  "summary": "Monday: 4 pivot-fade shorts to trade (top pick ADA sell 0.1306, runner-up DOGE sell 0.04997, plus SOL and AVAX), 0.5% each = 2.0% of the 2% cap; BTC, ETH and XRP shorts skipped by the cap, BNB Watch only (L13). The five Watch-only pivot buys from 25 Dec expired unfilled. BTC $48,318 (-1.85% 24h), ETH $1,555.15 (-1.45%). No US session since Thu 24 Dec (S&P 500 +0.71%, Nasdaq 100 +0.50%); US futures −0.3% on the AI-chip bill. No High-impact release today; FOMC minutes Wed. Pattern E and gold E inactive. Crypto data CoinGecko 06:44 CET.",
-  "prev_session": "2026-12-24",
-  "btc_price": 48318,
-  "btc_change_pct": -1.85,
-  "eth_price": 1555.15,
-  "eth_change_pct": -1.45,
-  "spx_change_pct": 0.71,
-  "ndx_change_pct": 0.5,
+  "report_date": "2026-12-29",
+  "generated_at": "2026-12-29T06:46:01+01:00",
+  "summary": "Tuesday: 1 pivot-fade short to trade (top pick XRP sell limit 0.8115, SL 0.8507, TP1 0.7548), 0.5% risk = 0.5% of the 2% cap; 7 pivot buys at S2 Watch only (L7). Yesterday's 8 pivot shorts were all cancelled (TP1 traded first). BTC $49,215 (+1.93% 24h), ETH $1,583.52 (+1.87%). US Mon 28 Dec: S&P 500 −0.16%, Nasdaq 100 −0.28% on the AI-chip export law and the US strike on Cuba. No High-impact release today; FOMC minutes Wed 20:00 CET. Pattern E and gold E inactive. Crypto data CoinGecko 06:40 CET.",
+  "prev_session": "2026-12-28",
+  "btc_price": 49215,
+  "btc_change_pct": 1.93,
+  "eth_price": 1583.52,
+  "eth_change_pct": 1.87,
+  "spx_change_pct": -0.16,
+  "ndx_change_pct": -0.28,
   "today_orders": 8,
-  "today_tradable": 7,
-  "today_watch_only": 1,
+  "today_tradable": 1,
+  "today_watch_only": 7,
   "planned_orders": 0
  }
 ]

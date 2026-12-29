@@ -1,102 +1,102 @@
 [
  {
-  "ticker": "PUMP",
-  "name": "Pump.fun",
-  "type": "Gainer",
-  "rank": 1,
-  "price_usd": 0.00319005,
-  "change_24h_pct": 2.87,
-  "mc_rank": 60,
-  "reason": "No clear catalyst; held up in a red market and closed Sunday above its 20-day high (no Pattern E trade: BTC is below its 50-day EMA)."
- },
- {
-  "ticker": "LEO",
-  "name": "LEO Token",
-  "type": "Gainer",
-  "rank": 2,
-  "price_usd": 8.99,
-  "change_24h_pct": 1.05,
-  "mc_rank": 12,
-  "reason": "No clear catalyst; small gain against a broadly lower market."
- },
- {
-  "ticker": "SKY",
-  "name": "Sky",
-  "type": "Gainer",
-  "rank": 3,
-  "price_usd": 0.04438718,
-  "change_24h_pct": 0.89,
-  "mc_rank": 63,
-  "reason": "No clear catalyst; small gain against a broadly lower market."
- },
- {
-  "ticker": "RAIN",
-  "name": "Rain",
-  "type": "Gainer",
-  "rank": 4,
-  "price_usd": 0.00159074,
-  "change_24h_pct": 0.87,
-  "mc_rank": 55,
-  "reason": "No clear catalyst; small gain against a broadly lower market."
- },
- {
   "ticker": "VVV",
   "name": "Venice Token",
   "type": "Gainer",
-  "rank": 5,
-  "price_usd": 32.85,
-  "change_24h_pct": 0.8,
-  "mc_rank": 47,
-  "reason": "No clear catalyst; small gain against a broadly lower market."
+  "rank": 1,
+  "price_usd": 37.6,
+  "change_24h_pct": 14.65,
+  "mc_rank": 41,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "BTW",
-  "name": "Bitway",
+  "ticker": "PUMP",
+  "name": "Pump.fun",
+  "type": "Gainer",
+  "rank": 2,
+  "price_usd": 0.00350004,
+  "change_24h_pct": 9.64,
+  "mc_rank": 58,
+  "reason": "No clear catalyst (pattern-E breakout candidate, blocked by the BTC filter)"
+ },
+ {
+  "ticker": "ALGO",
+  "name": "Algorand",
+  "type": "Gainer",
+  "rank": 3,
+  "price_usd": 0.110717,
+  "change_24h_pct": 6.37,
+  "mc_rank": 64,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "OKB",
+  "name": "OKB",
+  "type": "Gainer",
+  "rank": 4,
+  "price_usd": 88.11,
+  "change_24h_pct": 5.87,
+  "mc_rank": 42,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "UNI",
+  "name": "Uniswap",
+  "type": "Gainer",
+  "rank": 5,
+  "price_usd": 4.76,
+  "change_24h_pct": 5.47,
+  "mc_rank": 28,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "LTC",
+  "name": "Litecoin",
   "type": "Loser",
   "rank": 1,
-  "price_usd": 0.551341,
-  "change_24h_pct": -21.07,
-  "mc_rank": 100,
-  "reason": "No clear catalyst found; sharp drop in thin weekend trade."
+  "price_usd": 39.66,
+  "change_24h_pct": -4.78,
+  "mc_rank": 25,
+  "reason": "No clear catalyst"
  },
  {
   "ticker": "STRK",
   "name": "Starknet",
   "type": "Loser",
   "rank": 2,
-  "price_usd": 0.056746,
-  "change_24h_pct": -11.84,
+  "price_usd": 0.055369,
+  "change_24h_pct": -2.28,
   "mc_rank": 99,
-  "reason": "No clear catalyst found; extends the unwind of its early-December quantum-resistance rally (down ~37% from the 6 Dec high by 9 Dec)."
- },
- {
-  "ticker": "PEARL",
-  "name": "Pearl",
-  "type": "Loser",
-  "rank": 3,
-  "price_usd": 1.31,
-  "change_24h_pct": -8.95,
-  "mc_rank": 89,
-  "reason": "No clear catalyst; fell more than the market in thin holiday trade."
- },
- {
-  "ticker": "M",
-  "name": "MemeCore",
-  "type": "Loser",
-  "rank": 4,
-  "price_usd": 0.458407,
-  "change_24h_pct": -7.17,
-  "mc_rank": 62,
-  "reason": "No clear catalyst; fell more than the market in thin holiday trade."
+  "reason": "No clear catalyst"
  },
  {
   "ticker": "KAS",
   "name": "Kaspa",
   "type": "Loser",
+  "rank": 3,
+  "price_usd": 0.02251064,
+  "change_24h_pct": -2.01,
+  "mc_rank": 84,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "BINANCELIFE",
+  "name": "BinanceLife (币安人生)",
+  "type": "Loser",
+  "rank": 4,
+  "price_usd": 0.541669,
+  "change_24h_pct": -1.9,
+  "mc_rank": 88,
+  "reason": "No clear catalyst"
+ },
+ {
+  "ticker": "LIT",
+  "name": "Lighter",
+  "type": "Loser",
   "rank": 5,
-  "price_usd": 0.02294587,
-  "change_24h_pct": -4.96,
+  "price_usd": 2.53,
+  "change_24h_pct": -1.61,
   "mc_rank": 82,
-  "reason": "No clear catalyst; fell more than the market in thin holiday trade."
+  "reason": "No clear catalyst"
  }
 ]

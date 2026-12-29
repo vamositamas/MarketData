@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "CHTR",
-  "company": "Charter Communications, Inc.",
-  "sector": "Communication Services",
-  "change_pct": 2.95,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "CVX",
+  "company": "Chevron Corporation",
+  "sector": "Energy",
+  "change_pct": 1.66,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "TMUS",
-  "company": "T-Mobile US, Inc.",
-  "sector": "Communication Services",
-  "change_pct": 2.01,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "APA",
+  "company": "APA Corporation",
+  "sector": "Energy",
+  "change_pct": 1.17,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "MTCH",
-  "company": "Match Group, Inc.",
-  "sector": "Communication Services",
-  "change_pct": 2.0,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "TPL",
+  "company": "Texas Pacific Land Corporation",
+  "sector": "Energy",
+  "change_pct": 1.06,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "OMC",
-  "company": "Omnicom Group Inc.",
-  "sector": "Communication Services",
-  "change_pct": 1.93,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "COP",
+  "company": "ConocoPhillips",
+  "sector": "Energy",
+  "change_pct": 1.02,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "FOXA",
-  "company": "Fox Corporation",
-  "sector": "Communication Services",
-  "change_pct": 1.85,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "OXY",
+  "company": "Occidental Petroleum Corporation",
+  "sector": "Energy",
+  "change_pct": 0.99,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "CSGP",
-  "company": "CoStar Group, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 2.55,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "DLTR",
+  "company": "Dollar Tree, Inc.",
+  "sector": "Consumer Staples",
+  "change_pct": 4.26,
+  "reason": "Defensive bid: traders moved into consumer staples as tech slipped on the chip-export law and the Cuba strike"
  },
  {
-  "ticker": "INVH",
-  "company": "Invitation Homes Inc.",
-  "sector": "Real Estate",
-  "change_pct": 1.95,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "DG",
+  "company": "Dollar General Corporation",
+  "sector": "Consumer Staples",
+  "change_pct": 3.52,
+  "reason": "Defensive bid into discount retailers alongside Dollar Tree"
  },
  {
-  "ticker": "UDR",
-  "company": "UDR, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 1.95,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "CPB",
+  "company": "The Campbell's Company",
+  "sector": "Consumer Staples",
+  "change_pct": 3.25,
+  "reason": "Defensive bid into staples (no company-specific news found)"
  },
  {
-  "ticker": "ARE",
-  "company": "Alexandria Real Estate Equities, Inc.",
-  "sector": "Real Estate",
-  "change_pct": 1.93,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "HSY",
+  "company": "The Hershey Company",
+  "sector": "Consumer Staples",
+  "change_pct": 3.15,
+  "reason": "Defensive bid into staples"
  },
  {
-  "ticker": "SBAC",
-  "company": "SBA Communications Corporation",
-  "sector": "Real Estate",
-  "change_pct": 1.86,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "TGT",
+  "company": "Target Corporation",
+  "sector": "Consumer Staples",
+  "change_pct": 2.67,
+  "reason": "Defensive bid into staples/discount retail"
  },
  {
-  "ticker": "COIN",
-  "company": "Coinbase Global, Inc.",
-  "sector": "Financials",
-  "change_pct": 3.55,
-  "reason": "Rose with Thursday's crypto rebound (BTC +4.6% on 24 Dec); no company news found."
+  "ticker": "DOW",
+  "company": "Dow Inc.",
+  "sector": "Materials",
+  "change_pct": 2.23,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "FDS",
-  "company": "FactSet Research Systems Inc.",
-  "sector": "Financials",
-  "change_pct": 2.41,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "IP",
+  "company": "International Paper Company",
+  "sector": "Materials",
+  "change_pct": 1.5,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "BX",
-  "company": "Blackstone Inc.",
-  "sector": "Financials",
-  "change_pct": 1.88,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "STLD",
+  "company": "Steel Dynamics, Inc.",
+  "sector": "Materials",
+  "change_pct": 1.15,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "JKHY",
-  "company": "Jack Henry & Associates, Inc.",
-  "sector": "Financials",
-  "change_pct": 1.83,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "DD",
+  "company": "DuPont de Nemours, Inc.",
+  "sector": "Materials",
+  "change_pct": 1.06,
+  "reason": "No clear catalyst"
  },
  {
-  "ticker": "MA",
-  "company": "Mastercard Incorporated",
-  "sector": "Financials",
-  "change_pct": 1.8,
-  "reason": "No clear catalyst (broad Christmas Eve half-day rally on the extended US–China truce)."
+  "ticker": "NUE",
+  "company": "Nucor Corporation",
+  "sector": "Materials",
+  "change_pct": 1.05,
+  "reason": "No clear catalyst"
  }
 ]
