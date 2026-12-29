@@ -1,8 +1,8 @@
 {
  "meta": {
   "report_date": "2026-12-29",
-  "generated_at": "2026-12-29T07:08:30+01:00",
-  "summary": "Of the 10 markets, 6 in a downtrend, 1 in an uptrend, 3 mixed. Altcoins move with BTC (30-day correlations -0.25–0.92) and with the Nasdaq 100 (0.02–0.63); gold's correlation with BTC is 0.07. Crypto rebounded this morning after Monday's risk-off move on the US strike on Cuba and new AI-chip export curbs; US spot BTC ETFs took in $147.8M on 28 Dec but are still about -$1.7B for December, and the Fear & Greed index sits at 12 (Farside via Finwire, SoSoValue via TFTC, KuCoin). The 10-year yield is 5.04% and Fed funds 4.00-4.25% after the 9 Dec hike; liquidity is thin into year-end and US markets close Fri 1 Jan. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET.",
+  "generated_at": "2026-12-29T14:50:41+01:00",
+  "summary": "Of the 10 markets, 6 in a downtrend, 1 in an uptrend, 3 mixed. Altcoins move with BTC (30-day correlations -0.25–0.92) and with the Nasdaq 100 (0.02–0.63); gold's correlation with BTC is 0.07. No major US data came out at 14:30 CET today (only the FHFA house price index and Dallas Fed services survey are on the calendar), so Monday's record $162.7B goods trade deficit remains the latest print (Kalkine, Yahoo Finance). US futures are slightly lower, the 10-year yield sits at about 5.04-5.08% and the dollar is firm on the Cuba strikes, while CME FedWatch prices about 82% odds of another 25bp hike in January (Yahoo Finance, PreMarket Daily). Year-end liquidity is thin; BTC ETFs took in $147.8M on 28 Dec but are about -$1.6B for December (Farside via TechBullion). Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan.",
   "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes.",
   "core": [
    "BTC",
@@ -18,12 +18,12 @@
    {
     "asset": "PUMP",
     "name": "Pump.fun",
-    "why": "Up ~10% in 24h and ~33% in 7 days with volume near 16% of market cap (CoinGecko); no fresh catalyst since the 24 Dec short squeeze and buybacks, so this pick rests mainly on the price move."
+    "why": "Up ~9% in 24h and ~33% in 7 days with volume near 16% of market cap (CoinGecko); no fresh catalyst since the 24 Dec short squeeze and buybacks, so this pick rests mainly on the price move."
    },
    {
     "asset": "STRK",
     "name": "Starknet",
-    "why": "Heaviest turnover in the top 100 (~21% of market cap) as the vote on paying Bitcoin miners in STRK (~91% support) closes today at 16:35 CET (CoinGecko, crypto.news)."
+    "why": "Heaviest turnover in the top 100 (~24% of market cap) as the vote on paying Bitcoin miners in STRK (~91% support) closes today at 16:35 CET (CoinGecko, crypto.news)."
    }
   ]
  },
@@ -57,13 +57,13 @@
    "beta_btc_30d": 1.0,
    "corr_ndx_30d": 0.43,
    "rel_vs_btc_7d_pct": null,
-   "funding_8h_pct": 0.0022,
+   "funding_8h_pct": 0.0039,
    "dynamic": false,
    "why": null,
-   "oi_usd": 2364546937.3525,
-   "oi_chg_7d_pct": 7.8,
-   "drivers": "Rebounded to about $49,100 this morning (+1-1.6% in 24h) after Monday's dip to about $47,700 on the US strike on Cuba and new AI-chip export curbs; US spot BTC ETFs took in a net $147.8M on 28 Dec (IBIT +$78.1M, FBTC +$67.6M), and futures open interest of 539,000 BTC is the highest since October 2025 (Finwire/Farside, Glassnode, KuCoin). Mt. Gox wallets moved ~34,358 BTC on Monday; a sale is not confirmed (crypto.news).",
-   "analysis": "Bitcoin is in a downtrend: price is 10.9% below its 50-day average and the 20-day average is below the 50-day. It moved +8.8% over 7 days and -17.4% over 30 days (RSI 47). Its 30-day correlation with the Nasdaq 100 is 0.43, so tech stocks still matter. Funding is neutral at 0.0022% per 8h; open interest +7.8% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $46,180–$51,323. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "oi_usd": 2374732573.7862,
+   "oi_chg_7d_pct": 8.3,
+   "drivers": "Holding near $48,300-49,200 into the US open, little changed on the day (Yahoo Finance ticker ~13:50 CET; CoinGecko via The Crypto Times); US spot BTC ETFs took in $147.8M on 28 Dec, a third straight inflow day ($449M over three sessions), but 2026 is heading for the first yearly net outflow (~-$7.3B) (Farside via TechBullion). Mt. Gox-linked wallets moved 34,358 BTC on Monday; a sale is not confirmed (Arkham via The Crypto Times).",
+   "analysis": "Bitcoin is in a downtrend: price is 10.9% below its 50-day average and the 20-day average is below the 50-day. It moved +8.8% over 7 days and -17.4% over 30 days (RSI 47). Its 30-day correlation with the Nasdaq 100 is 0.43, so tech stocks still matter. Funding is neutral at 0.0039% per 8h; open interest +8.3% in 7 days. In similar past conditions (145 days), it closed higher 7 days later 50% of the time (all days: 49%); typical 7-day range $46,180–$51,323. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   },
   {
    "asset": "ETH",
@@ -94,13 +94,13 @@
    "beta_btc_30d": 0.76,
    "corr_ndx_30d": 0.63,
    "rel_vs_btc_7d_pct": -2.96,
-   "funding_8h_pct": -0.0039,
+   "funding_8h_pct": 0.0032,
    "dynamic": false,
    "why": null,
-   "oi_usd": 1327125008.9329,
-   "oi_chg_7d_pct": 3.2,
-   "drivers": "Back near $1,581 (+1.1% in 24h) after falling to about $1,524 on Monday's risk-off move (CoinGabbar, crypto.news); US spot ETH ETFs took in a net $16.8M over Christmas week (Farside via crypto.news).",
-   "analysis": "Ethereum is in a downtrend: price is 5.9% below its 50-day average and the 20-day average is below the 50-day. It moved +5.9% over 7 days and -4.4% over 30 days (RSI 52). It follows BTC closely (30-day correlation 0.88, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 3.0 points over 7 days. Funding is slightly negative (shorts pay) at -0.0039% per 8h; open interest +3.2% in 7 days. In similar past conditions (180 days), it closed higher 7 days later 58% of the time (all days: 47%); typical 7-day range $1,458–$1,674. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "oi_usd": 1315447717.9316,
+   "oi_chg_7d_pct": 2.3,
+   "drivers": "Near $1,570-1,580, about +1% in 24h (CoinGecko via TechBullion); US spot ETH ETFs lost $9.7M on 28 Dec, all from ETHE, and are about -$1.7B for 2026 (Farside via TechBullion). No coin-specific catalyst.",
+   "analysis": "Ethereum is in a downtrend: price is 5.9% below its 50-day average and the 20-day average is below the 50-day. It moved +5.9% over 7 days and -4.4% over 30 days (RSI 52). It follows BTC closely (30-day correlation 0.88, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 3.0 points over 7 days. Funding is neutral at 0.0032% per 8h; open interest +2.3% in 7 days. In similar past conditions (180 days), it closed higher 7 days later 58% of the time (all days: 47%); typical 7-day range $1,458–$1,674. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   },
   {
    "asset": "SOL",
@@ -134,10 +134,10 @@
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 204585964.1706,
-   "oi_chg_7d_pct": 4.6,
-   "drivers": "Fell about 3.6% to near $58.9 on Monday with the broad market, putting $60 back in focus (crypto.news); US spot SOL ETFs saw -$2.3M net over Christmas week. No coin-specific catalyst.",
-   "analysis": "Solana is in a downtrend: price is 11.2% below its 50-day average and the 20-day average is below the 50-day. It moved +3.6% over 7 days and -14.8% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.87, beta 0.82: about 0.8% per 1% BTC move) and lagged BTC by 5.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +4.6% in 7 days. In similar past conditions (171 days), it closed higher 7 days later 47% of the time (all days: 47%); typical 7-day range $55.04–$64.09. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "oi_usd": 202605802.821,
+   "oi_chg_7d_pct": 3.6,
+   "drivers": "Around $60.2, +1.8% in 24h and +5.9% in 7 days, moving with the broad market (CoinGecko via The Crypto Times). No clear catalyst.",
+   "analysis": "Solana is in a downtrend: price is 11.2% below its 50-day average and the 20-day average is below the 50-day. It moved +3.6% over 7 days and -14.8% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.87, beta 0.82: about 0.8% per 1% BTC move) and lagged BTC by 5.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +3.6% in 7 days. In similar past conditions (171 days), it closed higher 7 days later 47% of the time (all days: 47%); typical 7-day range $55.04–$64.09. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   },
   {
    "asset": "XRP",
@@ -168,13 +168,13 @@
    "beta_btc_30d": 0.76,
    "corr_ndx_30d": 0.44,
    "rel_vs_btc_7d_pct": -6.34,
-   "funding_8h_pct": -0.0027,
+   "funding_8h_pct": 0.0044,
    "dynamic": false,
    "why": null,
-   "oi_usd": 73880257.0976,
-   "oi_chg_7d_pct": 2.3,
-   "drivers": "Dropped 5.5% to about $0.761 on Monday, the weakest of the top five coins after trading above $0.80 at the weekend (crypto.news), as US spot XRP ETFs head for their largest monthly outflow since launch. No new catalyst today.",
-   "analysis": "XRP is in a downtrend: price is 13.1% below its 50-day average and the 20-day average is below the 50-day. It moved +2.5% over 7 days and -17.7% over 30 days (RSI 42). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 6.3 points over 7 days. Funding is slightly negative (shorts pay) at -0.0027% per 8h; open interest +2.3% in 7 days. In similar past conditions (175 days), it closed higher 7 days later 36% of the time (all days: 44%); typical 7-day range $0.7132–$0.8061. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "oi_usd": 72618129.2531,
+   "oi_chg_7d_pct": 0.5,
+   "drivers": "About $0.772, -1% in 24h and the laggard among large caps after slipping back from above $0.80 at the weekend (CoinGecko via The Crypto Times). No clear catalyst.",
+   "analysis": "XRP is in a downtrend: price is 13.1% below its 50-day average and the 20-day average is below the 50-day. It moved +2.5% over 7 days and -17.7% over 30 days (RSI 42). It follows BTC closely (30-day correlation 0.92, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 6.3 points over 7 days. Funding is neutral at 0.0044% per 8h; open interest +0.5% in 7 days. In similar past conditions (175 days), it closed higher 7 days later 36% of the time (all days: 44%); typical 7-day range $0.7132–$0.8061. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   },
   {
    "asset": "ZEC",
@@ -208,10 +208,10 @@
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 168088778.2723,
-   "oi_chg_7d_pct": 45.2,
-   "drivers": "Up about 4.8% to near $826 this morning, extending its 7-day gain to more than 33% while BTC lagged (Finwire, CoinGecko); the rally began with the 23 Dec quantum-security note and ZEC ETF inflows. No clear catalyst today.",
-   "analysis": "Zcash is in a downtrend: price is 1.1% below its 50-day average and the 20-day average is below the 50-day. It moved +34.0% over 7 days and +13.6% over 30 days (RSI 55). It follows BTC closely (30-day correlation 0.22, beta 0.40: about 0.4% per 1% BTC move) and beat BTC by 25.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +45.2% in 7 days. In similar past conditions (134 days), it closed higher 7 days later 47% of the time (all days: 52%); typical 7-day range $701.33–$963.18. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "oi_usd": 170560666.0289,
+   "oi_chg_7d_pct": 47.3,
+   "drivers": "Around $818, +5% in 24h and +33% in 7 days, the top large-cap gainer, extending the rally that began on 22 Dec with research notes on post-quantum security for BTC and ZEC (The Crypto Times, CoinGecko).",
+   "analysis": "Zcash is in a downtrend: price is 1.1% below its 50-day average and the 20-day average is below the 50-day. It moved +34.0% over 7 days and +13.6% over 30 days (RSI 55). It follows BTC closely (30-day correlation 0.22, beta 0.40: about 0.4% per 1% BTC move) and beat BTC by 25.2 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +47.3% in 7 days. In similar past conditions (134 days), it closed higher 7 days later 47% of the time (all days: 52%); typical 7-day range $701.33–$963.18. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   },
   {
    "asset": "GOLD",
@@ -247,8 +247,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Gold futures fell about 1.1% to near $3,607 on Monday and held around $3,600 this morning despite the Cuba strike, with the 10-year yield at 5.04% weighing ahead of Wednesday's FOMC minutes (Yahoo Finance, Company Chronicle, index.vn).",
-   "analysis": "Gold (PAXG) is in a downtrend: price is 3.8% below its 50-day average and the 20-day average is below the 50-day. It moved -0.6% over 7 days and -1.9% over 30 days (RSI 40). It barely moves with BTC (30-day correlation 0.07), so it diversifies a crypto book. In similar past conditions (242 days), it closed higher 7 days later 54% of the time (all days: 56%); typical 7-day range $3,452.6–$3,699.0. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "drivers": "Gold futures flat near $3,602 before the US open after a 1.2% drop on Monday, as the dollar rather than gold drew the Cuba safe-haven bid and the 10-year yield held above 5% (Yahoo Finance, FX Leaders).",
+   "analysis": "Gold (PAXG) is in a downtrend: price is 3.8% below its 50-day average and the 20-day average is below the 50-day. It moved -0.6% over 7 days and -1.9% over 30 days (RSI 40). It barely moves with BTC (30-day correlation 0.07), so it diversifies a crypto book. In similar past conditions (242 days), it closed higher 7 days later 54% of the time (all days: 56%); typical 7-day range $3,452.6–$3,699.0. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   },
   {
    "asset": "SPX",
@@ -284,8 +284,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Closed -0.16% at 7,418.97 on Monday after the US strike on Cuba and Trump letting the AI-chip export controls bill become law; VIX rose about 4% to ~15.4 and WTI fell ~1% to ~$80 (Company Chronicle, Yahoo Finance).",
-   "analysis": "S&P 500 is mixed: price is +0.7% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +1.6% over 5 trading days and +3.3% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.46. In similar past conditions (582 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,288.4–7,567.3. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "drivers": "S&P 500 futures about -0.1% near 7,473 before the open after Monday's -0.16% close at 7,418.97, with Trump calling the Cuba strike 'phase one' and Brent near $90 (Yahoo Finance, TipRanks). Monday's record $162.7B November goods trade deficit (vs ~$145.7B expected) firmed the dollar (Kalkine).",
+   "analysis": "S&P 500 is mixed: price is +0.7% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +1.6% over 5 trading days and +3.3% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.46. In similar past conditions (582 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,288.4–7,567.3. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   },
   {
    "asset": "NDX",
@@ -321,8 +321,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Closed -0.28% at 27,924.64 on Monday; chip stocks recovered by the close (SOX +0.84%, Broadcom +1.4%, Nvidia flat) after an intraday drop on the new China chip export limits, while Apple and Microsoft fell ~0.6% (Company Chronicle).",
-   "analysis": "Nasdaq 100 is mixed: price is +1.0% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +0.3% over 5 trading days and +7.2% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.43. In similar past conditions (570 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,215.9–28,901.1. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "drivers": "Nasdaq 100 futures about -0.3% before the open after Monday's -0.28% close, as the new China AI-chip export limits and a 10-year yield above 5% weigh on tech (Yahoo Finance, TipRanks).",
+   "analysis": "Nasdaq 100 is mixed: price is +1.0% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +0.3% over 5 trading days and +7.2% over 30 days (RSI 56). Its 30-day correlation with BTC is 0.43. In similar past conditions (570 days), it closed higher 5 trading days later 58% of the time (all days: 57%); typical 5-session range 27,215.9–28,901.1. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   },
   {
    "asset": "PUMP",
@@ -353,13 +353,13 @@
    "beta_btc_30d": 0.97,
    "corr_ndx_30d": 0.49,
    "rel_vs_btc_7d_pct": 25.89,
-   "funding_8h_pct": 0.0055,
+   "funding_8h_pct": -0.0006,
    "dynamic": true,
-   "why": "Up ~10% in 24h and ~33% in 7 days with volume near 16% of market cap (CoinGecko); no fresh catalyst since the 24 Dec short squeeze and buybacks, so this pick rests mainly on the price move.",
-   "oi_usd": 19039436.574,
-   "oi_chg_7d_pct": 65.0,
-   "drivers": "Up about 10% in 24h and ~33% in 7 days with volume near 16% of market cap, the second-biggest weekly gain in the top 100 (CoinGecko); no new catalyst found since the 24 Dec short squeeze and token buybacks (Blockchainreporter), so this rests mainly on the price move.",
-   "analysis": "Pump.fun is mixed: price is +17.9% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +34.7% over 7 days and +37.4% over 30 days (RSI 69). It follows BTC closely (30-day correlation 0.77, beta 0.97: about 1.0% per 1% BTC move) and beat BTC by 25.9 points over 7 days. Funding is neutral at 0.0055% per 8h; open interest +65.0% in 7 days. In similar past conditions (94 days), it closed higher 7 days later 47% of the time (all days: 46%); typical 7-day range $0.0031–$0.0040. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "why": "Up ~9% in 24h and ~33% in 7 days with volume near 16% of market cap (CoinGecko); no fresh catalyst since the 24 Dec short squeeze and buybacks, so this pick rests mainly on the price move.",
+   "oi_usd": 18612171.448,
+   "oi_chg_7d_pct": 61.2,
+   "drivers": "Up about 9% in 24h and 33% in 7 days with volume near 16% of market cap, among the biggest moves in the top 100 (CoinGecko); no new catalyst found since the 24 Dec short squeeze and buybacks, so this rests mainly on the price move.",
+   "analysis": "Pump.fun is mixed: price is +17.9% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +34.7% over 7 days and +37.4% over 30 days (RSI 69). It follows BTC closely (30-day correlation 0.77, beta 0.97: about 1.0% per 1% BTC move) and beat BTC by 25.9 points over 7 days. Funding is slightly negative (shorts pay) at -0.0006% per 8h; open interest +61.2% in 7 days. In similar past conditions (94 days), it closed higher 7 days later 47% of the time (all days: 46%); typical 7-day range $0.0031–$0.0040. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   },
   {
    "asset": "STRK",
@@ -390,13 +390,13 @@
    "beta_btc_30d": -0.88,
    "corr_ndx_30d": 0.02,
    "rel_vs_btc_7d_pct": 3.03,
-   "funding_8h_pct": -0.0393,
+   "funding_8h_pct": -0.0063,
    "dynamic": true,
-   "why": "Heaviest turnover in the top 100 (~21% of market cap) as the vote on paying Bitcoin miners in STRK (~91% support) closes today at 16:35 CET (CoinGecko, crypto.news).",
-   "oi_usd": 16173935.7612,
-   "oi_chg_7d_pct": 6.9,
-   "drivers": "Turnover is the heaviest in the top 100 at ~21% of market cap, with STRK -3% in 24h but +12% in 7 days (CoinGecko); the non-binding vote on paying Bitcoin miners in STRK for a merged-mined Starknet L1 (~91% support as of 27 Dec) closes today at 16:35 CET (crypto.news).",
-   "analysis": "Starknet is in an uptrend: price is 18.9% above its 50-day average and the 20-day average is above the 50-day. It moved +11.9% over 7 days and +79.6% over 30 days (RSI 55). It follows BTC closely (30-day correlation -0.25, beta -0.88: about -0.9% per 1% BTC move) and beat BTC by 3.0 points over 7 days. Funding is slightly negative (shorts pay) at -0.0393% per 8h; open interest +6.9% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 39% of the time (all days: 39%); typical 7-day range $0.0473–$0.0615. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET."
+   "why": "Heaviest turnover in the top 100 (~24% of market cap) as the vote on paying Bitcoin miners in STRK (~91% support) closes today at 16:35 CET (CoinGecko, crypto.news).",
+   "oi_usd": 16137223.1943,
+   "oi_chg_7d_pct": 6.6,
+   "drivers": "About +3% in 24h and +17% in 7 days with the heaviest turnover in the top 100 (~24% of market cap) as the non-binding vote on paying Bitcoin miners in STRK (~91% support) closes today at 16:35 CET (CoinGecko, crypto.news).",
+   "analysis": "Starknet is in an uptrend: price is 18.9% above its 50-day average and the 20-day average is above the 50-day. It moved +11.9% over 7 days and +79.6% over 30 days (RSI 55). It follows BTC closely (30-day correlation -0.25, beta -0.88: about -0.9% per 1% BTC move) and beat BTC by 3.0 points over 7 days. Funding is slightly negative (shorts pay) at -0.0063% per 8h; open interest +6.6% in 7 days. In similar past conditions (173 days), it closed higher 7 days later 39% of the time (all days: 39%); typical 7-day range $0.0473–$0.0615. Biggest event: FOMC minutes of the December rate-hike meeting on Wed 30 Dec at 20:00 CET; weekly jobless claims follow on Thu 31 Dec at 14:30 CET, and US markets are closed Fri 1 Jan."
   }
  ],
  "prices": [
@@ -9319,11 +9319,11 @@
   {
    "factor": "DXY",
    "label": "US dollar index",
-   "as_of": "2026-12-28",
-   "level": 106.4,
+   "as_of": "2026-12-29",
+   "level": 106.47,
    "unit": "idx",
-   "chg_1d": 0.32,
-   "chg_5d": 0.1,
+   "chg_1d": 0.07,
+   "chg_5d": 0.29,
    "chg_unit": "%",
    "corr_btc_30d": -0.19,
    "effect": "The dollar firmed over 5 sessions: a stronger dollar usually weighs on crypto and gold."
@@ -9355,11 +9355,11 @@
   {
    "factor": "WTI",
    "label": "WTI crude oil",
-   "as_of": "2026-12-28",
-   "level": 79.89,
+   "as_of": "2026-12-29",
+   "level": 79.98,
    "unit": "idx",
-   "chg_1d": -1.29,
-   "chg_5d": -1.67,
+   "chg_1d": 0.11,
+   "chg_5d": -2.39,
    "chg_unit": "%",
    "corr_btc_30d": 0.21,
    "effect": "Oil fell over 5 sessions: easing energy prices cool inflation worries."
@@ -9367,11 +9367,11 @@
   {
    "factor": "GOLDF",
    "label": "Gold futures",
-   "as_of": "2026-12-28",
-   "level": 3603.1,
+   "as_of": "2026-12-29",
+   "level": 3603.0,
    "unit": "idx",
-   "chg_1d": -1.2,
-   "chg_5d": -2.03,
+   "chg_1d": -0.0,
+   "chg_5d": -0.9,
    "chg_unit": "%",
    "corr_btc_30d": 0.12,
    "effect": "Gold fell over 5 sessions: less haven demand or a firmer dollar."
@@ -9380,10 +9380,10 @@
    "factor": "STABLE",
    "label": "Stablecoin supply (USDT + USDC)",
    "as_of": "2026-12-29",
-   "level": 238.3,
+   "level": 238.5,
    "unit": "$bn",
-   "chg_1d": -0.35,
-   "chg_5d": -0.34,
+   "chg_1d": -0.3,
+   "chg_5d": -0.28,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -9392,10 +9392,10 @@
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
    "as_of": "2026-12-29",
-   "level": 2.36,
+   "level": 2.37,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": 7.8,
+   "chg_5d": 8.3,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
    "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
