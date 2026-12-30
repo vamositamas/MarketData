@@ -1,8 +1,8 @@
 {
  "meta": {
   "report_date": "2026-12-30",
-  "generated_at": "2026-12-30T07:14:48+01:00",
-  "summary": "Of the 10 markets, 5 in a downtrend, 1 in an uptrend, 4 mixed. Altcoins move with BTC (30-day correlations -0.25–0.92) and with the Nasdaq 100 (0.01–0.63); gold's correlation with BTC is 0.07. Liquidity is tight: the Fed raised rates to 4.00-4.25% on 9 Dec and markets price ~83% odds of another hike in January, the 10-year yield is above 5% and the dollar is near a 21-month high (FXLeaders, AP). Spot Bitcoin ETF flows were roughly flat over Christmas week (+$7.6M) amid thin holiday volume (BigGo Finance). Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan.",
+  "generated_at": "2026-12-30T14:52:49+01:00",
+  "summary": "Of the 11 markets, 6 in a downtrend, 1 in an uptrend, 4 mixed. Altcoins move with BTC (30-day correlations -0.25–0.92) and with the Nasdaq 100 (0.01–0.63); gold's correlation with BTC is 0.07. No US data came out at 14:30 CET today; Chicago PMI follows at 15:45 CET (56 expected) and EIA oil stocks at 16:30 CET. Liquidity stays tight: the 10-year yield is about 5.07%, the 2-year near 4.87%, markets price about 85% odds of a January hike (CNBC via PreMarket Daily) and the dollar is near a 22-month high; spot Bitcoin ETFs took in about $449M over three sessions to 28 Dec but are still about -$1.55B for December (Crypto Briefing). Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan.",
   "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes.",
   "core": [
    "BTC",
@@ -18,12 +18,17 @@
    {
     "asset": "STRK",
     "name": "Starknet",
-    "why": "Among the biggest 24h gainers in the top 100 (+13-16%) with volume near 44% of its market cap; the move rests on price alone, with no confirmed catalyst (The Crypto Basic, CoinGecko)."
+    "why": "Biggest 24h gainer in the top 100 after MAGMA (+20%) with volume near 54% of market cap, as its non-binding poll on a Bitcoin merged-mined L1 closed on 29 Dec with about 91% support (CoinGecko, PrimeXBT)."
    },
    {
     "asset": "PUMP",
     "name": "Pump.fun",
-    "why": "Second-biggest 7-day gain in the top 100 (~+38%), after a 24 Dec short squeeze; ongoing buybacks total about $525M, but the move is mainly price-driven (The Crypto Times, Coinpaper)."
+    "why": "Second-biggest 7-day gain in the top 100 (~+37%) with volume near 12% of market cap; the move rests mainly on price after the 24 Dec short squeeze (CoinGecko, The Crypto Times)."
+   },
+   {
+    "asset": "NEAR",
+    "name": "NEAR Protocol",
+    "why": "Up about 9.5% in 24h with volume near 18% of market cap, among the top-100 movers; no confirmed catalyst, the pick rests on its price and volume move (CoinGecko, Blockchain.News)."
    }
   ]
  },
@@ -57,13 +62,13 @@
    "beta_btc_30d": 1.0,
    "corr_ndx_30d": 0.42,
    "rel_vs_btc_7d_pct": null,
-   "funding_8h_pct": 0.0054,
+   "funding_8h_pct": 0.0033,
    "dynamic": false,
    "why": null,
-   "oi_usd": 2319565995.5059,
-   "oi_chg_7d_pct": 2.2,
-   "drivers": "Bitcoin trades near $48,000 after a ~1.3% drop on Tuesday, capped below $50,000 as the US strike on Cuba and a new US chip-export law weighed on risk assets (FXStreet, AP). Liquidations of about $320M hit on Monday and Mt. Gox wallets moved 34,358 BTC after seven months of inactivity (BigGo Finance).",
-   "analysis": "Bitcoin is in a downtrend: price is 12.2% below its 50-day average and the 20-day average is below the 50-day. It moved +0.1% over 7 days and -19.9% over 30 days (RSI 44). Its 30-day correlation with the Nasdaq 100 is 0.42, so tech stocks still matter. Funding is neutral at 0.0054% per 8h; open interest +2.2% in 7 days. In similar past conditions (146 days), it closed higher 7 days later 51% of the time (all days: 49%); typical 7-day range $45,286–$50,329. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "oi_usd": 2332148117.0735,
+   "oi_chg_7d_pct": 2.8,
+   "drivers": "Bitcoin recovered to about $48,650 this morning (+1.3% since midnight UTC) after dipping below $48,000 as the 10-year Treasury yield held above 5% (ukrmedia, Cryptowisser). Spot Bitcoin ETFs took in about $449M over three sessions to 28 Dec, but December is still about -$1.55B; Mt. Gox wallets moved about $1.66B of BTC this week (Crypto Briefing, Cryptowisser).",
+   "analysis": "Bitcoin is in a downtrend: price is 12.2% below its 50-day average and the 20-day average is below the 50-day. It moved +0.1% over 7 days and -19.9% over 30 days (RSI 44). Its 30-day correlation with the Nasdaq 100 is 0.42, so tech stocks still matter. Funding is neutral at 0.0033% per 8h; open interest +2.8% in 7 days. In similar past conditions (146 days), it closed higher 7 days later 51% of the time (all days: 49%); typical 7-day range $45,286–$50,329. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   },
   {
    "asset": "ETH",
@@ -94,13 +99,13 @@
    "beta_btc_30d": 0.76,
    "corr_ndx_30d": 0.63,
    "rel_vs_btc_7d_pct": -0.67,
-   "funding_8h_pct": 0.0019,
+   "funding_8h_pct": 0.0044,
    "dynamic": false,
    "why": null,
-   "oi_usd": 1300356560.3913,
-   "oi_chg_7d_pct": 2.0,
-   "drivers": "Ether fell about 2.4% on Tuesday to roughly $1,536 (The Crypto Basic). Whales holding 10K-100K ETH bought 537K ETH last week, the most since September, but the Coinbase Premium stays negative and US spot ETH ETFs saw -$9.6M on Monday (FXStreet, SoSoValue).",
-   "analysis": "Ethereum is in a downtrend: price is 7.8% below its 50-day average and the 20-day average is below the 50-day. It moved -0.6% over 7 days and -7.2% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.88, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 0.7 points over 7 days. Funding is neutral at 0.0019% per 8h; open interest +2.0% in 7 days. In similar past conditions (413 days), it closed higher 7 days later 44% of the time (all days: 47%); typical 7-day range $1,424–$1,635. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "oi_usd": 1340219932.8848,
+   "oi_chg_7d_pct": 5.2,
+   "drivers": "Ether trades near $1,573, up about 2% this morning after Tuesday's 2.4% drop (ukrmedia, PrimeXBT). Binance said it will move funds from nine hot wallets on Ethereum and its L2s as part of recovery from the 29 Oct breach; it says user funds are safe (PrimeXBT).",
+   "analysis": "Ethereum is in a downtrend: price is 7.8% below its 50-day average and the 20-day average is below the 50-day. It moved -0.6% over 7 days and -7.2% over 30 days (RSI 48). It follows BTC closely (30-day correlation 0.88, beta 0.76: about 0.8% per 1% BTC move) and lagged BTC by 0.7 points over 7 days. Funding is neutral at 0.0044% per 8h; open interest +5.2% in 7 days. In similar past conditions (413 days), it closed higher 7 days later 44% of the time (all days: 47%); typical 7-day range $1,424–$1,635. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   },
   {
    "asset": "SOL",
@@ -134,10 +139,10 @@
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 208299821.9991,
-   "oi_chg_7d_pct": 6.9,
-   "drivers": "Solana hovers near $59.5, up 2.6% on the week but below its Christmas Day high of $62.58; no event-driven catalyst (crypto.news). Solana ETFs had net outflows of $2.28M over Christmas week (Crypto Economy).",
-   "analysis": "Solana is in a downtrend: price is 11.9% below its 50-day average and the 20-day average is below the 50-day. It moved -1.8% over 7 days and -16.9% over 30 days (RSI 44). It follows BTC closely (30-day correlation 0.87, beta 0.82: about 0.8% per 1% BTC move) and lagged BTC by 1.8 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +6.9% in 7 days. In similar past conditions (415 days), it closed higher 7 days later 50% of the time (all days: 47%); typical 7-day range $54.34–$63.27. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "oi_usd": 209219074.8235,
+   "oi_chg_7d_pct": 7.4,
+   "drivers": "Solana is near $60.5, up about 2% this morning with the wider market; no event-driven catalyst found (ukrmedia).",
+   "analysis": "Solana is in a downtrend: price is 11.9% below its 50-day average and the 20-day average is below the 50-day. It moved -1.8% over 7 days and -16.9% over 30 days (RSI 44). It follows BTC closely (30-day correlation 0.87, beta 0.82: about 0.8% per 1% BTC move) and lagged BTC by 1.8 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +7.4% in 7 days. In similar past conditions (415 days), it closed higher 7 days later 50% of the time (all days: 47%); typical 7-day range $54.34–$63.27. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   },
   {
    "asset": "XRP",
@@ -168,13 +173,13 @@
    "beta_btc_30d": 0.77,
    "corr_ndx_30d": 0.44,
    "rel_vs_btc_7d_pct": -3.83,
-   "funding_8h_pct": 0.0058,
+   "funding_8h_pct": 0.0034,
    "dynamic": false,
    "why": null,
-   "oi_usd": 72759816.6391,
-   "oi_chg_7d_pct": 0.0,
-   "drivers": "XRP slipped about 2.9% on Tuesday to roughly $0.75, its fourth lower close since Christmas (The Crypto Basic). XRP ETFs have record December net outflows of $31.68M month to date despite a $4.44M inflow on 24 Dec (Crypto Economy).",
-   "analysis": "XRP is in a downtrend: price is 15.2% below its 50-day average and the 20-day average is below the 50-day. It moved -3.8% over 7 days and -20.1% over 30 days (RSI 38). It follows BTC closely (30-day correlation 0.92, beta 0.77: about 0.8% per 1% BTC move) and lagged BTC by 3.8 points over 7 days. Funding is neutral at 0.0058% per 8h; open interest +0.0% in 7 days. In similar past conditions (448 days), it closed higher 7 days later 52% of the time (all days: 44%); typical 7-day range $0.6921–$0.7822. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "oi_usd": 74379060.3784,
+   "oi_chg_7d_pct": 2.2,
+   "drivers": "XRP holds near $0.755 (+0.8%) after four lower closes since Christmas; XRP Ledger payments volume rose 205% to 651M XRP on 28 Dec, with $0.73 cited as key support (PrimeXBT, U.Today).",
+   "analysis": "XRP is in a downtrend: price is 15.2% below its 50-day average and the 20-day average is below the 50-day. It moved -3.8% over 7 days and -20.1% over 30 days (RSI 38). It follows BTC closely (30-day correlation 0.92, beta 0.77: about 0.8% per 1% BTC move) and lagged BTC by 3.8 points over 7 days. Funding is neutral at 0.0034% per 8h; open interest +2.2% in 7 days. In similar past conditions (448 days), it closed higher 7 days later 52% of the time (all days: 44%); typical 7-day range $0.6921–$0.7822. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   },
   {
    "asset": "ZEC",
@@ -208,10 +213,10 @@
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 194371210.4364,
-   "oi_chg_7d_pct": 42.9,
-   "drivers": "Zcash is up about 14% in 24h and ~30% on the week, among the strongest large caps; no single new catalyst found today. The privacy/post-quantum narrative continues after the NU8 upgrade went live on 17 Dec with opt-in post-quantum protection, and US spot Zcash ETFs took in $20.5M on 23 Dec (24/7 Wall St.).",
-   "analysis": "Zcash is mixed: price is +4.5% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +10.7% over 7 days and +15.2% over 30 days (RSI 59). It follows BTC closely (30-day correlation 0.21, beta 0.38: about 0.4% per 1% BTC move) and beat BTC by 10.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +42.9% in 7 days. In similar past conditions (377 days), it closed higher 7 days later 55% of the time (all days: 52%); typical 7-day range $742.41–$1,018. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "oi_usd": 218645470.3635,
+   "oi_chg_7d_pct": 60.7,
+   "drivers": "Zcash rose for a second day, about +17% in 24h and +34% in 7 days, among the strongest top-100 coins (CoinGecko, Cryptowisser). No single new catalyst found; the post-quantum privacy narrative after the NU8 upgrade and US spot Zcash ETF inflows continue to be cited (24/7 Wall St.).",
+   "analysis": "Zcash is mixed: price is +4.5% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +10.7% over 7 days and +15.2% over 30 days (RSI 59). It follows BTC closely (30-day correlation 0.21, beta 0.38: about 0.4% per 1% BTC move) and beat BTC by 10.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +60.7% in 7 days. In similar past conditions (377 days), it closed higher 7 days later 55% of the time (all days: 52%); typical 7-day range $742.41–$1,018. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   },
   {
    "asset": "GOLD",
@@ -247,8 +252,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Gold trades around $3,600-3,620 after a 1.3% drop on Monday when the dollar, not gold, drew the haven bid after the US strikes on Cuba (Bloomberg via Advisor Perspectives, FXLeaders). Gold is down about 16% this year, its worst year since 2013, as markets price a January Fed hike.",
-   "analysis": "Gold (PAXG) is in a downtrend: price is 5.2% below its 50-day average and the 20-day average is below the 50-day. It moved -1.9% over 7 days and -4.4% over 30 days (RSI 34). It barely moves with BTC (30-day correlation 0.07), so it diversifies a crypto book. In similar past conditions (243 days), it closed higher 7 days later 54% of the time (all days: 56%); typical 7-day range $3,396.1–$3,638.4. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "drivers": "Gold is roughly flat near $3,540 after Monday's and Tuesday's losses, held down by Treasury yields above 5% and a dollar near a 22-month high ahead of the Fed minutes (PreMarket Daily, Yahoo Finance).",
+   "analysis": "Gold (PAXG) is in a downtrend: price is 5.2% below its 50-day average and the 20-day average is below the 50-day. It moved -1.9% over 7 days and -4.4% over 30 days (RSI 34). It barely moves with BTC (30-day correlation 0.07), so it diversifies a crypto book. In similar past conditions (243 days), it closed higher 7 days later 54% of the time (all days: 56%); typical 7-day range $3,396.1–$3,638.4. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   },
   {
    "asset": "SPX",
@@ -284,8 +289,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "The S&P 500 fell 0.3% on Tuesday to 7,393.40, its second straight loss, as Big Tech slipped and the 10-year yield rose to about 5.06% (AP). Its 50-day average crossed below the 200-day for the first time since April 2025 (StockTitan).",
-   "analysis": "S&P 500 is mixed: price is +0.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +0.6% over 5 trading days and +1.3% over 30 days (RSI 55). Its 30-day correlation with BTC is 0.46. In similar past conditions (581 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,263.2–7,538.4. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "drivers": "S&P 500 futures are up about 0.1-0.15% before the open after Tuesday's 0.3% fall to 7,393.40 and a 'death cross'; no US data was released at 14:30 CET today and Chicago PMI is due at 15:45 CET (56 expected, 57.4 prior) (Yahoo Finance, PreMarket Daily).",
+   "analysis": "S&P 500 is mixed: price is +0.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +0.6% over 5 trading days and +1.3% over 30 days (RSI 55). Its 30-day correlation with BTC is 0.46. In similar past conditions (581 days), it closed higher 5 trading days later 56% of the time (all days: 58%); typical 5-session range 7,263.2–7,538.4. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   },
   {
    "asset": "NDX",
@@ -321,8 +326,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "The Nasdaq Composite fell 0.6% to 24,936 on Tuesday, led lower by chip stocks (Micron -4.5%, Nvidia -1.2%) on the new AI-chip export curbs, and Alphabet -1.6% after disclosing a cyber intrusion (AP, StockTitan).",
-   "analysis": "Nasdaq 100 is mixed: price is +0.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved -0.5% over 5 trading days and +3.9% over 30 days (RSI 54). Its 30-day correlation with BTC is 0.42. In similar past conditions (241 days), it closed higher 5 trading days later 60% of the time (all days: 57%); typical 5-session range 27,051.4–28,726.3. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "drivers": "Nasdaq 100 futures are up about 0.3-0.5% premarket as chips (Broadcom +1%, Nvidia, AMD) steady after Tuesday's export-curb sell-off and cybersecurity stocks gain over 3%; Alphabet is down about 0.5% after disclosing that hackers obtained partial Gemini code (Yahoo Finance, HK MoneyClub).",
+   "analysis": "Nasdaq 100 is mixed: price is +0.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved -0.5% over 5 trading days and +3.9% over 30 days (RSI 54). Its 30-day correlation with BTC is 0.42. In similar past conditions (241 days), it closed higher 5 trading days later 60% of the time (all days: 57%); typical 5-session range 27,051.4–28,726.3. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   },
   {
    "asset": "STRK",
@@ -353,13 +358,13 @@
    "beta_btc_30d": -0.87,
    "corr_ndx_30d": 0.01,
    "rel_vs_btc_7d_pct": 3.1,
-   "funding_8h_pct": 0.005,
+   "funding_8h_pct": -0.0094,
    "dynamic": true,
-   "why": "Among the biggest 24h gainers in the top 100 (+13-16%) with volume near 44% of its market cap; the move rests on price alone, with no confirmed catalyst (The Crypto Basic, CoinGecko).",
-   "oi_usd": 18509922.3701,
-   "oi_chg_7d_pct": 22.0,
-   "drivers": "Starknet rose about 13-16% in 24h to around $0.063, rebounding from its 28 Dec low of $0.0526; no confirmed news catalyst, the move is price-driven (The Crypto Basic).",
-   "analysis": "Starknet is in an uptrend: price is 26.6% above its 50-day average and the 20-day average is above the 50-day. It moved +3.2% over 7 days and +101.3% over 30 days (RSI 58). It follows BTC closely (30-day correlation -0.25, beta -0.87: about -0.9% per 1% BTC move) and beat BTC by 3.1 points over 7 days. Funding is neutral at 0.0050% per 8h; open interest +22.0% in 7 days. In similar past conditions (174 days), it closed higher 7 days later 40% of the time (all days: 39%); typical 7-day range $0.0510–$0.0663. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "why": "Biggest 24h gainer in the top 100 after MAGMA (+20%) with volume near 54% of market cap, as its non-binding poll on a Bitcoin merged-mined L1 closed on 29 Dec with about 91% support (CoinGecko, PrimeXBT).",
+   "oi_usd": 21185735.6274,
+   "oi_chg_7d_pct": 39.6,
+   "drivers": "Starknet is up about 20% in 24h and 28% on the week, with volume near 54% of its market cap (CoinGecko). Its non-binding Snapshot poll on a Bitcoin merged-mined L1 closed on 29 Dec, with about 91% in favour as of 27 Dec; two wallets cast about 37% of votes (PrimeXBT, Wikitree).",
+   "analysis": "Starknet is in an uptrend: price is 26.6% above its 50-day average and the 20-day average is above the 50-day. It moved +3.2% over 7 days and +101.3% over 30 days (RSI 58). It follows BTC closely (30-day correlation -0.25, beta -0.87: about -0.9% per 1% BTC move) and beat BTC by 3.1 points over 7 days. Funding is slightly negative (shorts pay) at -0.0094% per 8h; open interest +39.6% in 7 days. In similar past conditions (174 days), it closed higher 7 days later 40% of the time (all days: 39%); typical 7-day range $0.0510–$0.0663. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   },
   {
    "asset": "PUMP",
@@ -390,13 +395,50 @@
    "beta_btc_30d": 0.96,
    "corr_ndx_30d": 0.49,
    "rel_vs_btc_7d_pct": 29.81,
-   "funding_8h_pct": 0.0087,
+   "funding_8h_pct": 0.0029,
    "dynamic": true,
-   "why": "Second-biggest 7-day gain in the top 100 (~+38%), after a 24 Dec short squeeze; ongoing buybacks total about $525M, but the move is mainly price-driven (The Crypto Times, Coinpaper).",
-   "oi_usd": 17497769.95,
-   "oi_chg_7d_pct": 58.8,
-   "drivers": "Pump.fun is up about 38% over 7 days, the second-biggest weekly gain in the top 100; it jumped 15.8% on 24 Dec in a short squeeze, with cumulative token buybacks of about $525M (The Crypto Times, Coinpaper).",
-   "analysis": "Pump.fun is mixed: price is +14.5% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +29.9% over 7 days and +27.9% over 30 days (RSI 66). It follows BTC closely (30-day correlation 0.77, beta 0.96: about 1.0% per 1% BTC move) and beat BTC by 29.8 points over 7 days. Funding is neutral at 0.0087% per 8h; open interest +58.8% in 7 days. In similar past conditions (94 days), it closed higher 7 days later 47% of the time (all days: 46%); typical 7-day range $0.0030–$0.0040. Biggest event: FOMC minutes of the December meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+   "why": "Second-biggest 7-day gain in the top 100 (~+37%) with volume near 12% of market cap; the move rests mainly on price after the 24 Dec short squeeze (CoinGecko, The Crypto Times).",
+   "oi_usd": 18663075.016,
+   "oi_chg_7d_pct": 69.4,
+   "drivers": "Pump.fun is up about 37% over 7 days, the second-biggest weekly gain in the top 100, but flat over 24h; the move is mainly price-driven after the 24 Dec short squeeze, with buybacks of about $525M cited (CoinGecko, The Crypto Times).",
+   "analysis": "Pump.fun is mixed: price is +14.5% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +29.9% over 7 days and +27.9% over 30 days (RSI 66). It follows BTC closely (30-day correlation 0.77, beta 0.96: about 1.0% per 1% BTC move) and beat BTC by 29.8 points over 7 days. Funding is neutral at 0.0029% per 8h; open interest +69.4% in 7 days. In similar past conditions (94 days), it closed higher 7 days later 47% of the time (all days: 46%); typical 7-day range $0.0030–$0.0040. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
+  },
+  {
+   "asset": "NEAR",
+   "name": "NEAR Protocol",
+   "group": "Crypto",
+   "as_of": "2026-12-29",
+   "price": 2.28,
+   "chg_1d_pct": 3.26,
+   "chg_7d_pct": 1.74,
+   "chg_30d_pct": -23.02,
+   "trend": "Downtrend",
+   "ema20": 2.3853,
+   "ema50": 2.7935,
+   "dist_ema50_pct": -18.38,
+   "rsi14": 39.5,
+   "atr_pct": 8.49,
+   "p_up_1d": 49,
+   "range_1d_low": 2.191,
+   "range_1d_high": 2.3876,
+   "p_up_7d": 49,
+   "range_7d_low": 2.0373,
+   "range_7d_high": 2.5664,
+   "horizon_days": 7,
+   "similar_days": 152,
+   "base_up_7d": 44,
+   "lean_7d": "No clear edge",
+   "corr_btc_30d": 0.4,
+   "beta_btc_30d": 0.43,
+   "corr_ndx_30d": 0.5,
+   "rel_vs_btc_7d_pct": 1.65,
+   "funding_8h_pct": 0.01,
+   "dynamic": true,
+   "why": "Up about 9.5% in 24h with volume near 18% of market cap, among the top-100 movers; no confirmed catalyst, the pick rests on its price and volume move (CoinGecko, Blockchain.News).",
+   "oi_usd": 34583970.284,
+   "oi_chg_7d_pct": 15.0,
+   "drivers": "NEAR is up about 9.5% in 24h with volume near 18% of its market cap, rebounding from a test of support near $2.10 on 28 Dec; no confirmed news catalyst, the pick rests on the price and volume move (CoinGecko, Blockchain.News).",
+   "analysis": "NEAR Protocol is in a downtrend: price is 18.4% below its 50-day average and the 20-day average is below the 50-day. It moved +1.7% over 7 days and -23.0% over 30 days (RSI 40). It follows BTC closely (30-day correlation 0.40, beta 0.43: about 0.4% per 1% BTC move) and beat BTC by 1.6 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +15.0% in 7 days. In similar past conditions (152 days), it closed higher 7 days later 49% of the time (all days: 44%); typical 7-day range $2.04–$2.57. Biggest event: FOMC minutes of the 8-9 Dec meeting (Fed hiked 25 bp) today, Wed 30 Dec at 20:00 CET; US jobless claims Thu 31 Dec at 14:30 CET; US markets closed Fri 1 Jan."
   }
  ],
  "prices": [
@@ -8799,6 +8841,846 @@
    "close": 0.003415,
    "ema20": 0.002923,
    "ema50": 0.002982
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-01",
+   "close": 1.887,
+   "ema20": 1.8281,
+   "ema50": 1.8122
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-02",
+   "close": 1.888,
+   "ema20": 1.8338,
+   "ema50": 1.8151
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-03",
+   "close": 1.955,
+   "ema20": 1.8453,
+   "ema50": 1.8206
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-04",
+   "close": 2.172,
+   "ema20": 1.8764,
+   "ema50": 1.8344
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-05",
+   "close": 2.192,
+   "ema20": 1.9065,
+   "ema50": 1.8484
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-06",
+   "close": 2.439,
+   "ema20": 1.9572,
+   "ema50": 1.8716
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-07",
+   "close": 2.308,
+   "ema20": 1.9906,
+   "ema50": 1.8887
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-08",
+   "close": 2.32,
+   "ema20": 2.022,
+   "ema50": 1.9056
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-09",
+   "close": 2.485,
+   "ema20": 2.0661,
+   "ema50": 1.9283
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-10",
+   "close": 2.442,
+   "ema20": 2.1019,
+   "ema50": 1.9485
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-11",
+   "close": 2.364,
+   "ema20": 2.1268,
+   "ema50": 1.9648
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-12",
+   "close": 2.371,
+   "ema20": 2.1501,
+   "ema50": 1.9807
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-13",
+   "close": 2.298,
+   "ema20": 2.1642,
+   "ema50": 1.9931
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-14",
+   "close": 2.469,
+   "ema20": 2.1932,
+   "ema50": 2.0118
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-15",
+   "close": 2.337,
+   "ema20": 2.2069,
+   "ema50": 2.0246
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-16",
+   "close": 2.621,
+   "ema20": 2.2463,
+   "ema50": 2.0479
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-17",
+   "close": 3.147,
+   "ema20": 2.3321,
+   "ema50": 2.091
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-18",
+   "close": 3.763,
+   "ema20": 2.4684,
+   "ema50": 2.1566
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-19",
+   "close": 3.588,
+   "ema20": 2.575,
+   "ema50": 2.2127
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-20",
+   "close": 4.167,
+   "ema20": 2.7266,
+   "ema50": 2.2894
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-21",
+   "close": 4.271,
+   "ema20": 2.8737,
+   "ema50": 2.3671
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-22",
+   "close": 4.426,
+   "ema20": 3.0216,
+   "ema50": 2.4478
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-23",
+   "close": 4.332,
+   "ema20": 3.1464,
+   "ema50": 2.5217
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-24",
+   "close": 4.591,
+   "ema20": 3.2839,
+   "ema50": 2.6029
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-25",
+   "close": 4.95,
+   "ema20": 3.4426,
+   "ema50": 2.6949
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-26",
+   "close": 5.038,
+   "ema20": 3.5946,
+   "ema50": 2.7868
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-27",
+   "close": 5.387,
+   "ema20": 3.7653,
+   "ema50": 2.8888
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-28",
+   "close": 4.823,
+   "ema20": 3.866,
+   "ema50": 2.9646
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-29",
+   "close": 4.886,
+   "ema20": 3.9631,
+   "ema50": 3.04
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-09-30",
+   "close": 5.341,
+   "ema20": 4.0944,
+   "ema50": 3.1302
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-01",
+   "close": 4.809,
+   "ema20": 4.1624,
+   "ema50": 3.196
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-02",
+   "close": 4.692,
+   "ema20": 4.2129,
+   "ema50": 3.2547
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-03",
+   "close": 4.833,
+   "ema20": 4.2719,
+   "ema50": 3.3166
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-04",
+   "close": 4.917,
+   "ema20": 4.3334,
+   "ema50": 3.3794
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-05",
+   "close": 5.294,
+   "ema20": 4.4249,
+   "ema50": 3.4544
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-06",
+   "close": 5.066,
+   "ema20": 4.4859,
+   "ema50": 3.5176
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-07",
+   "close": 5.335,
+   "ema20": 4.5668,
+   "ema50": 3.5889
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-08",
+   "close": 4.464,
+   "ema20": 4.557,
+   "ema50": 3.6232
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-09",
+   "close": 4.885,
+   "ema20": 4.5882,
+   "ema50": 3.6727
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-10",
+   "close": 5.295,
+   "ema20": 4.6555,
+   "ema50": 3.7363
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-11",
+   "close": 5.896,
+   "ema20": 4.7737,
+   "ema50": 3.821
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-12",
+   "close": 5.093,
+   "ema20": 4.8041,
+   "ema50": 3.8709
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-13",
+   "close": 5.04,
+   "ema20": 4.8266,
+   "ema50": 3.9168
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-14",
+   "close": 4.884,
+   "ema20": 4.832,
+   "ema50": 3.9547
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-15",
+   "close": 5.263,
+   "ema20": 4.8731,
+   "ema50": 4.006
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-16",
+   "close": 5.068,
+   "ema20": 4.8916,
+   "ema50": 4.0476
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-17",
+   "close": 4.863,
+   "ema20": 4.8889,
+   "ema50": 4.0796
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-18",
+   "close": 5.016,
+   "ema20": 4.901,
+   "ema50": 4.1163
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-19",
+   "close": 4.904,
+   "ema20": 4.9013,
+   "ema50": 4.1472
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-20",
+   "close": 4.933,
+   "ema20": 4.9043,
+   "ema50": 4.178
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-21",
+   "close": 5.262,
+   "ema20": 4.9384,
+   "ema50": 4.2205
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-22",
+   "close": 4.884,
+   "ema20": 4.9332,
+   "ema50": 4.2466
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-23",
+   "close": 4.691,
+   "ema20": 4.9101,
+   "ema50": 4.264
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-24",
+   "close": 4.5,
+   "ema20": 4.8711,
+   "ema50": 4.2732
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-25",
+   "close": 4.596,
+   "ema20": 4.8449,
+   "ema50": 4.2859
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-26",
+   "close": 4.51,
+   "ema20": 4.813,
+   "ema50": 4.2947
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-27",
+   "close": 4.682,
+   "ema20": 4.8005,
+   "ema50": 4.3099
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-28",
+   "close": 4.734,
+   "ema20": 4.7942,
+   "ema50": 4.3265
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-29",
+   "close": 4.059,
+   "ema20": 4.7242,
+   "ema50": 4.316
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-30",
+   "close": 4.297,
+   "ema20": 4.6835,
+   "ema50": 4.3153
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-10-31",
+   "close": 4.436,
+   "ema20": 4.6599,
+   "ema50": 4.32
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-01",
+   "close": 4.289,
+   "ema20": 4.6246,
+   "ema50": 4.3188
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-02",
+   "close": 3.867,
+   "ema20": 4.5524,
+   "ema50": 4.3011
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-03",
+   "close": 3.832,
+   "ema20": 4.4838,
+   "ema50": 4.2827
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-04",
+   "close": 4.008,
+   "ema20": 4.4385,
+   "ema50": 4.2719
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-05",
+   "close": 3.661,
+   "ema20": 4.3645,
+   "ema50": 4.248
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-06",
+   "close": 3.714,
+   "ema20": 4.3025,
+   "ema50": 4.227
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-07",
+   "close": 3.736,
+   "ema20": 4.2486,
+   "ema50": 4.2078
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-08",
+   "close": 3.586,
+   "ema20": 4.1855,
+   "ema50": 4.1834
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-09",
+   "close": 3.63,
+   "ema20": 4.1326,
+   "ema50": 4.1617
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-10",
+   "close": 3.587,
+   "ema20": 4.0806,
+   "ema50": 4.1391
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-11",
+   "close": 3.586,
+   "ema20": 4.0335,
+   "ema50": 4.1174
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-12",
+   "close": 3.423,
+   "ema20": 3.9754,
+   "ema50": 4.0902
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-13",
+   "close": 3.445,
+   "ema20": 3.9248,
+   "ema50": 4.0649
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-14",
+   "close": 3.03,
+   "ema20": 3.8396,
+   "ema50": 4.0243
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-15",
+   "close": 3.216,
+   "ema20": 3.7802,
+   "ema50": 3.9926
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-16",
+   "close": 3.16,
+   "ema20": 3.7212,
+   "ema50": 3.96
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-17",
+   "close": 3.396,
+   "ema20": 3.6902,
+   "ema50": 3.9379
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-18",
+   "close": 3.303,
+   "ema20": 3.6533,
+   "ema50": 3.913
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-19",
+   "close": 3.209,
+   "ema20": 3.611,
+   "ema50": 3.8854
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-20",
+   "close": 2.851,
+   "ema20": 3.5386,
+   "ema50": 3.8448
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-21",
+   "close": 2.893,
+   "ema20": 3.4771,
+   "ema50": 3.8075
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-22",
+   "close": 2.986,
+   "ema20": 3.4304,
+   "ema50": 3.7753
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-23",
+   "close": 2.988,
+   "ema20": 3.3882,
+   "ema50": 3.7444
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-24",
+   "close": 2.89,
+   "ema20": 3.3408,
+   "ema50": 3.7109
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-25",
+   "close": 3.055,
+   "ema20": 3.3136,
+   "ema50": 3.6852
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-26",
+   "close": 3.05,
+   "ema20": 3.2885,
+   "ema50": 3.6602
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-27",
+   "close": 3.021,
+   "ema20": 3.263,
+   "ema50": 3.6352
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-28",
+   "close": 2.97,
+   "ema20": 3.2351,
+   "ema50": 3.6091
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-29",
+   "close": 2.962,
+   "ema20": 3.2091,
+   "ema50": 3.5837
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-11-30",
+   "close": 3.141,
+   "ema20": 3.2026,
+   "ema50": 3.5664
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-01",
+   "close": 3.15,
+   "ema20": 3.1976,
+   "ema50": 3.55
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-02",
+   "close": 3.145,
+   "ema20": 3.1926,
+   "ema50": 3.5341
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-03",
+   "close": 3.489,
+   "ema20": 3.2208,
+   "ema50": 3.5324
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-04",
+   "close": 2.949,
+   "ema20": 3.1949,
+   "ema50": 3.5095
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-05",
+   "close": 2.82,
+   "ema20": 3.1592,
+   "ema50": 3.4825
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-06",
+   "close": 2.884,
+   "ema20": 3.133,
+   "ema50": 3.459
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-07",
+   "close": 2.93,
+   "ema20": 3.1137,
+   "ema50": 3.4382
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-08",
+   "close": 2.937,
+   "ema20": 3.0968,
+   "ema50": 3.4186
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-09",
+   "close": 2.809,
+   "ema20": 3.0694,
+   "ema50": 3.3947
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-10",
+   "close": 2.62,
+   "ema20": 3.0266,
+   "ema50": 3.3643
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-11",
+   "close": 2.567,
+   "ema20": 2.9829,
+   "ema50": 3.333
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-12",
+   "close": 2.475,
+   "ema20": 2.9345,
+   "ema50": 3.2994
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-13",
+   "close": 2.508,
+   "ema20": 2.8939,
+   "ema50": 3.2684
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-14",
+   "close": 2.297,
+   "ema20": 2.837,
+   "ema50": 3.2303
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-15",
+   "close": 2.335,
+   "ema20": 2.7892,
+   "ema50": 3.1952
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-16",
+   "close": 2.26,
+   "ema20": 2.7388,
+   "ema50": 3.1585
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-17",
+   "close": 2.234,
+   "ema20": 2.6907,
+   "ema50": 3.1222
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-18",
+   "close": 2.356,
+   "ema20": 2.6589,
+   "ema50": 3.0922
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-19",
+   "close": 2.427,
+   "ema20": 2.6368,
+   "ema50": 3.0661
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-20",
+   "close": 2.321,
+   "ema20": 2.6067,
+   "ema50": 3.0369
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-21",
+   "close": 2.177,
+   "ema20": 2.5658,
+   "ema50": 3.0032
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-22",
+   "close": 2.241,
+   "ema20": 2.5348,
+   "ema50": 2.9733
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-23",
+   "close": 2.216,
+   "ema20": 2.5045,
+   "ema50": 2.9436
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-24",
+   "close": 2.249,
+   "ema20": 2.4801,
+   "ema50": 2.9163
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-25",
+   "close": 2.257,
+   "ema20": 2.4589,
+   "ema50": 2.8905
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-26",
+   "close": 2.252,
+   "ema20": 2.4392,
+   "ema50": 2.8654
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-27",
+   "close": 2.198,
+   "ema20": 2.4162,
+   "ema50": 2.8393
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-28",
+   "close": 2.208,
+   "ema20": 2.3964,
+   "ema50": 2.8145
+  },
+  {
+   "asset": "NEAR",
+   "date": "2026-12-29",
+   "close": 2.28,
+   "ema20": 2.3853,
+   "ema50": 2.7935
   }
  ],
  "correlations": [
@@ -8853,6 +9735,11 @@
    "corr": 0.77
   },
   {
+   "a": "BTC",
+   "b": "NEAR",
+   "corr": 0.4
+  },
+  {
    "a": "ETH",
    "b": "BTC",
    "corr": 0.88
@@ -8903,6 +9790,11 @@
    "corr": 0.75
   },
   {
+   "a": "ETH",
+   "b": "NEAR",
+   "corr": 0.63
+  },
+  {
    "a": "SOL",
    "b": "BTC",
    "corr": 0.87
@@ -8951,6 +9843,11 @@
    "a": "SOL",
    "b": "PUMP",
    "corr": 0.8
+  },
+  {
+   "a": "SOL",
+   "b": "NEAR",
+   "corr": 0.63
   },
   {
    "a": "XRP",
@@ -9003,6 +9900,11 @@
    "corr": 0.82
   },
   {
+   "a": "XRP",
+   "b": "NEAR",
+   "corr": 0.46
+  },
+  {
    "a": "ZEC",
    "b": "BTC",
    "corr": 0.21
@@ -9051,6 +9953,11 @@
    "a": "ZEC",
    "b": "PUMP",
    "corr": 0.23
+  },
+  {
+   "a": "ZEC",
+   "b": "NEAR",
+   "corr": 0.58
   },
   {
    "a": "GOLD",
@@ -9103,6 +10010,11 @@
    "corr": -0.01
   },
   {
+   "a": "GOLD",
+   "b": "NEAR",
+   "corr": 0.13
+  },
+  {
    "a": "SPX",
    "b": "BTC",
    "corr": 0.46
@@ -9151,6 +10063,11 @@
    "a": "SPX",
    "b": "PUMP",
    "corr": 0.5
+  },
+  {
+   "a": "SPX",
+   "b": "NEAR",
+   "corr": 0.46
   },
   {
    "a": "NDX",
@@ -9203,6 +10120,11 @@
    "corr": 0.49
   },
   {
+   "a": "NDX",
+   "b": "NEAR",
+   "corr": 0.5
+  },
+  {
    "a": "STRK",
    "b": "BTC",
    "corr": -0.25
@@ -9253,6 +10175,11 @@
    "corr": -0.06
   },
   {
+   "a": "STRK",
+   "b": "NEAR",
+   "corr": 0.15
+  },
+  {
    "a": "PUMP",
    "b": "BTC",
    "corr": 0.77
@@ -9301,6 +10228,66 @@
    "a": "PUMP",
    "b": "PUMP",
    "corr": 1.0
+  },
+  {
+   "a": "PUMP",
+   "b": "NEAR",
+   "corr": 0.48
+  },
+  {
+   "a": "NEAR",
+   "b": "BTC",
+   "corr": 0.4
+  },
+  {
+   "a": "NEAR",
+   "b": "ETH",
+   "corr": 0.63
+  },
+  {
+   "a": "NEAR",
+   "b": "SOL",
+   "corr": 0.63
+  },
+  {
+   "a": "NEAR",
+   "b": "XRP",
+   "corr": 0.46
+  },
+  {
+   "a": "NEAR",
+   "b": "ZEC",
+   "corr": 0.58
+  },
+  {
+   "a": "NEAR",
+   "b": "GOLD",
+   "corr": 0.13
+  },
+  {
+   "a": "NEAR",
+   "b": "SPX",
+   "corr": 0.46
+  },
+  {
+   "a": "NEAR",
+   "b": "NDX",
+   "corr": 0.5
+  },
+  {
+   "a": "NEAR",
+   "b": "STRK",
+   "corr": 0.15
+  },
+  {
+   "a": "NEAR",
+   "b": "PUMP",
+   "corr": 0.48
+  },
+  {
+   "a": "NEAR",
+   "b": "NEAR",
+   "corr": 1.0
   }
  ],
  "macro": [
@@ -9319,11 +10306,11 @@
   {
    "factor": "DXY",
    "label": "US dollar index",
-   "as_of": "2026-12-29",
-   "level": 106.81,
+   "as_of": "2026-12-30",
+   "level": 106.9,
    "unit": "idx",
-   "chg_1d": 0.39,
-   "chg_5d": 0.61,
+   "chg_1d": 0.08,
+   "chg_5d": 0.74,
    "chg_unit": "%",
    "corr_btc_30d": -0.18,
    "effect": "The dollar firmed over 5 sessions: a stronger dollar usually weighs on crypto and gold."
@@ -9355,11 +10342,11 @@
   {
    "factor": "WTI",
    "label": "WTI crude oil",
-   "as_of": "2026-12-29",
-   "level": 78.93,
+   "as_of": "2026-12-30",
+   "level": 77.29,
    "unit": "idx",
-   "chg_1d": -1.2,
-   "chg_5d": -3.67,
+   "chg_1d": -2.08,
+   "chg_5d": -8.36,
    "chg_unit": "%",
    "corr_btc_30d": 0.21,
    "effect": "Oil fell over 5 sessions: easing energy prices cool inflation worries."
@@ -9367,11 +10354,11 @@
   {
    "factor": "GOLDF",
    "label": "Gold futures",
-   "as_of": "2026-12-29",
-   "level": 3564.2,
+   "as_of": "2026-12-30",
+   "level": 3538.1,
    "unit": "idx",
-   "chg_1d": -1.08,
-   "chg_5d": -1.97,
+   "chg_1d": -0.73,
+   "chg_5d": -1.92,
    "chg_unit": "%",
    "corr_btc_30d": 0.12,
    "effect": "Gold fell over 5 sessions: less haven demand or a firmer dollar."
@@ -9382,8 +10369,8 @@
    "as_of": "2026-12-30",
    "level": 238.3,
    "unit": "$bn",
-   "chg_1d": -0.04,
-   "chg_5d": -0.13,
+   "chg_1d": -0.05,
+   "chg_5d": -0.14,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -9392,10 +10379,10 @@
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
    "as_of": "2026-12-30",
-   "level": 2.32,
+   "level": 2.33,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": 2.2,
+   "chg_5d": 2.8,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
    "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
@@ -12007,6 +12994,30 @@
    "p_up_7d": 47,
    "range_7d_low": 0.00298,
    "range_7d_high": 0.003953,
+   "due_7d": "2027-01-05",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2026-12-30-NEAR",
+   "made_on": "2026-12-30",
+   "asset": "NEAR",
+   "base_date": "2026-12-29",
+   "base_price": 2.28,
+   "p_up_1d": 49,
+   "range_1d_low": 2.191,
+   "range_1d_high": 2.3876,
+   "due_1d": "2026-12-30",
+   "p_up_7d": 49,
+   "range_7d_low": 2.0373,
+   "range_7d_high": 2.5664,
    "due_7d": "2027-01-05",
    "close_1d": null,
    "up_1d": null,
