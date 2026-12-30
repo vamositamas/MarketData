@@ -85,7 +85,7 @@
   "forecast": null,
   "previous": null,
   "alert_time_cet": "19:00",
-  "alert_status": "Scheduled"
+  "alert_status": "Alert failed"
  },
  {
   "id": "c9",
