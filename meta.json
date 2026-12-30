@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-29",
-  "generated_at": "2026-12-29T06:46:01+01:00",
-  "summary": "Tuesday: 1 pivot-fade short to trade (top pick XRP sell limit 0.8115, SL 0.8507, TP1 0.7548), 0.5% risk = 0.5% of the 2% cap; 7 pivot buys at S2 Watch only (L7). Yesterday's 8 pivot shorts were all cancelled (TP1 traded first). BTC $49,215 (+1.93% 24h), ETH $1,583.52 (+1.87%). US Mon 28 Dec: S&P 500 −0.16%, Nasdaq 100 −0.28% on the AI-chip export law and the US strike on Cuba. No High-impact release today; FOMC minutes Wed 20:00 CET. Pattern E and gold E inactive. Crypto data CoinGecko 06:40 CET.",
-  "prev_session": "2026-12-28",
-  "btc_price": 49215,
-  "btc_change_pct": 1.93,
-  "eth_price": 1583.52,
-  "eth_change_pct": 1.87,
-  "spx_change_pct": -0.16,
-  "ndx_change_pct": -0.28,
-  "today_orders": 8,
-  "today_tradable": 1,
+  "report_date": "2026-12-30",
+  "generated_at": "2026-12-30T06:49:41+01:00",
+  "summary": "Wednesday: 2 streak-fade longs to trade (top pick AVAX buy at market 5.503, SL 5.188, TP1 5.818; runner-up ADA 0.1224, SL 0.1143, TP1 0.1305), 1.0% of the 2% cap; 7 pivot buys Watch only; 9 Thursday shorts planned for Thu 31 Dec 06:00 at 0.11% each. Yesterday's 8 pivot ideas: XRP short cancelled (TP1 first), 5 buys not reached, Watch-only DOGE (and ADA on Coinbase/OKX) filled and open. BTC $48,615 (-1.09% 24h), ETH $1,571.95 (-0.61%). US Tue 29 Dec: S&P 500 -0.34%, Nasdaq 100 -0.60% (chip sell-off, 10-year 5.06%). High-impact: FOMC minutes 20:00 CET. Pattern E and gold E inactive. Crypto data CoinGecko 06:43 CET.",
+  "prev_session": "2026-12-29",
+  "btc_price": 48615,
+  "btc_change_pct": -1.09,
+  "eth_price": 1571.95,
+  "eth_change_pct": -0.61,
+  "spx_change_pct": -0.34,
+  "ndx_change_pct": -0.6,
+  "today_orders": 9,
+  "today_tradable": 2,
   "today_watch_only": 7,
-  "planned_orders": 0
+  "planned_orders": 9
  }
 ]

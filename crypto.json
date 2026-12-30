@@ -1,102 +1,102 @@
 [
  {
-  "ticker": "VVV",
-  "name": "Venice Token",
+  "ticker": "MAGMA",
+  "name": "Magma Finance",
   "type": "Gainer",
   "rank": 1,
-  "price_usd": 37.6,
-  "change_24h_pct": 14.65,
-  "mc_rank": 41,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "PUMP",
-  "name": "Pump.fun",
-  "type": "Gainer",
-  "rank": 2,
-  "price_usd": 0.00350004,
-  "change_24h_pct": 9.64,
-  "mc_rank": 58,
-  "reason": "No clear catalyst (pattern-E breakout candidate, blocked by the BTC filter)"
- },
- {
-  "ticker": "ALGO",
-  "name": "Algorand",
-  "type": "Gainer",
-  "rank": 3,
-  "price_usd": 0.110717,
-  "change_24h_pct": 6.37,
-  "mc_rank": 64,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "OKB",
-  "name": "OKB",
-  "type": "Gainer",
-  "rank": 4,
-  "price_usd": 88.11,
-  "change_24h_pct": 5.87,
-  "mc_rank": 42,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "UNI",
-  "name": "Uniswap",
-  "type": "Gainer",
-  "rank": 5,
-  "price_usd": 4.76,
-  "change_24h_pct": 5.47,
-  "mc_rank": 28,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "LTC",
-  "name": "Litecoin",
-  "type": "Loser",
-  "rank": 1,
-  "price_usd": 39.66,
-  "change_24h_pct": -4.78,
-  "mc_rank": 25,
-  "reason": "No clear catalyst"
+  "price_usd": 4.23,
+  "change_24h_pct": 330.01,
+  "mc_rank": 69,
+  "reason": "Reports tie the surge to its new Upbit listing; extremely thin, volatile float."
  },
  {
   "ticker": "STRK",
   "name": "Starknet",
-  "type": "Loser",
+  "type": "Gainer",
   "rank": 2,
-  "price_usd": 0.055369,
-  "change_24h_pct": -2.28,
-  "mc_rank": 99,
-  "reason": "No clear catalyst"
+  "price_usd": 0.065143,
+  "change_24h_pct": 18.1,
+  "mc_rank": 93,
+  "reason": "No clear catalyst; extends a volatile December rebound."
  },
  {
-  "ticker": "KAS",
-  "name": "Kaspa",
-  "type": "Loser",
+  "ticker": "ZEC",
+  "name": "Zcash",
+  "type": "Gainer",
   "rank": 3,
-  "price_usd": 0.02251064,
-  "change_24h_pct": -2.01,
-  "mc_rank": 84,
-  "reason": "No clear catalyst"
+  "price_usd": 940.04,
+  "change_24h_pct": 13.77,
+  "mc_rank": 10,
+  "reason": "Privacy-coin rally continues; reports cite positive Zcash ETF inflows and short liquidations."
  },
  {
-  "ticker": "BINANCELIFE",
-  "name": "BinanceLife (币安人生)",
-  "type": "Loser",
+  "ticker": "币安人生",
+  "name": "BinanceLife (BNB Chain meme coin)",
+  "type": "Gainer",
   "rank": 4,
-  "price_usd": 0.541669,
-  "change_24h_pct": -1.9,
-  "mc_rank": 88,
-  "reason": "No clear catalyst"
+  "price_usd": 0.60933,
+  "change_24h_pct": 12.52,
+  "mc_rank": 84,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "NIGHT",
+  "name": "Midnight",
+  "type": "Gainer",
+  "rank": 5,
+  "price_usd": 0.04335708,
+  "change_24h_pct": 7.35,
+  "mc_rank": 75,
+  "reason": "No clear catalyst."
  },
  {
   "ticker": "LIT",
   "name": "Lighter",
   "type": "Loser",
+  "rank": 1,
+  "price_usd": 2.18,
+  "change_24h_pct": -13.65,
+  "mc_rank": 89,
+  "reason": "Reports point to the December token-unlock cliff weighing on price despite buybacks."
+ },
+ {
+  "ticker": "RAIN",
+  "name": "Rain",
+  "type": "Loser",
+  "rank": 2,
+  "price_usd": 0.00143696,
+  "change_24h_pct": -8.88,
+  "mc_rank": 59,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "TAO",
+  "name": "Bittensor",
+  "type": "Loser",
+  "rank": 3,
+  "price_usd": 167.68,
+  "change_24h_pct": -6.35,
+  "mc_rank": 39,
+  "reason": "No clear catalyst; gives back part of last week's gain."
+ },
+ {
+  "ticker": "AAVE",
+  "name": "Aave",
+  "type": "Loser",
+  "rank": 4,
+  "price_usd": 91.52,
+  "change_24h_pct": -6.01,
+  "mc_rank": 53,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "KAS",
+  "name": "Kaspa",
+  "type": "Loser",
   "rank": 5,
-  "price_usd": 2.53,
-  "change_24h_pct": -1.61,
-  "mc_rank": 82,
-  "reason": "No clear catalyst"
+  "price_usd": 0.02135363,
+  "change_24h_pct": -5.02,
+  "mc_rank": 85,
+  "reason": "No clear catalyst."
  }
 ]

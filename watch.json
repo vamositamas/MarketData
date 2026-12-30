@@ -1,18 +1,22 @@
 [
  {
   "rank": 1,
-  "text": "No High-impact release today, so no alerts: thin year-end trade. Medium: US Case-Shiller home prices 15:00 CET; 7-year note auction 19:00 CET. Biggest risk: China retaliation for the AI-chip export law (rare-earth curbs) and fallout from the US strike on Cuba; the FOMC minutes Wed 30 Dec 20:00 CET (High; tomorrow's run schedules its alert) fall inside today's 48h window."
+  "text": "Only High-impact release today: US FOMC minutes at 20:00 CET (alert 19:00). Biggest risk: hawkish minutes with the 10-year at ~5.06% and a January hike priced near 85%, plus Chinese countermeasures before the AI-chip export law takes effect Fri 1 Jan. Thu 31 Dec: US jobless claims 14:30, thin New Year's Eve liquidity."
  },
  {
   "rank": 2,
-  "text": "Open positions: none. Yesterday's 8 pivot-fade shorts were all cancelled when prices fell and TP1 traded first (Mon 08:00 CET). 0 of 5 Pattern E slots used. Today's one tradable idea (XRP short, 0.5%) puts total open risk at 0.5% of the 2% cap."
+  "text": "Open positions: no tradable position from earlier reports (yesterday's XRP short was cancelled when TP1 traded first). Watch-only pivot buys still running to Thu 06:00: DOGE (filled Tue 19:00, +0.07R) and ADA on Coinbase/OKX. 0 of 5 Pattern E slots used. Today's two streak-fade longs (AVAX, ADA, 0.5% each) put open risk at 1.0% of the 2% cap."
  },
  {
   "rank": 3,
-  "text": "Today's orders: 1 tradable pivot-fade short — XRP sell limit 0.8115 at R2 (SL 0.8507, TP1 0.7548, TP2 0.7365; OKX 0.8107; no Coinbase order, 1.01 ATR there). Seven pivot buys at the 3rd level below price (BTC 46,948, ETH 1,498.04, SOL, BNB, AVAX, DOGE, ADA) are Watch only (L7). LINK's buy is 1.12 ATR away, so no LINK idea."
+  "text": "Tomorrow is a Thursday-short day: all 9 core coins closed below their 50-day EMA (BTC 48,075 vs 54,734), so 9 planned shorts at 06:00 CET Thu, 1% ÷ 9 = 0.11% risk each. With the streak-fade longs still open, total risk tomorrow would be 2.0% (at the cap); the ADA and AVAX shorts would offset the longs on those coins."
  },
  {
   "rank": 4,
-  "text": "Pattern E inactive: BTC closed 28 Dec at 49,024, below its 50-day EMA 55,003. Gold E inactive: PAXG closed 3,584.1, below its 20-day high 3,828.6 and 50-day EMA 3,725.6. No 5-day colour streaks; ADA and AVAX have 4 red days in a row, so a red close today would set up streak-fade buys tomorrow."
+  "text": "Pattern E inactive: BTC closed 29 Dec at 48,075, below its 50-day EMA 54,734. Gold E inactive: PAXG closed 3,525.4, below its 20-day high 3,828.6 and 50-day EMA 3,717.8."
+ },
+ {
+  "rank": 5,
+  "text": "Today's orders: AVAX and ADA hit 5 red days in a row, so streak-fade buys at the 06:00 open (AVAX 5.503, ADA 0.1224; prices are now ~1.6–1.9% higher). Seven pivot buys at S2 (BTC 46,806, SOL, XRP, BNB, DOGE, ADA, AVAX) are Watch only (L7); ETH and LINK S2 buys are just over 1 ATR away, so no idea; no pivot shorts (fewer than three levels above price)."
  }
 ]

@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "CVX",
-  "company": "Chevron Corporation",
+  "ticker": "VLO",
+  "company": "Valero Energy Corporation",
   "sector": "Energy",
-  "change_pct": 1.66,
-  "reason": "No clear catalyst"
+  "change_pct": 3.18,
+  "reason": "Refiners led energy higher on strong 2026 refining margins; no single new catalyst found."
+ },
+ {
+  "ticker": "PSX",
+  "company": "Phillips 66",
+  "sector": "Energy",
+  "change_pct": 3.11,
+  "reason": "Refiner strength alongside Valero and Marathon; no single new catalyst found."
+ },
+ {
+  "ticker": "MPC",
+  "company": "Marathon Petroleum Corporation",
+  "sector": "Energy",
+  "change_pct": 3.06,
+  "reason": "Refiner strength alongside Valero and Phillips 66; no single new catalyst found."
+ },
+ {
+  "ticker": "EXE",
+  "company": "Expand Energy Corporation",
+  "sector": "Energy",
+  "change_pct": 2.14,
+  "reason": "No clear catalyst."
  },
  {
   "ticker": "APA",
   "company": "APA Corporation",
   "sector": "Energy",
-  "change_pct": 1.17,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "TPL",
-  "company": "Texas Pacific Land Corporation",
-  "sector": "Energy",
-  "change_pct": 1.06,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "COP",
-  "company": "ConocoPhillips",
-  "sector": "Energy",
-  "change_pct": 1.02,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "OXY",
-  "company": "Occidental Petroleum Corporation",
-  "sector": "Energy",
-  "change_pct": 0.99,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "DLTR",
-  "company": "Dollar Tree, Inc.",
-  "sector": "Consumer Staples",
-  "change_pct": 4.26,
-  "reason": "Defensive bid: traders moved into consumer staples as tech slipped on the chip-export law and the Cuba strike"
- },
- {
-  "ticker": "DG",
-  "company": "Dollar General Corporation",
-  "sector": "Consumer Staples",
-  "change_pct": 3.52,
-  "reason": "Defensive bid into discount retailers alongside Dollar Tree"
- },
- {
-  "ticker": "CPB",
-  "company": "The Campbell's Company",
-  "sector": "Consumer Staples",
-  "change_pct": 3.25,
-  "reason": "Defensive bid into staples (no company-specific news found)"
- },
- {
-  "ticker": "HSY",
-  "company": "The Hershey Company",
-  "sector": "Consumer Staples",
-  "change_pct": 3.15,
-  "reason": "Defensive bid into staples"
- },
- {
-  "ticker": "TGT",
-  "company": "Target Corporation",
-  "sector": "Consumer Staples",
-  "change_pct": 2.67,
-  "reason": "Defensive bid into staples/discount retail"
- },
- {
-  "ticker": "DOW",
-  "company": "Dow Inc.",
-  "sector": "Materials",
-  "change_pct": 2.23,
-  "reason": "No clear catalyst"
- },
- {
-  "ticker": "IP",
-  "company": "International Paper Company",
-  "sector": "Materials",
-  "change_pct": 1.5,
-  "reason": "No clear catalyst"
+  "change_pct": 1.67,
+  "reason": "No clear catalyst."
  },
  {
   "ticker": "STLD",
   "company": "Steel Dynamics, Inc.",
   "sector": "Materials",
-  "change_pct": 1.15,
-  "reason": "No clear catalyst"
+  "change_pct": 1.97,
+  "reason": "No clear catalyst."
  },
  {
-  "ticker": "DD",
-  "company": "DuPont de Nemours, Inc.",
+  "ticker": "LYB",
+  "company": "LyondellBasell Industries N.V.",
   "sector": "Materials",
-  "change_pct": 1.06,
-  "reason": "No clear catalyst"
+  "change_pct": 1.96,
+  "reason": "No clear catalyst."
  },
  {
   "ticker": "NUE",
   "company": "Nucor Corporation",
   "sector": "Materials",
+  "change_pct": 1.86,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "DOW",
+  "company": "Dow Inc.",
+  "sector": "Materials",
   "change_pct": 1.05,
-  "reason": "No clear catalyst"
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "PKG",
+  "company": "Packaging Corporation of America",
+  "sector": "Materials",
+  "change_pct": 0.98,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "MRNA",
+  "company": "Moderna, Inc.",
+  "sector": "Health Care",
+  "change_pct": 6.89,
+  "reason": "A US appeals court ruled Moderna was protected from Arbutus patent claims on COVID doses sold under a government contract."
+ },
+ {
+  "ticker": "CNC",
+  "company": "Centene Corporation",
+  "sector": "Health Care",
+  "change_pct": 1.29,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "HUM",
+  "company": "Humana Inc.",
+  "sector": "Health Care",
+  "change_pct": 1.27,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "ELV",
+  "company": "Elevance Health, Inc.",
+  "sector": "Health Care",
+  "change_pct": 1.23,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "CAH",
+  "company": "Cardinal Health, Inc.",
+  "sector": "Health Care",
+  "change_pct": 0.83,
+  "reason": "No clear catalyst."
  }
 ]
