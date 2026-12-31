@@ -1,71 +1,71 @@
 [
  {
-  "ticker": "MAGMA",
-  "name": "Magma Finance",
-  "type": "Gainer",
-  "rank": 1,
-  "price_usd": 4.23,
-  "change_24h_pct": 330.01,
-  "mc_rank": 69,
-  "reason": "Reports tie the surge to its new Upbit listing; extremely thin, volatile float."
- },
- {
   "ticker": "STRK",
   "name": "Starknet",
   "type": "Gainer",
-  "rank": 2,
-  "price_usd": 0.065143,
-  "change_24h_pct": 18.1,
-  "mc_rank": 93,
-  "reason": "No clear catalyst; extends a volatile December rebound."
+  "rank": 1,
+  "price_usd": 0.083693,
+  "change_24h_pct": 27.91,
+  "mc_rank": 81,
+  "reason": "No clear catalyst; extends a late-December run tied to Starknet quantum-security plans and the 30 Dec BTC short squeeze."
  },
  {
-  "ticker": "ZEC",
-  "name": "Zcash",
+  "ticker": "MAGMA",
+  "name": "Magma Finance",
+  "type": "Gainer",
+  "rank": 2,
+  "price_usd": 5.07,
+  "change_24h_pct": 21.4,
+  "mc_rank": 67,
+  "reason": "Extends its Upbit-listing surge from the previous day (+330%); very thin, volatile float."
+ },
+ {
+  "ticker": "DASH",
+  "name": "Dash",
   "type": "Gainer",
   "rank": 3,
-  "price_usd": 940.04,
-  "change_24h_pct": 13.77,
-  "mc_rank": 10,
-  "reason": "Privacy-coin rally continues; reports cite positive Zcash ETF inflows and short liquidations."
- },
- {
-  "ticker": "币安人生",
-  "name": "BinanceLife (BNB Chain meme coin)",
-  "type": "Gainer",
-  "rank": 4,
-  "price_usd": 0.60933,
-  "change_24h_pct": 12.52,
-  "mc_rank": 84,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "NIGHT",
-  "name": "Midnight",
-  "type": "Gainer",
-  "rank": 5,
-  "price_usd": 0.04335708,
-  "change_24h_pct": 7.35,
-  "mc_rank": 75,
-  "reason": "No clear catalyst."
+  "price_usd": 36.48,
+  "change_24h_pct": 18.36,
+  "mc_rank": 100,
+  "reason": "No clear catalyst; privacy coins bid alongside Zcash (+10.7%) in the late-30 Dec rally."
  },
  {
   "ticker": "LIT",
   "name": "Lighter",
-  "type": "Loser",
-  "rank": 1,
-  "price_usd": 2.18,
-  "change_24h_pct": -13.65,
-  "mc_rank": 89,
-  "reason": "Reports point to the December token-unlock cliff weighing on price despite buybacks."
+  "type": "Gainer",
+  "rank": 4,
+  "price_usd": 2.55,
+  "change_24h_pct": 17.17,
+  "mc_rank": 84,
+  "reason": "No clear catalyst; rose with the broad market rebound and short liquidations (~$770M, mostly shorts, per Benzinga/Coinglass)."
  },
  {
-  "ticker": "RAIN",
-  "name": "Rain",
+  "ticker": "NEAR",
+  "name": "NEAR Protocol",
+  "type": "Gainer",
+  "rank": 5,
+  "price_usd": 2.62,
+  "change_24h_pct": 13.0,
+  "mc_rank": 24,
+  "reason": "Bithumb named NEAR among 10 assets for its new USDT market launching 6 Jan 2027 with zero fees (The Crypto Basic)."
+ },
+ {
+  "ticker": "BTW",
+  "name": "Bitway",
+  "type": "Loser",
+  "rank": 1,
+  "price_usd": 0.372927,
+  "change_24h_pct": -13.44,
+  "mc_rank": 125,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "PIEVERSE",
+  "name": "Pieverse",
   "type": "Loser",
   "rank": 2,
-  "price_usd": 0.00143696,
-  "change_24h_pct": -8.88,
+  "price_usd": 4.24,
+  "change_24h_pct": -7.98,
   "mc_rank": 59,
   "reason": "No clear catalyst."
  },
@@ -74,29 +74,29 @@
   "name": "Bittensor",
   "type": "Loser",
   "rank": 3,
-  "price_usd": 167.68,
-  "change_24h_pct": -6.35,
-  "mc_rank": 39,
-  "reason": "No clear catalyst; gives back part of last week's gain."
+  "price_usd": 155.26,
+  "change_24h_pct": -6.58,
+  "mc_rank": 42,
+  "reason": "Bittensor suspended block production after an exploit of ~230,000 TAO (~$36M); ~91,000 TAO recovered, users to be reimbursed (The Crypto Basic)."
  },
  {
-  "ticker": "AAVE",
-  "name": "Aave",
+  "ticker": "JST",
+  "name": "JUST",
   "type": "Loser",
   "rank": 4,
-  "price_usd": 91.52,
-  "change_24h_pct": -6.01,
-  "mc_rank": 53,
+  "price_usd": 0.177145,
+  "change_24h_pct": -4.98,
+  "mc_rank": 58,
   "reason": "No clear catalyst."
  },
  {
-  "ticker": "KAS",
-  "name": "Kaspa",
+  "ticker": "M",
+  "name": "MemeCore",
   "type": "Loser",
   "rank": 5,
-  "price_usd": 0.02135363,
-  "change_24h_pct": -5.02,
-  "mc_rank": 85,
+  "price_usd": 0.46701,
+  "change_24h_pct": -4.81,
+  "mc_rank": 63,
   "reason": "No clear catalyst."
  }
 ]

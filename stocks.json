@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "VLO",
-  "company": "Valero Energy Corporation",
-  "sector": "Energy",
-  "change_pct": 3.18,
-  "reason": "Refiners led energy higher on strong 2026 refining margins; no single new catalyst found."
- },
- {
-  "ticker": "PSX",
-  "company": "Phillips 66",
-  "sector": "Energy",
-  "change_pct": 3.11,
-  "reason": "Refiner strength alongside Valero and Marathon; no single new catalyst found."
- },
- {
-  "ticker": "MPC",
-  "company": "Marathon Petroleum Corporation",
-  "sector": "Energy",
-  "change_pct": 3.06,
-  "reason": "Refiner strength alongside Valero and Phillips 66; no single new catalyst found."
- },
- {
-  "ticker": "EXE",
-  "company": "Expand Energy Corporation",
-  "sector": "Energy",
-  "change_pct": 2.14,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "APA",
-  "company": "APA Corporation",
-  "sector": "Energy",
-  "change_pct": 1.67,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "STLD",
-  "company": "Steel Dynamics, Inc.",
-  "sector": "Materials",
-  "change_pct": 1.97,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "LYB",
-  "company": "LyondellBasell Industries N.V.",
-  "sector": "Materials",
-  "change_pct": 1.96,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "NUE",
-  "company": "Nucor Corporation",
-  "sector": "Materials",
-  "change_pct": 1.86,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "DOW",
-  "company": "Dow Inc.",
-  "sector": "Materials",
-  "change_pct": 1.05,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "PKG",
-  "company": "Packaging Corporation of America",
-  "sector": "Materials",
-  "change_pct": 0.98,
-  "reason": "No clear catalyst."
+  "ticker": "ABT",
+  "company": "Abbott Laboratories",
+  "sector": "Health Care",
+  "change_pct": 4.17,
+  "reason": "No clear catalyst found. Health care was the most resilient sector on a down day."
  },
  {
   "ticker": "MRNA",
-  "company": "Moderna, Inc.",
+  "company": "Moderna",
   "sector": "Health Care",
-  "change_pct": 6.89,
-  "reason": "A US appeals court ruled Moderna was protected from Arbutus patent claims on COVID doses sold under a government contract."
+  "change_pct": 3.54,
+  "reason": "No clear catalyst found. Extends a huge 2026 run driven by its melanoma vaccine."
  },
  {
-  "ticker": "CNC",
-  "company": "Centene Corporation",
+  "ticker": "COO",
+  "company": "The Cooper Companies",
   "sector": "Health Care",
-  "change_pct": 1.29,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "HUM",
-  "company": "Humana Inc.",
-  "sector": "Health Care",
-  "change_pct": 1.27,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "ELV",
-  "company": "Elevance Health, Inc.",
-  "sector": "Health Care",
-  "change_pct": 1.23,
-  "reason": "No clear catalyst."
+  "change_pct": 0.45,
+  "reason": "No clear catalyst found."
  },
  {
   "ticker": "CAH",
-  "company": "Cardinal Health, Inc.",
+  "company": "Cardinal Health",
   "sector": "Health Care",
-  "change_pct": 0.83,
-  "reason": "No clear catalyst."
+  "change_pct": 0.3,
+  "reason": "No clear catalyst found."
+ },
+ {
+  "ticker": "ZTS",
+  "company": "Zoetis",
+  "sector": "Health Care",
+  "change_pct": 0.25,
+  "reason": "No clear catalyst found."
+ },
+ {
+  "ticker": "NCLH",
+  "company": "Norwegian Cruise Line",
+  "sector": "Consumer Discretionary",
+  "change_pct": 2.04,
+  "reason": "No clear catalyst found. Oil fell 2–3% on the day (WTI ~$77)."
+ },
+ {
+  "ticker": "CCL",
+  "company": "Carnival",
+  "sector": "Consumer Discretionary",
+  "change_pct": 1.27,
+  "reason": "No clear catalyst found. Oil fell 2–3% on the day."
+ },
+ {
+  "ticker": "RCL",
+  "company": "Royal Caribbean",
+  "sector": "Consumer Discretionary",
+  "change_pct": 1.16,
+  "reason": "No clear catalyst found. Oil fell 2–3% on the day."
+ },
+ {
+  "ticker": "TSLA",
+  "company": "Tesla",
+  "sector": "Consumer Discretionary",
+  "change_pct": 0.86,
+  "reason": "No clear catalyst found."
+ },
+ {
+  "ticker": "GRMN",
+  "company": "Garmin",
+  "sector": "Consumer Discretionary",
+  "change_pct": 0.73,
+  "reason": "No clear catalyst found."
+ },
+ {
+  "ticker": "GEN",
+  "company": "Gen Digital",
+  "sector": "Technology",
+  "change_pct": 4.59,
+  "reason": "Cybersecurity rally after Google said code for its Gemini models was stolen, raising AI-attack fears."
+ },
+ {
+  "ticker": "CRWD",
+  "company": "CrowdStrike",
+  "sector": "Technology",
+  "change_pct": 3.41,
+  "reason": "Cybersecurity rally after the reported theft of Google Gemini model code."
+ },
+ {
+  "ticker": "FTNT",
+  "company": "Fortinet",
+  "sector": "Technology",
+  "change_pct": 3.27,
+  "reason": "Cybersecurity rally after the reported theft of Google Gemini model code."
+ },
+ {
+  "ticker": "PANW",
+  "company": "Palo Alto Networks",
+  "sector": "Technology",
+  "change_pct": 3.0,
+  "reason": "Cybersecurity rally after the reported theft of Google Gemini model code."
+ },
+ {
+  "ticker": "AKAM",
+  "company": "Akamai",
+  "sector": "Technology",
+  "change_pct": 2.72,
+  "reason": "Rose with the cybersecurity group on AI-attack fears."
  }
 ]

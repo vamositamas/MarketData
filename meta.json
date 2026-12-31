@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-30",
-  "generated_at": "2026-12-30T06:49:41+01:00",
-  "summary": "Wednesday: 2 streak-fade longs to trade (top pick AVAX buy at market 5.503, SL 5.188, TP1 5.818; runner-up ADA 0.1224, SL 0.1143, TP1 0.1305), 1.0% of the 2% cap; 7 pivot buys Watch only; 9 Thursday shorts planned for Thu 31 Dec 06:00 at 0.11% each. Yesterday's 8 pivot ideas: XRP short cancelled (TP1 first), 5 buys not reached, Watch-only DOGE (and ADA on Coinbase/OKX) filled and open. BTC $48,615 (-1.09% 24h), ETH $1,571.95 (-0.61%). US Tue 29 Dec: S&P 500 -0.34%, Nasdaq 100 -0.60% (chip sell-off, 10-year 5.06%). High-impact: FOMC minutes 20:00 CET. Pattern E and gold E inactive. Crypto data CoinGecko 06:43 CET.",
-  "prev_session": "2026-12-29",
-  "btc_price": 48615,
-  "btc_change_pct": -1.09,
-  "eth_price": 1571.95,
-  "eth_change_pct": -0.61,
-  "spx_change_pct": -0.34,
-  "ndx_change_pct": -0.6,
-  "today_orders": 9,
-  "today_tradable": 2,
-  "today_watch_only": 7,
-  "planned_orders": 9
+  "report_date": "2026-12-31",
+  "generated_at": "2026-12-31T07:05:00+01:00",
+  "summary": "Thursday: 9 Thursday shorts to trade at the 06:00 CET open, 0.11% each, 1% total (top pick BTC sell 51,358, SL 53,874, TP1 48,843; runner-up ETH 1,648.29, SL 1,733.63, TP1 1,562.95); 5 pivot buys Watch only; open risk 2.0% of the 2% cap with the ADA/AVAX streak-fade longs (+0.9R unrealised). Yesterday: Watch-only DOGE pivot buy closed +1.03R; the 7 pivot buys of 30 Dec were cancelled (TP1 first). BTC $51,228 (+5.40% 24h, late short squeeze), ETH $1,648.26 (+4.88%). US Wed 30 Dec: S&P 500 -0.84%, Nasdaq 100 -0.72% after hawkish Fed minutes. High-impact: US jobless claims 14:30 CET. Pattern E and gold E inactive. Crypto data CoinGecko 06:42 CET.",
+  "prev_session": "2026-12-30",
+  "btc_price": 51228,
+  "btc_change_pct": 5.4,
+  "eth_price": 1648.26,
+  "eth_change_pct": 4.88,
+  "spx_change_pct": -0.84,
+  "ndx_change_pct": -0.72,
+  "today_orders": 14,
+  "today_tradable": 9,
+  "today_watch_only": 5,
+  "planned_orders": 0
  }
 ]
