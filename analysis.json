@@ -1,8 +1,8 @@
 {
  "meta": {
   "report_date": "2027-01-01",
-  "generated_at": "2027-01-01T07:07:52+01:00",
-  "summary": "Of the 11 markets, 9 in a downtrend, 1 in an uptrend, 1 mixed. Altcoins move with BTC (30-day correlations -0.20–0.91) and with the Nasdaq 100 (-0.04–0.58); gold's correlation with BTC is 0.06. Fed minutes showed nearly all officials expect further hikes in 2027, with markets pricing about 85% odds of a January hike; the 10-year yield closed 2026 at 5.21%, its highest year-end since 1999, and Brent jumped about 7% to $90 on Iran strike fears (KuCoin, StockTitan). Spot BTC ETFs took about $62M of inflows on 30 Dec excluding BlackRock (Farside via CryptoTicker). Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET.",
+  "generated_at": "2027-01-01T14:50:26+01:00",
+  "summary": "Of the 11 markets, 9 in a downtrend, 1 in an uptrend, 1 mixed. Altcoins move with BTC (30-day correlations -0.20–0.91) and with the Nasdaq 100 (-0.04–0.58); gold's correlation with BTC is 0.06. No US data today: markets are closed for New Year's Day. Fed December minutes showed almost all officials expect further hikes, with about 85% odds of a hike at the 26-27 Jan meeting; the 10-year yield ended 2026 at 5.21% and Brent at $90.33 (+7%) on Iran strike fears (StockTitan, VuFine). Spot BTC ETFs took about $53M net on 30 Dec (Farside via Crypto Times). Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET.",
   "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes.",
   "core": [
    "BTC",
@@ -18,17 +18,17 @@
    {
     "asset": "STRK",
     "name": "Starknet",
-    "why": "Biggest volume-to-market-cap in the top 100 and +16% in 7 days after StarkWare's 29 Dec quantum-resistant L1 plan (CoinGecko, Cointelegraph)."
+    "why": "Top volume-to-market-cap in the top 100 and +30% in 7 days on the post-quantum L1 plan, with a 15 Jan token unlock ahead (CoinGecko, CoinMarketCap)."
    },
    {
     "asset": "NEAR",
     "name": "NEAR Protocol",
-    "why": "Up 15.6% on 31 Dec with record NEAR Intents swap volume of $4.72B in December (KuCoin)."
+    "why": "+18.5% in 7 days on heavy volume after record $4.72B NEAR Intents volume in December (CoinGecko, KuCoin)."
    },
    {
     "asset": "TAO",
     "name": "Bittensor",
-    "why": "Aftermath of the 30 Dec exploit that drained ~$37-39M of TAO; chain halted, exchanges paused services, reimbursement pledged (KuCoin, CryptoTicker)."
+    "why": "Exploit aftermath: about half of the 229K stolen TAO repaid, Korean exchanges' warning decision due 25-29 Jan (Cryptonews, ICObench)."
    }
   ]
  },
@@ -62,13 +62,13 @@
    "beta_btc_30d": 1.0,
    "corr_ndx_30d": 0.38,
    "rel_vs_btc_7d_pct": null,
-   "funding_8h_pct": 0.0055,
+   "funding_8h_pct": 0.0024,
    "dynamic": false,
    "why": null,
-   "oi_usd": 2392001590.1698,
-   "oi_chg_7d_pct": -1.4,
-   "drivers": "Short squeeze on 31 Dec (about $425M of BTC positions liquidated, ~82% shorts) lifted BTC above $51,000 on quantum-resistance ('Waystone') progress, but it faded back to about $49,200 by the close as yields rose (CryptoTicker, Motley Fool). Spot BTC ETFs took about $62M net inflows on 30 Dec excluding BlackRock (Farside); Fear & Greed 19, extreme fear (KuCoin).",
-   "analysis": "Bitcoin is in a downtrend: price is 9.1% below its 50-day average and the 20-day average is below the 50-day. It moved +0.3% over 7 days and -17.3% over 30 days (RSI 48). Its 30-day correlation with the Nasdaq 100 is 0.38, so tech stocks still matter. Funding is neutral at 0.0055% per 8h; open interest -1.4% in 7 days. In similar past conditions (148 days), it closed higher 7 days later 51% of the time (all days: 49%); typical 7-day range $46,518–$51,717. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 2434999637.2614,
+   "oi_chg_7d_pct": 0.3,
+   "drivers": "Spiked to about $51.7K on 31 Dec in thin year-end liquidity and short squeezes, then failed to hold $50K and trades near $49.4K on 1 Jan (-2.9% 24h), with about $182M of long liquidations (Company Chronicle, CoinGlass, VuFine). Ended 2026 down about 43%; spot ETFs took about $53M net on 30 Dec (Farside via Crypto Times).",
+   "analysis": "Bitcoin is in a downtrend: price is 9.1% below its 50-day average and the 20-day average is below the 50-day. It moved +0.3% over 7 days and -17.3% over 30 days (RSI 48). Its 30-day correlation with the Nasdaq 100 is 0.38, so tech stocks still matter. Funding is neutral at 0.0024% per 8h; open interest +0.3% in 7 days. In similar past conditions (148 days), it closed higher 7 days later 51% of the time (all days: 49%); typical 7-day range $46,518–$51,717. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "ETH",
@@ -99,13 +99,13 @@
    "beta_btc_30d": 0.76,
    "corr_ndx_30d": 0.58,
    "rel_vs_btc_7d_pct": 2.14,
-   "funding_8h_pct": 0.0006,
+   "funding_8h_pct": -0.0004,
    "dynamic": false,
    "why": null,
-   "oi_usd": 1282585709.9161,
-   "oi_chg_7d_pct": -3.4,
-   "drivers": "Rose to about $1,640 early on 31 Dec with the market squeeze, then slipped back to about $1,587 (-0.4%) by the evening; up about 3% over 7 days (CryptoTicker, Motley Fool). HashKey finished a first-phase quantum-safe cold-wallet migration covering 80,000 ETH (KuCoin).",
-   "analysis": "Ethereum is in a downtrend: price is 3.8% below its 50-day average and the 20-day average is below the 50-day. It moved +2.5% over 7 days and -3.8% over 30 days (RSI 54). It follows BTC closely (30-day correlation 0.89, beta 0.76: about 0.8% per 1% BTC move) and beat BTC by 2.1 points over 7 days. Funding is neutral at 0.0006% per 8h; open interest -3.4% in 7 days. In similar past conditions (183 days), it closed higher 7 days later 58% of the time (all days: 47%); typical 7-day range $1,482–$1,701. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 1345618011.5024,
+   "oi_chg_7d_pct": 1.3,
+   "drivers": "Around $1,616 on 1 Jan (-1.4% 24h) after touching about $1,645 in the year-end spike; the only large coin up over the week (+1.8%) (Company Chronicle, VuFine).",
+   "analysis": "Ethereum is in a downtrend: price is 3.8% below its 50-day average and the 20-day average is below the 50-day. It moved +2.5% over 7 days and -3.8% over 30 days (RSI 54). It follows BTC closely (30-day correlation 0.89, beta 0.76: about 0.8% per 1% BTC move) and beat BTC by 2.1 points over 7 days. Funding is slightly negative (shorts pay) at -0.0004% per 8h; open interest +1.3% in 7 days. In similar past conditions (183 days), it closed higher 7 days later 58% of the time (all days: 47%); typical 7-day range $1,482–$1,701. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "SOL",
@@ -136,13 +136,13 @@
    "beta_btc_30d": 0.81,
    "corr_ndx_30d": 0.56,
    "rel_vs_btc_7d_pct": -2.65,
-   "funding_8h_pct": 0.006,
+   "funding_8h_pct": 0.0037,
    "dynamic": false,
    "why": null,
-   "oi_usd": 212463580.5315,
-   "oi_chg_7d_pct": 1.5,
-   "drivers": "Briefly back above $60 on the 31 Dec squeeze, then about $59.6 (-1.3%) in the evening, flat over 7 days; no SOL-specific catalyst (CryptoTicker, Motley Fool).",
-   "analysis": "Solana is in a downtrend: price is 10.5% below its 50-day average and the 20-day average is below the 50-day. It moved -2.3% over 7 days and -17.5% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.87, beta 0.81: about 0.8% per 1% BTC move) and lagged BTC by 2.6 points over 7 days. Funding is neutral at 0.0060% per 8h; open interest +1.5% in 7 days. In similar past conditions (415 days), it closed higher 7 days later 50% of the time (all days: 47%); typical 7-day range $54.76–$63.76. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 216815432.6126,
+   "oi_chg_7d_pct": 3.5,
+   "drivers": "About $60.8 on 1 Jan (-2.9% 24h), giving back the 31 Dec pop to about $61.75 along with BTC (Company Chronicle, VuFine).",
+   "analysis": "Solana is in a downtrend: price is 10.5% below its 50-day average and the 20-day average is below the 50-day. It moved -2.3% over 7 days and -17.5% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.87, beta 0.81: about 0.8% per 1% BTC move) and lagged BTC by 2.6 points over 7 days. Funding is neutral at 0.0037% per 8h; open interest +3.5% in 7 days. In similar past conditions (415 days), it closed higher 7 days later 50% of the time (all days: 47%); typical 7-day range $54.76–$63.76. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "XRP",
@@ -173,13 +173,13 @@
    "beta_btc_30d": 0.75,
    "corr_ndx_30d": 0.43,
    "rel_vs_btc_7d_pct": -9.12,
-   "funding_8h_pct": 0.0002,
+   "funding_8h_pct": -0.0025,
    "dynamic": false,
    "why": null,
-   "oi_usd": 73068982.4345,
-   "oi_chg_7d_pct": -11.0,
-   "drivers": "Lagged the rebound at about $0.74, down about 7% over 7 days; Ripple's monthly escrow release is due on 1 Jan (CryptoTicker, Motley Fool).",
-   "analysis": "XRP is in a downtrend: price is 15.4% below its 50-day average and the 20-day average is below the 50-day. It moved -8.8% over 7 days and -21.9% over 30 days (RSI 37). It follows BTC closely (30-day correlation 0.91, beta 0.75: about 0.8% per 1% BTC move) and lagged BTC by 9.1 points over 7 days. Funding is neutral at 0.0002% per 8h; open interest -11.0% in 7 days. In similar past conditions (446 days), it closed higher 7 days later 52% of the time (all days: 44%); typical 7-day range $0.6820–$0.7713. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 76087615.0846,
+   "oi_chg_7d_pct": -7.3,
+   "drivers": "About $0.749 on 1 Jan (-1.4% 24h, -8.5% 7d), below $1 with a 1B XRP monthly escrow release in focus; no specific catalyst for today's dip (Company Chronicle, crypto.news).",
+   "analysis": "XRP is in a downtrend: price is 15.4% below its 50-day average and the 20-day average is below the 50-day. It moved -8.8% over 7 days and -21.9% over 30 days (RSI 37). It follows BTC closely (30-day correlation 0.91, beta 0.75: about 0.8% per 1% BTC move) and lagged BTC by 9.1 points over 7 days. Funding is slightly negative (shorts pay) at -0.0025% per 8h; open interest -7.3% in 7 days. In similar past conditions (446 days), it closed higher 7 days later 52% of the time (all days: 44%); typical 7-day range $0.6820–$0.7713. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "ZEC",
@@ -213,10 +213,10 @@
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 214684207.4323,
-   "oi_chg_7d_pct": 34.1,
-   "drivers": "Near $1,000 after Grayscale's Zcash ETF took about $18M of inflows on 29 Dec and developers announced the 'Hinoki' post-quantum proof system for the NU9 upgrade due mid-January; up about 84% in 2026 (Cointelegraph, CryptoBriefing).",
-   "analysis": "Zcash is mixed: price is +20.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +25.2% over 7 days and +22.4% over 30 days (RSI 68). It follows BTC closely (30-day correlation 0.25, beta 0.45: about 0.5% per 1% BTC move) and beat BTC by 24.9 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +34.1% in 7 days. In similar past conditions (377 days), it closed higher 7 days later 55% of the time (all days: 52%); typical 7-day range $867.77–$1,192. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 225636535.9644,
+   "oi_chg_7d_pct": 41.0,
+   "drivers": "Dipped to $979 early on 1 Jan then reclaimed $1,000 as the 4h RSI cooled from 87; still about +24% over 7 days after breaking a three-month downtrend (The Crypto Basic, CoinGecko).",
+   "analysis": "Zcash is mixed: price is +20.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +25.2% over 7 days and +22.4% over 30 days (RSI 68). It follows BTC closely (30-day correlation 0.25, beta 0.45: about 0.5% per 1% BTC move) and beat BTC by 24.9 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +41.0% in 7 days. In similar past conditions (377 days), it closed higher 7 days later 55% of the time (all days: 52%); typical 7-day range $867.77–$1,192. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "GOLD",
@@ -252,8 +252,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Spot gold briefly fell to about $3,513, its lowest in nearly five weeks, as the 10-year Treasury yield rose to 5.21% on hawkish Fed minutes (KuCoin, StockTitan).",
-   "analysis": "Gold (PAXG) is in a downtrend: price is 3.9% below its 50-day average and the 20-day average is below the 50-day. It moved -1.5% over 7 days and -0.9% over 30 days (RSI 41). It barely moves with BTC (30-day correlation 0.06), so it diversifies a crypto book. In similar past conditions (245 days), it closed higher 7 days later 54% of the time (all days: 56%); typical 7-day range $3,430.8–$3,674.4. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "drivers": "Spot gold rebounded to about $3,597 on 31 Dec but ended 2026 down about 17%; spot markets are thin for the New Year holiday (USAGold, El Fondo).",
+   "analysis": "Gold (PAXG) is in a downtrend: price is 3.9% below its 50-day average and the 20-day average is below the 50-day. It moved -1.5% over 7 days and -0.9% over 30 days (RSI 41). It barely moves with BTC (30-day correlation 0.06), so it diversifies a crypto book. In similar past conditions (245 days), it closed higher 7 days later 54% of the time (all days: 56%); typical 7-day range $3,430.8–$3,674.4. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "SPX",
@@ -289,8 +289,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Fell 0.9% to 7,265.61 on 31 Dec, a fourth straight loss, ending 2026 up 6.1% after a fourth losing month in a row; oil jumped about 6-7% on Iran strike fears and the 10-year yield hit 5.21% (StockTitan/CNBC data).",
-   "analysis": "S&P 500 is in a downtrend: price is 1.3% below its 50-day average and the 20-day average is below the 50-day. It moved -1.5% over 5 trading days and -1.9% over 30 days (RSI 48). Its 30-day correlation with BTC is 0.42. In similar past conditions (253 days), it closed higher 5 trading days later 58% of the time (all days: 58%); typical 5-session range 7,137.7–7,408.1. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "drivers": "Closed 31 Dec at 7,265.61 (-0.90%), a fourth straight daily loss and fourth monthly loss, ending 2026 up 6.1%, as the 10-year yield hit 5.21% and Brent jumped 7% on Iran strike fears; US markets closed 1 Jan (StockTitan, Coinpaper).",
+   "analysis": "S&P 500 is in a downtrend: price is 1.3% below its 50-day average and the 20-day average is below the 50-day. It moved -1.5% over 5 trading days and -1.9% over 30 days (RSI 48). Its 30-day correlation with BTC is 0.42. In similar past conditions (253 days), it closed higher 5 trading days later 58% of the time (all days: 58%); typical 5-session range 7,137.7–7,408.1. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "NDX",
@@ -326,8 +326,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "QQQ fell 1.1% on 31 Dec as chip names slid (Nvidia -1.3%, Micron -2.6%, Broadcom -1.7%) on higher yields and a bill limiting China's access to advanced US chips; the Nasdaq Composite ended 2026 up 5.4% (StockTitan).",
-   "analysis": "Nasdaq 100 is in a downtrend: price is 1.4% below its 50-day average and the 20-day average is below the 50-day. It moved -2.2% over 5 trading days and -0.9% over 30 days (RSI 49). Its 30-day correlation with BTC is 0.38. In similar past conditions (271 days), it closed higher 5 trading days later 54% of the time (all days: 57%); typical 5-session range 26,572.4–28,217.7. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "drivers": "Nasdaq-100 fell about 1% on 31 Dec (QQQ -1.06%) with chips weak (Nvidia -1.3%, Micron -2.6%) on higher yields and AI-return worries; the Nasdaq Composite ended 2026 up 5.4% (StockTitan).",
+   "analysis": "Nasdaq 100 is in a downtrend: price is 1.4% below its 50-day average and the 20-day average is below the 50-day. It moved -2.2% over 5 trading days and -0.9% over 30 days (RSI 49). Its 30-day correlation with BTC is 0.38. In similar past conditions (271 days), it closed higher 5 trading days later 54% of the time (all days: 57%); typical 5-session range 26,572.4–28,217.7. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "STRK",
@@ -358,13 +358,13 @@
    "beta_btc_30d": -0.7,
    "corr_ndx_30d": -0.04,
    "rel_vs_btc_7d_pct": 16.15,
-   "funding_8h_pct": -0.0033,
+   "funding_8h_pct": -0.0005,
    "dynamic": true,
-   "why": "Biggest volume-to-market-cap in the top 100 and +16% in 7 days after StarkWare's 29 Dec quantum-resistant L1 plan (CoinGecko, Cointelegraph).",
-   "oi_usd": 19449287.8758,
-   "oi_chg_7d_pct": 20.1,
-   "drivers": "Highest volume-to-market-cap in the top 100 (about 36%) and up about 16% in 7 days after StarkWare's 29 Dec plan for a quantum-resistant Starknet L1, though down about 8% in the last 24h (CoinGecko, Cointelegraph, CryptoBriefing).",
-   "analysis": "Starknet is in an uptrend: price is 59.0% above its 50-day average and the 20-day average is above the 50-day. It moved +16.5% over 7 days and +183.4% over 30 days (RSI 69). It follows BTC closely (30-day correlation -0.20, beta -0.70: about -0.7% per 1% BTC move) and beat BTC by 16.1 points over 7 days. Funding is slightly negative (shorts pay) at -0.0033% per 8h; open interest +20.1% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 40% of the time (all days: 39%); typical 7-day range $0.0671–$0.0878. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "why": "Top volume-to-market-cap in the top 100 and +30% in 7 days on the post-quantum L1 plan, with a 15 Jan token unlock ahead (CoinGecko, CoinMarketCap).",
+   "oi_usd": 21100026.3871,
+   "oi_chg_7d_pct": 30.3,
+   "drivers": "Still the highest volume-to-market-cap in the top 100 (about 31%) and +30% in 7 days on StarkWare's plan to settle on its own post-quantum L1, with an L1 testnet planned around 17 Jan and a roughly 127-163M STRK unlock on 15 Jan (CoinGecko, CoinMarketCap).",
+   "analysis": "Starknet is in an uptrend: price is 59.0% above its 50-day average and the 20-day average is above the 50-day. It moved +16.5% over 7 days and +183.4% over 30 days (RSI 69). It follows BTC closely (30-day correlation -0.20, beta -0.70: about -0.7% per 1% BTC move) and beat BTC by 16.1 points over 7 days. Funding is slightly negative (shorts pay) at -0.0005% per 8h; open interest +30.3% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 40% of the time (all days: 39%); typical 7-day range $0.0671–$0.0878. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "NEAR",
@@ -395,13 +395,13 @@
    "beta_btc_30d": 0.5,
    "corr_ndx_30d": 0.45,
    "rel_vs_btc_7d_pct": 10.9,
-   "funding_8h_pct": 0.01,
+   "funding_8h_pct": 0.0096,
    "dynamic": true,
-   "why": "Up 15.6% on 31 Dec with record NEAR Intents swap volume of $4.72B in December (KuCoin).",
-   "oi_usd": 33495627.459,
-   "oi_chg_7d_pct": 9.7,
-   "drivers": "Up 15.6% on 31 Dec as NEAR Intents December volume reached $4.72B by 29 Dec, above November's full month, with about $2M of NEAR bought back in 30 days; up about 12% over 7 days (KuCoin, CoinGecko).",
-   "analysis": "NEAR Protocol is in a downtrend: price is 9.8% below its 50-day average and the 20-day average is below the 50-day. It moved +11.2% over 7 days and -20.6% over 30 days (RSI 50). It follows BTC closely (30-day correlation 0.44, beta 0.50: about 0.5% per 1% BTC move) and beat BTC by 10.9 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +9.7% in 7 days. In similar past conditions (153 days), it closed higher 7 days later 49% of the time (all days: 44%); typical 7-day range $2.24–$2.82. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "why": "+18.5% in 7 days on heavy volume after record $4.72B NEAR Intents volume in December (CoinGecko, KuCoin).",
+   "oi_usd": 36725863.258,
+   "oi_chg_7d_pct": 20.3,
+   "drivers": "+18.5% over 7 days with volume about 15% of market cap, following record NEAR Intents swap volume of $4.72B in December (CoinGecko, KuCoin).",
+   "analysis": "NEAR Protocol is in a downtrend: price is 9.8% below its 50-day average and the 20-day average is below the 50-day. It moved +11.2% over 7 days and -20.6% over 30 days (RSI 50). It follows BTC closely (30-day correlation 0.44, beta 0.50: about 0.5% per 1% BTC move) and beat BTC by 10.9 points over 7 days. Funding is neutral at 0.0096% per 8h; open interest +20.3% in 7 days. In similar past conditions (153 days), it closed higher 7 days later 49% of the time (all days: 44%); typical 7-day range $2.24–$2.82. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "TAO",
@@ -432,13 +432,13 @@
    "beta_btc_30d": 0.64,
    "corr_ndx_30d": 0.51,
    "rel_vs_btc_7d_pct": -7.52,
-   "funding_8h_pct": -0.0545,
+   "funding_8h_pct": -0.0748,
    "dynamic": true,
-   "why": "Aftermath of the 30 Dec exploit that drained ~$37-39M of TAO; chain halted, exchanges paused services, reimbursement pledged (KuCoin, CryptoTicker).",
-   "oi_usd": 15485490.812,
-   "oi_chg_7d_pct": 16.9,
-   "drivers": "About 229,000 TAO (~$37-39M) was drained in a 30 Dec exploit tied to the post-quantum wallet key-migration feature; block production was halted, several exchanges paused deposits and withdrawals, and the co-founder pledged to replace users' TAO (KuCoin, CryptoTicker).",
-   "analysis": "Bittensor is in a downtrend: price is 12.6% below its 50-day average and the 20-day average is below the 50-day. It moved -7.2% over 7 days and -13.9% over 30 days (RSI 41). It follows BTC closely (30-day correlation 0.55, beta 0.64: about 0.6% per 1% BTC move) and lagged BTC by 7.5 points over 7 days. Funding is slightly negative (shorts pay) at -0.0545% per 8h; open interest +16.9% in 7 days. In similar past conditions (416 days), it closed higher 7 days later 46% of the time (all days: 45%); typical 7-day range $139.16–$177.36. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan) and reopen Mon 4 Jan at 15:30 CET."
+   "why": "Exploit aftermath: about half of the 229K stolen TAO repaid, Korean exchanges' warning decision due 25-29 Jan (Cryptonews, ICObench).",
+   "oi_usd": 15519137.7257,
+   "oi_chg_7d_pct": 17.1,
+   "drivers": "Nearly half of the ~229,000 TAO drained in the 30 Dec exploit has been repaid; Upbit and Bithumb put TAO on investment warning with a decision due the week of 25-29 Jan (Cryptonews, ICObench).",
+   "analysis": "Bittensor is in a downtrend: price is 12.6% below its 50-day average and the 20-day average is below the 50-day. It moved -7.2% over 7 days and -13.9% over 30 days (RSI 41). It follows BTC closely (30-day correlation 0.55, beta 0.64: about 0.6% per 1% BTC move) and lagged BTC by 7.5 points over 7 days. Funding is slightly negative (shorts pay) at -0.0748% per 8h; open interest +17.1% in 7 days. In similar past conditions (416 days), it closed higher 7 days later 46% of the time (all days: 45%); typical 7-day range $139.16–$177.36. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
   }
  ],
  "prices": [
@@ -10369,8 +10369,8 @@
    "as_of": "2027-01-01",
    "level": 238.0,
    "unit": "$bn",
-   "chg_1d": -0.18,
-   "chg_5d": -0.47,
+   "chg_1d": -0.17,
+   "chg_5d": -0.46,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -10379,13 +10379,13 @@
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
    "as_of": "2027-01-01",
-   "level": 2.39,
+   "level": 2.43,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": -1.4,
+   "chg_5d": 0.3,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
-   "effect": "Leverage is being cut (open interest down over 7 days): less fuel for squeezes."
+   "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
   }
  ],
  "forecasts": [
