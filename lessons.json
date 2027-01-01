@@ -1,5 +1,18 @@
 [
  {
+  "id": "R-2027-01-01-monthly",
+  "type": "Review",
+  "status": "Active",
+  "since": "2027-01-01",
+  "last_reviewed": "2027-01-01",
+  "lesson": "Monthly re-check of December 2026: A pivot fade, B Thursday short, E breakout and E-GOLD in line with their backtests; C streak fade WEAKENING (last 3 months -0.20R per trade on 25 trades).",
+  "evidence": "Binance backtest, 06:00 CET entries, fees included, SL counted first when one candle hits both; every calendar day; whole period 1 Jun 2024-31 Dec 2026 for A/B/C, last 3 months = report dates 1 Oct-31 Dec 2026 with the exit window finished. A pivot-fade shorts within 1 ATR (7 tradable coins): 1,477 orders, fill 13.4%, 198 fills, 59% won, +0.10R per fill, net +19.8R; last 3 months 21 fills (fill 11.3%), 90% won, +0.74R, +15.6R (all 9 coins: 240 fills, +0.095R; 3m 24 fills, +0.71R). Shorts per coin (fills, R/fill): BTC 36 +0.12, ETH 31 -0.05, SOL 21 +0.14, XRP 23 +0.22, BNB 22 +0.04, DOGE 31 +0.21, ADA 23 +0.06, LINK 20 +0.11, AVAX 33 +0.04. A longs (BTC, BNB, LINK, SOL, AVAX): 130 fills of 1,064 (12.2%), +0.07R; 3m 10 fills, +0.11R. B Thursday short: 719 trades on 110 Thursdays, 61% won, +0.15R, net +109.5R, 57% of Thursdays positive, worst Thursday -6.7R; 3m 87 trades, 64% won, +0.31R, +27.2R (expectation +0.21R; Jun 2024-Dec 2026 re-test +0.16R). C streak fade: 404 trades, 55% won, +0.07R, net +27.7R (expectation +0.13R, half = +0.067R, so only just above); 3m 25 trades, 48% won, -0.20R, net -5.1R, of which 5 straight -1R stops on XRP longs on 10-14 Nov 2026 during a 5-9 day red streak. E breakout (daily candles, entry at the daily open, 5 slots): Apr 2020-Dec 2026 457 trades, 43% won, +0.52R, net +237.6R; 2025-26 113 trades +0.19R; 3m 5 trades (all early Oct: AAVE, JST, WLD, SKY, INJ), 0 won, -0.81R (below 20 trades, no flag). E-GOLD (PAXG hourly, 06:00 CET): Dec 2020-Dec 2026 49 trades, 47% won, +0.08R, net +4.1R (expectation +0.11 to +0.19R); 3m no finished trades.",
+  "rule": "No rule changes (monthly check only). C streak fade is WEAKENING (last-3-months average R negative on 25 trades) and needs the user's decision.",
+  "applied_today": "Report only.",
+  "confirmed": 0,
+  "contradicted": 0
+ },
+ {
   "id": "R-2027-01-01",
   "type": "Review",
   "status": "Active",
