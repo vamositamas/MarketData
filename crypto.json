@@ -1,102 +1,102 @@
 [
  {
-  "ticker": "STRK",
-  "name": "Starknet",
+  "ticker": "PI",
+  "name": "Pi Network",
   "type": "Gainer",
   "rank": 1,
-  "price_usd": 0.083693,
-  "change_24h_pct": 27.91,
-  "mc_rank": 81,
-  "reason": "No clear catalyst; extends a late-December run tied to Starknet quantum-security plans and the 30 Dec BTC short squeeze."
+  "price_usd": 0.058251,
+  "change_24h_pct": 3.06,
+  "mc_rank": 76,
+  "reason": "No clear catalyst; held up while the market fell."
+ },
+ {
+  "ticker": "XMR",
+  "name": "Monero",
+  "type": "Gainer",
+  "rank": 2,
+  "price_usd": 399.02,
+  "change_24h_pct": 0.27,
+  "mc_rank": 14,
+  "reason": "No clear catalyst; privacy coins held up (ZEC also strong this week)."
+ },
+ {
+  "ticker": "PEARL",
+  "name": "Pearl",
+  "type": "Gainer",
+  "rank": 3,
+  "price_usd": 1.41,
+  "change_24h_pct": 0.24,
+  "mc_rank": 86,
+  "reason": "No clear catalyst."
+ },
+ {
+  "ticker": "HYPE",
+  "name": "Hyperliquid",
+  "type": "Gainer",
+  "rank": 4,
+  "price_usd": 70.07,
+  "change_24h_pct": 0.11,
+  "mc_rank": 11,
+  "reason": "No clear catalyst; flat while most large coins fell."
+ },
+ {
+  "ticker": "TRX",
+  "name": "TRON",
+  "type": "Gainer",
+  "rank": 5,
+  "price_usd": 0.286081,
+  "change_24h_pct": -0.01,
+  "mc_rank": 9,
+  "reason": "No clear catalyst; flat, low-volatility large cap."
  },
  {
   "ticker": "MAGMA",
   "name": "Magma Finance",
-  "type": "Gainer",
-  "rank": 2,
-  "price_usd": 5.07,
-  "change_24h_pct": 21.4,
-  "mc_rank": 67,
-  "reason": "Extends its Upbit-listing surge from the previous day (+330%); very thin, volatile float."
- },
- {
-  "ticker": "DASH",
-  "name": "Dash",
-  "type": "Gainer",
-  "rank": 3,
-  "price_usd": 36.48,
-  "change_24h_pct": 18.36,
-  "mc_rank": 100,
-  "reason": "No clear catalyst; privacy coins bid alongside Zcash (+10.7%) in the late-30 Dec rally."
- },
- {
-  "ticker": "LIT",
-  "name": "Lighter",
-  "type": "Gainer",
-  "rank": 4,
-  "price_usd": 2.55,
-  "change_24h_pct": 17.17,
-  "mc_rank": 84,
-  "reason": "No clear catalyst; rose with the broad market rebound and short liquidations (~$770M, mostly shorts, per Benzinga/Coinglass)."
- },
- {
-  "ticker": "NEAR",
-  "name": "NEAR Protocol",
-  "type": "Gainer",
-  "rank": 5,
-  "price_usd": 2.62,
-  "change_24h_pct": 13.0,
-  "mc_rank": 24,
-  "reason": "Bithumb named NEAR among 10 assets for its new USDT market launching 6 Jan 2027 with zero fees (The Crypto Basic)."
- },
- {
-  "ticker": "BTW",
-  "name": "Bitway",
   "type": "Loser",
   "rank": 1,
-  "price_usd": 0.372927,
-  "change_24h_pct": -13.44,
-  "mc_rank": 125,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "PIEVERSE",
-  "name": "Pieverse",
-  "type": "Loser",
-  "rank": 2,
-  "price_usd": 4.24,
-  "change_24h_pct": -7.98,
-  "mc_rank": 59,
-  "reason": "No clear catalyst."
- },
- {
-  "ticker": "TAO",
-  "name": "Bittensor",
-  "type": "Loser",
-  "rank": 3,
-  "price_usd": 155.26,
-  "change_24h_pct": -6.58,
-  "mc_rank": 42,
-  "reason": "Bittensor suspended block production after an exploit of ~230,000 TAO (~$36M); ~91,000 TAO recovered, users to be reimbursed (The Crypto Basic)."
- },
- {
-  "ticker": "JST",
-  "name": "JUST",
-  "type": "Loser",
-  "rank": 4,
-  "price_usd": 0.177145,
-  "change_24h_pct": -4.98,
-  "mc_rank": 58,
-  "reason": "No clear catalyst."
+  "price_usd": 2.79,
+  "change_24h_pct": -44.61,
+  "mc_rank": 93,
+  "reason": "No clear catalyst found; led the market decliners for a second day (Tokenpost reported a 42% drop)."
  },
  {
   "ticker": "M",
   "name": "MemeCore",
   "type": "Loser",
+  "rank": 2,
+  "price_usd": 0.270484,
+  "change_24h_pct": -41.99,
+  "mc_rank": 82,
+  "reason": "No clear catalyst found; sharp sell-off in thin holiday trade."
+ },
+ {
+  "ticker": "WLD",
+  "name": "Worldcoin",
+  "type": "Loser",
+  "rank": 3,
+  "price_usd": 0.231228,
+  "change_24h_pct": -9.97,
+  "mc_rank": 65,
+  "reason": "No clear catalyst; fell with the wider market as BTC slipped back below $50,000."
+ },
+ {
+  "ticker": "STRK",
+  "name": "Starknet",
+  "type": "Loser",
+  "rank": 4,
+  "price_usd": 0.07726,
+  "change_24h_pct": -7.71,
+  "mc_rank": 81,
+  "reason": "No clear catalyst; fell with the wider market."
+ },
+ {
+  "ticker": "ALGO",
+  "name": "Algorand",
+  "type": "Loser",
   "rank": 5,
-  "price_usd": 0.46701,
-  "change_24h_pct": -4.81,
-  "mc_rank": 63,
-  "reason": "No clear catalyst."
+  "price_usd": 0.111764,
+  "change_24h_pct": -7.49,
+  "mc_rank": 62,
+  "reason": "No clear catalyst; fell with the wider market."
  }
 ]

@@ -1,18 +1,18 @@
 [
  {
-  "report_date": "2026-12-31",
-  "generated_at": "2026-12-31T07:05:00+01:00",
-  "summary": "Thursday: 9 Thursday shorts to trade at the 06:00 CET open, 0.11% each, 1% total (top pick BTC sell 51,358, SL 53,874, TP1 48,843; runner-up ETH 1,648.29, SL 1,733.63, TP1 1,562.95); 5 pivot buys Watch only; open risk 2.0% of the 2% cap with the ADA/AVAX streak-fade longs (+0.9R unrealised). Yesterday: Watch-only DOGE pivot buy closed +1.03R; the 7 pivot buys of 30 Dec were cancelled (TP1 first). BTC $51,228 (+5.40% 24h, late short squeeze), ETH $1,648.26 (+4.88%). US Wed 30 Dec: S&P 500 -0.84%, Nasdaq 100 -0.72% after hawkish Fed minutes. High-impact: US jobless claims 14:30 CET. Pattern E and gold E inactive. Crypto data CoinGecko 06:42 CET.",
-  "prev_session": "2026-12-30",
-  "btc_price": 51228,
-  "btc_change_pct": 5.4,
-  "eth_price": 1648.26,
-  "eth_change_pct": 4.88,
-  "spx_change_pct": -0.84,
-  "ndx_change_pct": -0.72,
-  "today_orders": 14,
-  "today_tradable": 9,
-  "today_watch_only": 5,
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01T06:48:00+01:00",
+  "summary": "New Year's Day: no backtested setup today; nothing to trade (3rd pivot levels 1.2–1.8 ATR away, no 5-day streak, E and gold E inactive). Yesterday: all 9 Thursday shorts won, net +6.98R (Bybit; Coinbase +7.09R, OKX +7.09R); AVAX streak-fade long closed +0.48R; ADA streak-fade long still open with TP1 banked. BTC $49,116 (-4.12% 24h), ETH $1,592.05 (-3.41%). US Thu 31 Dec: S&P 500 -0.90%, Nasdaq 100 -1.06% as oil jumped on Iran reports and a 15% copper tariff starts today. No High-impact releases; US markets closed. Crypto data CoinGecko 06:40 CET.",
+  "prev_session": "2026-12-31",
+  "btc_price": 49116,
+  "btc_change_pct": -4.12,
+  "eth_price": 1592.05,
+  "eth_change_pct": -3.41,
+  "spx_change_pct": -0.9,
+  "ndx_change_pct": -1.06,
+  "today_orders": 0,
+  "today_tradable": 0,
+  "today_watch_only": 0,
   "planned_orders": 0
  }
 ]

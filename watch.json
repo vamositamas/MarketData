@@ -1,22 +1,22 @@
 [
  {
   "rank": 1,
-  "text": "Only High-impact release today: US initial jobless claims at 14:30 CET (forecast ~187K, previous 181K; the 13:30 alert could not be scheduled from this run). Biggest risk: thin New Year's Eve liquidity right after BTC's +5% short squeeze and hawkish Fed minutes (January hike ~85% priced, 10-year ~5.06%) — sharp moves either way."
+  "text": "No High-impact releases today: New Year's Day, with US and most global markets closed and very thin crypto liquidity. Biggest risk: Iran/oil headlines and US 10-year yields above 5%. Next High-impact release: US jobs report Fri 8 Jan 14:30 CET."
  },
  {
   "rank": 2,
-  "text": "US futures overnight n/a (Yahoo has no 06:00 CET S&P futures candle; indicative −0.1%) — L14 observation only, trades are unchanged."
+  "text": "Open from earlier reports: ADA streak-fade long (2026-12-30-c1; TP1 banked, SL at entry 0.1224, time exit Sat 02 Jan 06:00) and four filled Watch-only pivot buys (XRP 0.7442, DOGE 0.04586, LINK 7.404, AVAX 5.502; exit Sat 02 Jan 07:00). Pattern E slots used: 0 of 5. Open risk 0.5% of the 2% cap (ADA, now risk-free with SL at entry)."
  },
  {
   "rank": 3,
-  "text": "Thursday shorts: all 9 core coins closed below their 50-day EMA, so 9 shorts were sold at the 06:00 CET open, 0.11% risk each (1% total); they close Fri 01 Jan 06:00 CET. Note they start right after a sharp rally, and the ADA and AVAX shorts offset the open ADA/AVAX longs."
+  "text": "No backtested setup today: every 3rd pivot level above price is 1.2–1.8 x ATR14 away (over the 1-ATR limit), there are fewer than three levels below price for the buys, and no coin has a 5-day colour streak."
  },
  {
   "rank": 4,
-  "text": "Open positions: streak-fade longs ADA (+0.90R) and AVAX (+0.87R) unrealised, time exit Sat 02 Jan 06:00 CET; no resting orders from earlier reports; E slots 0 of 5 used. Total open risk 2.0% of the 2% cap (longs 1.0% + Thursday shorts 1.0%), so today's 5 pivot buys stay Watch only."
+  "text": "Pattern E inactive: BTC closed 31 Dec at 49,383, 11% below its 50-day EMA 55,762. Gold E inactive: PAXG closed 3,560.3, below its 20-day high 3,725.8 and 50-day EMA 3,703.8."
  },
  {
   "rank": 5,
-  "text": "Pattern E inactive: BTC closed 30 Dec at 49,999, below its 50-day EMA (~54,545). Gold E inactive: PAXG closed at 3,511.9, below its 20-day high (3,815.7) and its 50-day EMA (~3,710)."
+  "text": "Thursday shorts of 31 Dec all closed in profit: 9 of 9, net +6.98R on Bybit (LINK and AVAX hit TP1), as BTC's rally to 51,657 faded back to about 49,100."
  }
 ]

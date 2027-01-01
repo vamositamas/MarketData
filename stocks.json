@@ -1,107 +1,107 @@
 [
  {
-  "ticker": "ABT",
-  "company": "Abbott Laboratories",
-  "sector": "Health Care",
-  "change_pct": 4.17,
-  "reason": "No clear catalyst found. Health care was the most resilient sector on a down day."
+  "ticker": "CVX",
+  "company": "Chevron",
+  "sector": "Energy",
+  "change_pct": 1.29,
+  "reason": "Oil jumped about 6% (Brent above $89) on reports of possible US strikes on Iran."
  },
  {
-  "ticker": "MRNA",
-  "company": "Moderna",
-  "sector": "Health Care",
-  "change_pct": 3.54,
-  "reason": "No clear catalyst found. Extends a huge 2026 run driven by its melanoma vaccine."
+  "ticker": "XOM",
+  "company": "Exxon Mobil",
+  "sector": "Energy",
+  "change_pct": 1.19,
+  "reason": "Oil jumped about 6% on Iran strike reports."
  },
  {
-  "ticker": "COO",
-  "company": "The Cooper Companies",
-  "sector": "Health Care",
-  "change_pct": 0.45,
+  "ticker": "VLO",
+  "company": "Valero Energy",
+  "sector": "Energy",
+  "change_pct": 0.91,
+  "reason": "Refiners rose with oil prices."
+ },
+ {
+  "ticker": "MPC",
+  "company": "Marathon Petroleum",
+  "sector": "Energy",
+  "change_pct": 0.79,
+  "reason": "Refiners rose with oil prices."
+ },
+ {
+  "ticker": "COP",
+  "company": "ConocoPhillips",
+  "sector": "Energy",
+  "change_pct": 0.74,
+  "reason": "Oil producers rose with crude on Iran strike reports."
+ },
+ {
+  "ticker": "BG",
+  "company": "Bunge Global",
+  "sector": "Consumer Staples",
+  "change_pct": 3.73,
+  "reason": "No clear catalyst found; grain traders rose together (ADM also up)."
+ },
+ {
+  "ticker": "ADM",
+  "company": "Archer-Daniels-Midland",
+  "sector": "Consumer Staples",
+  "change_pct": 1.34,
+  "reason": "No clear catalyst found; grain traders rose together (Bunge also up)."
+ },
+ {
+  "ticker": "CAG",
+  "company": "Conagra Brands",
+  "sector": "Consumer Staples",
+  "change_pct": 1.05,
+  "reason": "No clear catalyst found; defensive buying in packaged food on a down day."
+ },
+ {
+  "ticker": "CPB",
+  "company": "The Campbell's Company",
+  "sector": "Consumer Staples",
+  "change_pct": 0.77,
+  "reason": "No clear catalyst found; defensive buying in packaged food."
+ },
+ {
+  "ticker": "TSN",
+  "company": "Tyson Foods",
+  "sector": "Consumer Staples",
+  "change_pct": 0.69,
   "reason": "No clear catalyst found."
  },
  {
-  "ticker": "CAH",
-  "company": "Cardinal Health",
-  "sector": "Health Care",
-  "change_pct": 0.3,
+  "ticker": "FCX",
+  "company": "Freeport-McMoRan",
+  "sector": "Materials",
+  "change_pct": 12.53,
+  "reason": "US 15% tariff on refined copper imports from 1 Jan 2027 (30% after a year); copper jumped toward $6+/lb; closed $56.30."
+ },
+ {
+  "ticker": "ALB",
+  "company": "Albemarle",
+  "sector": "Materials",
+  "change_pct": 1.96,
+  "reason": "No clear catalyst found; metals and miners were bid after the copper tariff."
+ },
+ {
+  "ticker": "NEM",
+  "company": "Newmont",
+  "sector": "Materials",
+  "change_pct": 1.13,
+  "reason": "Gold rose about 1.5% to about $3,586 on Iran tensions."
+ },
+ {
+  "ticker": "CTVA",
+  "company": "Corteva",
+  "sector": "Materials",
+  "change_pct": 1.08,
   "reason": "No clear catalyst found."
  },
  {
-  "ticker": "ZTS",
-  "company": "Zoetis",
-  "sector": "Health Care",
-  "change_pct": 0.25,
-  "reason": "No clear catalyst found."
- },
- {
-  "ticker": "NCLH",
-  "company": "Norwegian Cruise Line",
-  "sector": "Consumer Discretionary",
-  "change_pct": 2.04,
-  "reason": "No clear catalyst found. Oil fell 2–3% on the day (WTI ~$77)."
- },
- {
-  "ticker": "CCL",
-  "company": "Carnival",
-  "sector": "Consumer Discretionary",
-  "change_pct": 1.27,
-  "reason": "No clear catalyst found. Oil fell 2–3% on the day."
- },
- {
-  "ticker": "RCL",
-  "company": "Royal Caribbean",
-  "sector": "Consumer Discretionary",
-  "change_pct": 1.16,
-  "reason": "No clear catalyst found. Oil fell 2–3% on the day."
- },
- {
-  "ticker": "TSLA",
-  "company": "Tesla",
-  "sector": "Consumer Discretionary",
-  "change_pct": 0.86,
-  "reason": "No clear catalyst found."
- },
- {
-  "ticker": "GRMN",
-  "company": "Garmin",
-  "sector": "Consumer Discretionary",
-  "change_pct": 0.73,
-  "reason": "No clear catalyst found."
- },
- {
-  "ticker": "GEN",
-  "company": "Gen Digital",
-  "sector": "Technology",
-  "change_pct": 4.59,
-  "reason": "Cybersecurity rally after Google said code for its Gemini models was stolen, raising AI-attack fears."
- },
- {
-  "ticker": "CRWD",
-  "company": "CrowdStrike",
-  "sector": "Technology",
-  "change_pct": 3.41,
-  "reason": "Cybersecurity rally after the reported theft of Google Gemini model code."
- },
- {
-  "ticker": "FTNT",
-  "company": "Fortinet",
-  "sector": "Technology",
-  "change_pct": 3.27,
-  "reason": "Cybersecurity rally after the reported theft of Google Gemini model code."
- },
- {
-  "ticker": "PANW",
-  "company": "Palo Alto Networks",
-  "sector": "Technology",
-  "change_pct": 3.0,
-  "reason": "Cybersecurity rally after the reported theft of Google Gemini model code."
- },
- {
-  "ticker": "AKAM",
-  "company": "Akamai",
-  "sector": "Technology",
-  "change_pct": 2.72,
-  "reason": "Rose with the cybersecurity group on AI-attack fears."
+  "ticker": "LYB",
+  "company": "LyondellBasell",
+  "sector": "Materials",
+  "change_pct": 1.02,
+  "reason": "No clear catalyst found; petrochemicals rose with oil."
  }
 ]
