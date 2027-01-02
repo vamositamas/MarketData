@@ -1,8 +1,8 @@
 {
  "meta": {
-  "report_date": "2027-01-01",
-  "generated_at": "2027-01-01T14:50:26+01:00",
-  "summary": "Of the 11 markets, 9 in a downtrend, 1 in an uptrend, 1 mixed. Altcoins move with BTC (30-day correlations -0.20–0.91) and with the Nasdaq 100 (-0.04–0.58); gold's correlation with BTC is 0.06. No US data today: markets are closed for New Year's Day. Fed December minutes showed almost all officials expect further hikes, with about 85% odds of a hike at the 26-27 Jan meeting; the 10-year yield ended 2026 at 5.21% and Brent at $90.33 (+7%) on Iran strike fears (StockTitan, VuFine). Spot BTC ETFs took about $53M net on 30 Dec (Farside via Crypto Times). Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET.",
+  "report_date": "2027-01-02",
+  "generated_at": "2027-01-02T07:07:53+01:00",
+  "summary": "Of the 11 markets, 9 in a downtrend, 1 in an uptrend, 1 mixed. Altcoins move with BTC (30-day correlations -0.19–0.91) and with the Nasdaq 100 (-0.04–0.58); gold's correlation with BTC is 0.07. Risk-off start to 2027: the US and Israel struck Iran late on 1 Jan, oil jumped (Brent $90.33 on 31 Dec, crude perps +7% overnight), gold rose, and the crypto Fear & Greed index fell to 12 (CryptoTicker, Wallstreetcn). The 10-year yield is near 5.2% with markets expecting further Fed hikes, and US spot BTC ETFs had a record $7.29B outflow in 2026 (CryptoDaily, Motley Fool). Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET.",
   "method": "Trend: price vs its 20- and 50-day averages. Chance up: how often the market closed higher 1 day and 7 days (5 trading days for indices) later in past days with the same trend and 7-day direction, over the last ~1,000 days (crypto, gold) or ~1,250 sessions (indices), shrunk toward 50% for small samples. Ranges: the middle 68% of 1-day and 7-day moves over the past year. Correlations and beta: 30 daily returns. Funding and open interest: OKX USDT perpetuals. Macro: Yahoo Finance; stablecoins: CoinGecko. Context only, not trade signals; every forecast is scored when its date passes.",
   "core": [
    "BTC",
@@ -18,17 +18,17 @@
    {
     "asset": "STRK",
     "name": "Starknet",
-    "why": "Top volume-to-market-cap in the top 100 and +30% in 7 days on the post-quantum L1 plan, with a 15 Jan token unlock ahead (CoinGecko, CoinMarketCap)."
+    "why": "Top volume-to-market-cap in the top 100 and +22% in 7 days on the quantum-resistant L1 plan, with a 15 Jan token unlock ahead (CoinGecko, Crypto Briefing)."
    },
    {
     "asset": "NEAR",
     "name": "NEAR Protocol",
-    "why": "+18.5% in 7 days on heavy volume after record $4.72B NEAR Intents volume in December (CoinGecko, KuCoin)."
+    "why": "+9% in 7 days on volume about 17% of market cap after record NEAR Intents volume in December (CoinGecko, KuCoin)."
    },
    {
     "asset": "TAO",
     "name": "Bittensor",
-    "why": "Exploit aftermath: about half of the 229K stolen TAO repaid, Korean exchanges' warning decision due 25-29 Jan (Cryptonews, ICObench)."
+    "why": "-14% in 7 days after the 30 Dec exploit, with Korean exchange investment warnings in place (CoinGecko, Cryptonews)."
    }
   ]
  },
@@ -37,214 +37,214 @@
    "asset": "BTC",
    "name": "Bitcoin",
    "group": "Crypto",
-   "as_of": "2026-12-31",
-   "price": 49383.0,
-   "chg_1d_pct": -1.23,
-   "chg_7d_pct": 0.35,
-   "chg_30d_pct": -17.28,
+   "as_of": "2027-01-01",
+   "price": 47381.0,
+   "chg_1d_pct": -4.05,
+   "chg_7d_pct": -5.06,
+   "chg_30d_pct": -19.6,
    "trend": "Downtrend",
-   "ema20": 48908.0,
-   "ema50": 54346.0,
-   "dist_ema50_pct": -9.13,
-   "rsi14": 48.5,
-   "atr_pct": 5.13,
-   "p_up_1d": 43,
-   "range_1d_low": 48390.0,
-   "range_1d_high": 50179.0,
-   "p_up_7d": 51,
-   "range_7d_low": 46518.0,
-   "range_7d_high": 51717.0,
+   "ema20": 48762.0,
+   "ema50": 54073.0,
+   "dist_ema50_pct": -12.38,
+   "rsi14": 42.9,
+   "atr_pct": 5.36,
+   "p_up_1d": 52,
+   "range_1d_low": 46426.0,
+   "range_1d_high": 48145.0,
+   "p_up_7d": 48,
+   "range_7d_low": 44632.0,
+   "range_7d_high": 49620.0,
    "horizon_days": 7,
-   "similar_days": 148,
+   "similar_days": 363,
    "base_up_7d": 49,
    "lean_7d": "No clear edge",
    "corr_btc_30d": 1.0,
    "beta_btc_30d": 1.0,
    "corr_ndx_30d": 0.38,
    "rel_vs_btc_7d_pct": null,
-   "funding_8h_pct": 0.0024,
+   "funding_8h_pct": 0.0015,
    "dynamic": false,
    "why": null,
-   "oi_usd": 2434999637.2614,
-   "oi_chg_7d_pct": 0.3,
-   "drivers": "Spiked to about $51.7K on 31 Dec in thin year-end liquidity and short squeezes, then failed to hold $50K and trades near $49.4K on 1 Jan (-2.9% 24h), with about $182M of long liquidations (Company Chronicle, CoinGlass, VuFine). Ended 2026 down about 43%; spot ETFs took about $53M net on 30 Dec (Farside via Crypto Times).",
-   "analysis": "Bitcoin is in a downtrend: price is 9.1% below its 50-day average and the 20-day average is below the 50-day. It moved +0.3% over 7 days and -17.3% over 30 days (RSI 48). Its 30-day correlation with the Nasdaq 100 is 0.38, so tech stocks still matter. Funding is neutral at 0.0024% per 8h; open interest +0.3% in 7 days. In similar past conditions (148 days), it closed higher 7 days later 51% of the time (all days: 49%); typical 7-day range $46,518–$51,717. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 2273358180.2825,
+   "oi_chg_7d_pct": -6.9,
+   "drivers": "Fell to about $46.3K early on 2 Jan (lowest since 23 Dec), trading near $47.2K (about -4% 24h), after the US and Israel launched strikes on Iran late on 1 Jan; about $466M of crypto liquidations in 24h, 86% longs (CryptoTicker, The Crypto Basic, EconoTimes). US spot BTC ETFs ended 2026 with a record $7.29B net outflow, their first negative year (CryptoDaily).",
+   "analysis": "Bitcoin is in a downtrend: price is 12.4% below its 50-day average and the 20-day average is below the 50-day. It moved -5.1% over 7 days and -19.6% over 30 days (RSI 43). Its 30-day correlation with the Nasdaq 100 is 0.38, so tech stocks still matter. Funding is neutral at 0.0015% per 8h; open interest -6.9% in 7 days. In similar past conditions (363 days), it closed higher 7 days later 48% of the time (all days: 49%); typical 7-day range $44,632–$49,620. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "ETH",
    "name": "Ethereum",
    "group": "Crypto",
-   "as_of": "2026-12-31",
-   "price": 1600.0,
-   "chg_1d_pct": 0.22,
-   "chg_7d_pct": 2.48,
-   "chg_30d_pct": -3.84,
+   "as_of": "2027-01-01",
+   "price": 1550.0,
+   "chg_1d_pct": -3.08,
+   "chg_7d_pct": -2.45,
+   "chg_30d_pct": -5.88,
    "trend": "Downtrend",
    "ema20": 1550.0,
-   "ema50": 1662.0,
-   "dist_ema50_pct": -3.78,
-   "rsi14": 54.2,
-   "atr_pct": 5.31,
-   "p_up_1d": 49,
-   "range_1d_low": 1557.0,
-   "range_1d_high": 1633.0,
-   "p_up_7d": 58,
-   "range_7d_low": 1482.0,
-   "range_7d_high": 1701.0,
+   "ema50": 1658.0,
+   "dist_ema50_pct": -6.5,
+   "rsi14": 48.7,
+   "atr_pct": 5.49,
+   "p_up_1d": 50,
+   "range_1d_low": 1508.0,
+   "range_1d_high": 1583.0,
+   "p_up_7d": 44,
+   "range_7d_low": 1436.0,
+   "range_7d_high": 1648.0,
    "horizon_days": 7,
-   "similar_days": 183,
+   "similar_days": 411,
    "base_up_7d": 47,
-   "lean_7d": "Leans up",
+   "lean_7d": "Leans down",
    "corr_btc_30d": 0.89,
    "beta_btc_30d": 0.76,
    "corr_ndx_30d": 0.58,
-   "rel_vs_btc_7d_pct": 2.14,
-   "funding_8h_pct": -0.0004,
+   "rel_vs_btc_7d_pct": 2.61,
+   "funding_8h_pct": 0.0033,
    "dynamic": false,
    "why": null,
-   "oi_usd": 1345618011.5024,
-   "oi_chg_7d_pct": 1.3,
-   "drivers": "Around $1,616 on 1 Jan (-1.4% 24h) after touching about $1,645 in the year-end spike; the only large coin up over the week (+1.8%) (Company Chronicle, VuFine).",
-   "analysis": "Ethereum is in a downtrend: price is 3.8% below its 50-day average and the 20-day average is below the 50-day. It moved +2.5% over 7 days and -3.8% over 30 days (RSI 54). It follows BTC closely (30-day correlation 0.89, beta 0.76: about 0.8% per 1% BTC move) and beat BTC by 2.1 points over 7 days. Funding is slightly negative (shorts pay) at -0.0004% per 8h; open interest +1.3% in 7 days. In similar past conditions (183 days), it closed higher 7 days later 58% of the time (all days: 47%); typical 7-day range $1,482–$1,701. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 1254101251.9284,
+   "oi_chg_7d_pct": -5.0,
+   "drivers": "Slipped to about $1,546 (-3% 24h) with the broad risk-off move after the Iran strikes (EconoTimes, CryptoTicker); ETH ETFs took $21.9M on 30 Dec (Crypto Reporter via CryptoTicker).",
+   "analysis": "Ethereum is in a downtrend: price is 6.5% below its 50-day average and the 20-day average is below the 50-day. It moved -2.5% over 7 days and -5.9% over 30 days (RSI 49). It follows BTC closely (30-day correlation 0.89, beta 0.76: about 0.8% per 1% BTC move) and beat BTC by 2.6 points over 7 days. Funding is neutral at 0.0033% per 8h; open interest -5.0% in 7 days. In similar past conditions (411 days), it closed higher 7 days later 44% of the time (all days: 47%); typical 7-day range $1,436–$1,648. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "SOL",
    "name": "Solana",
    "group": "Crypto",
-   "as_of": "2026-12-31",
-   "price": 59.81,
-   "chg_1d_pct": -0.98,
-   "chg_7d_pct": -2.3,
-   "chg_30d_pct": -17.49,
+   "as_of": "2027-01-01",
+   "price": 58.63,
+   "chg_1d_pct": -1.97,
+   "chg_7d_pct": -4.48,
+   "chg_30d_pct": -16.9,
    "trend": "Downtrend",
-   "ema20": 60.24,
-   "ema50": 66.85,
-   "dist_ema50_pct": -10.52,
-   "rsi14": 45.5,
-   "atr_pct": 5.61,
+   "ema20": 60.08,
+   "ema50": 66.52,
+   "dist_ema50_pct": -11.87,
+   "rsi14": 42.6,
+   "atr_pct": 5.67,
    "p_up_1d": 50,
-   "range_1d_low": 58.07,
-   "range_1d_high": 61.51,
+   "range_1d_low": 56.93,
+   "range_1d_high": 60.29,
    "p_up_7d": 50,
-   "range_7d_low": 54.76,
-   "range_7d_high": 63.76,
+   "range_7d_low": 53.68,
+   "range_7d_high": 62.5,
    "horizon_days": 7,
    "similar_days": 415,
    "base_up_7d": 47,
    "lean_7d": "No clear edge",
    "corr_btc_30d": 0.87,
-   "beta_btc_30d": 0.81,
+   "beta_btc_30d": 0.8,
    "corr_ndx_30d": 0.56,
-   "rel_vs_btc_7d_pct": -2.65,
-   "funding_8h_pct": 0.0037,
+   "rel_vs_btc_7d_pct": 0.58,
+   "funding_8h_pct": -0.0067,
    "dynamic": false,
    "why": null,
-   "oi_usd": 216815432.6126,
-   "oi_chg_7d_pct": 3.5,
-   "drivers": "About $60.8 on 1 Jan (-2.9% 24h), giving back the 31 Dec pop to about $61.75 along with BTC (Company Chronicle, VuFine).",
-   "analysis": "Solana is in a downtrend: price is 10.5% below its 50-day average and the 20-day average is below the 50-day. It moved -2.3% over 7 days and -17.5% over 30 days (RSI 46). It follows BTC closely (30-day correlation 0.87, beta 0.81: about 0.8% per 1% BTC move) and lagged BTC by 2.6 points over 7 days. Funding is neutral at 0.0037% per 8h; open interest +3.5% in 7 days. In similar past conditions (415 days), it closed higher 7 days later 50% of the time (all days: 47%); typical 7-day range $54.76–$63.76. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 212617574.8497,
+   "oi_chg_7d_pct": 3.7,
+   "drivers": "About $58 (-2.5% to -3.6% 24h, -6% 7d), losing $59 with BTC after the Iran strikes (CryptoTicker, Wallstreetcn).",
+   "analysis": "Solana is in a downtrend: price is 11.9% below its 50-day average and the 20-day average is below the 50-day. It moved -4.5% over 7 days and -16.9% over 30 days (RSI 43). It follows BTC closely (30-day correlation 0.87, beta 0.80: about 0.8% per 1% BTC move) and beat BTC by 0.6 points over 7 days. Funding is slightly negative (shorts pay) at -0.0067% per 8h; open interest +3.7% in 7 days. In similar past conditions (415 days), it closed higher 7 days later 50% of the time (all days: 47%); typical 7-day range $53.68–$62.50. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "XRP",
    "name": "XRP",
    "group": "Crypto",
-   "as_of": "2026-12-31",
-   "price": 0.7398,
-   "chg_1d_pct": -2.29,
-   "chg_7d_pct": -8.78,
-   "chg_30d_pct": -21.91,
+   "as_of": "2027-01-01",
+   "price": 0.7298,
+   "chg_1d_pct": -1.35,
+   "chg_7d_pct": -10.9,
+   "chg_30d_pct": -21.3,
    "trend": "Downtrend",
-   "ema20": 0.7842,
-   "ema50": 0.8742,
-   "dist_ema50_pct": -15.38,
-   "rsi14": 37.1,
+   "ema20": 0.779,
+   "ema50": 0.8686,
+   "dist_ema50_pct": -15.98,
+   "rsi14": 35.6,
    "atr_pct": 5.41,
    "p_up_1d": 50,
-   "range_1d_low": 0.7202,
-   "range_1d_high": 0.7553,
+   "range_1d_low": 0.7104,
+   "range_1d_high": 0.745,
    "p_up_7d": 52,
-   "range_7d_low": 0.682,
-   "range_7d_high": 0.7713,
+   "range_7d_low": 0.6715,
+   "range_7d_high": 0.7609,
    "horizon_days": 7,
-   "similar_days": 446,
+   "similar_days": 445,
    "base_up_7d": 44,
    "lean_7d": "No clear edge",
    "corr_btc_30d": 0.91,
-   "beta_btc_30d": 0.75,
+   "beta_btc_30d": 0.74,
    "corr_ndx_30d": 0.43,
-   "rel_vs_btc_7d_pct": -9.12,
-   "funding_8h_pct": -0.0025,
+   "rel_vs_btc_7d_pct": -5.84,
+   "funding_8h_pct": -0.006,
    "dynamic": false,
    "why": null,
-   "oi_usd": 76087615.0846,
-   "oi_chg_7d_pct": -7.3,
-   "drivers": "About $0.749 on 1 Jan (-1.4% 24h, -8.5% 7d), below $1 with a 1B XRP monthly escrow release in focus; no specific catalyst for today's dip (Company Chronicle, crypto.news).",
-   "analysis": "XRP is in a downtrend: price is 15.4% below its 50-day average and the 20-day average is below the 50-day. It moved -8.8% over 7 days and -21.9% over 30 days (RSI 37). It follows BTC closely (30-day correlation 0.91, beta 0.75: about 0.8% per 1% BTC move) and lagged BTC by 9.1 points over 7 days. Funding is slightly negative (shorts pay) at -0.0025% per 8h; open interest -7.3% in 7 days. In similar past conditions (446 days), it closed higher 7 days later 52% of the time (all days: 44%); typical 7-day range $0.6820–$0.7713. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 67886075.3971,
+   "oi_chg_7d_pct": -16.4,
+   "drivers": "About $0.72 (-2.5% 24h), the weakest top-10 coin over the week at about -12%; US XRP ETFs saw -$28.2M net in December (CryptoTicker).",
+   "analysis": "XRP is in a downtrend: price is 16.0% below its 50-day average and the 20-day average is below the 50-day. It moved -10.9% over 7 days and -21.3% over 30 days (RSI 36). It follows BTC closely (30-day correlation 0.91, beta 0.74: about 0.7% per 1% BTC move) and lagged BTC by 5.8 points over 7 days. Funding is slightly negative (shorts pay) at -0.0060% per 8h; open interest -16.4% in 7 days. In similar past conditions (445 days), it closed higher 7 days later 52% of the time (all days: 44%); typical 7-day range $0.6715–$0.7609. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "ZEC",
    "name": "Zcash",
    "group": "Crypto",
-   "as_of": "2026-12-31",
-   "price": 1012.0,
-   "chg_1d_pct": 3.88,
-   "chg_7d_pct": 25.23,
-   "chg_30d_pct": 22.41,
+   "as_of": "2027-01-01",
+   "price": 994.8,
+   "chg_1d_pct": -1.7,
+   "chg_7d_pct": 22.62,
+   "chg_30d_pct": 29.11,
    "trend": "Mixed",
-   "ema20": 807.17,
-   "ema50": 841.18,
-   "dist_ema50_pct": 20.31,
-   "rsi14": 67.5,
-   "atr_pct": 8.59,
+   "ema20": 825.04,
+   "ema50": 847.2,
+   "dist_ema50_pct": 17.42,
+   "rsi14": 65.6,
+   "atr_pct": 8.66,
    "p_up_1d": 49,
-   "range_1d_low": 952.56,
-   "range_1d_high": 1075.0,
+   "range_1d_low": 936.37,
+   "range_1d_high": 1057.0,
    "p_up_7d": 55,
-   "range_7d_low": 867.77,
-   "range_7d_high": 1192.0,
+   "range_7d_low": 853.02,
+   "range_7d_high": 1172.0,
    "horizon_days": 7,
    "similar_days": 377,
-   "base_up_7d": 52,
+   "base_up_7d": 53,
    "lean_7d": "No clear edge",
-   "corr_btc_30d": 0.25,
+   "corr_btc_30d": 0.26,
    "beta_btc_30d": 0.45,
    "corr_ndx_30d": 0.27,
-   "rel_vs_btc_7d_pct": 24.89,
+   "rel_vs_btc_7d_pct": 27.68,
    "funding_8h_pct": 0.01,
    "dynamic": false,
    "why": null,
-   "oi_usd": 225636535.9644,
-   "oi_chg_7d_pct": 41.0,
-   "drivers": "Dipped to $979 early on 1 Jan then reclaimed $1,000 as the 4h RSI cooled from 87; still about +24% over 7 days after breaking a three-month downtrend (The Crypto Basic, CoinGecko).",
-   "analysis": "Zcash is mixed: price is +20.3% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +25.2% over 7 days and +22.4% over 30 days (RSI 68). It follows BTC closely (30-day correlation 0.25, beta 0.45: about 0.5% per 1% BTC move) and beat BTC by 24.9 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +41.0% in 7 days. In similar past conditions (377 days), it closed higher 7 days later 55% of the time (all days: 52%); typical 7-day range $867.77–$1,192. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "oi_usd": 216196801.5954,
+   "oi_chg_7d_pct": 36.9,
+   "drivers": "Held near $983 (-0.6% 24h) while the market fell, still about +21% over 7 days and the week's best top-10 performer; co-founder Sean Bowe said its zk-SNARKs would be made post-quantum in the next few weeks, and the Grayscale Zcash ETF took $53.6M on 29-31 Dec (CryptoTicker, Farside).",
+   "analysis": "Zcash is mixed: price is +17.4% from its 50-day average, with the 20-day and 50-day averages disagreeing. It moved +22.6% over 7 days and +29.1% over 30 days (RSI 66). It follows BTC closely (30-day correlation 0.26, beta 0.45: about 0.5% per 1% BTC move) and beat BTC by 27.7 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +36.9% in 7 days. In similar past conditions (377 days), it closed higher 7 days later 55% of the time (all days: 53%); typical 7-day range $853.02–$1,172. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "GOLD",
    "name": "Gold (PAXG)",
    "group": "Gold",
-   "as_of": "2026-12-31",
-   "price": 3560.3,
-   "chg_1d_pct": 1.38,
-   "chg_7d_pct": -1.46,
-   "chg_30d_pct": -0.87,
+   "as_of": "2027-01-01",
+   "price": 3551.4,
+   "chg_1d_pct": -0.25,
+   "chg_7d_pct": -1.74,
+   "chg_30d_pct": -2.27,
    "trend": "Downtrend",
-   "ema20": 3611.5,
-   "ema50": 3703.9,
-   "dist_ema50_pct": -3.88,
-   "rsi14": 40.8,
-   "atr_pct": 1.71,
+   "ema20": 3605.8,
+   "ema50": 3697.9,
+   "dist_ema50_pct": -3.96,
+   "rsi14": 39.8,
+   "atr_pct": 1.61,
    "p_up_1d": 48,
-   "range_1d_low": 3517.3,
-   "range_1d_high": 3604.7,
-   "p_up_7d": 54,
-   "range_7d_low": 3430.8,
-   "range_7d_high": 3674.4,
+   "range_1d_low": 3508.5,
+   "range_1d_high": 3595.7,
+   "p_up_7d": 53,
+   "range_7d_low": 3422.2,
+   "range_7d_high": 3665.2,
    "horizon_days": 7,
-   "similar_days": 245,
+   "similar_days": 246,
    "base_up_7d": 56,
    "lean_7d": "No clear edge",
-   "corr_btc_30d": 0.06,
-   "beta_btc_30d": 0.01,
+   "corr_btc_30d": 0.07,
+   "beta_btc_30d": 0.02,
    "corr_ndx_30d": 0.5,
    "rel_vs_btc_7d_pct": null,
    "funding_8h_pct": null,
@@ -252,8 +252,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Spot gold rebounded to about $3,597 on 31 Dec but ended 2026 down about 17%; spot markets are thin for the New Year holiday (USAGold, El Fondo).",
-   "analysis": "Gold (PAXG) is in a downtrend: price is 3.9% below its 50-day average and the 20-day average is below the 50-day. It moved -1.5% over 7 days and -0.9% over 30 days (RSI 41). It barely moves with BTC (30-day correlation 0.06), so it diversifies a crypto book. In similar past conditions (245 days), it closed higher 7 days later 54% of the time (all days: 56%); typical 7-day range $3,430.8–$3,674.4. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "drivers": "Spot gold rose about 1.8% to about $3,597 on safe-haven demand after the US-Israeli strikes on Iran (CryptoTicker).",
+   "analysis": "Gold (PAXG) is in a downtrend: price is 4.0% below its 50-day average and the 20-day average is below the 50-day. It moved -1.7% over 7 days and -2.3% over 30 days (RSI 40). It barely moves with BTC (30-day correlation 0.07), so it diversifies a crypto book. In similar past conditions (246 days), it closed higher 7 days later 53% of the time (all days: 56%); typical 7-day range $3,422.2–$3,665.2. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "SPX",
@@ -289,8 +289,8 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Closed 31 Dec at 7,265.61 (-0.90%), a fourth straight daily loss and fourth monthly loss, ending 2026 up 6.1%, as the 10-year yield hit 5.21% and Brent jumped 7% on Iran strike fears; US markets closed 1 Jan (StockTitan, Coinpaper).",
-   "analysis": "S&P 500 is in a downtrend: price is 1.3% below its 50-day average and the 20-day average is below the 50-day. It moved -1.5% over 5 trading days and -1.9% over 30 days (RSI 48). Its 30-day correlation with BTC is 0.42. In similar past conditions (253 days), it closed higher 5 trading days later 58% of the time (all days: 58%); typical 5-session range 7,137.7–7,408.1. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "drivers": "Last session 31 Dec closed at 7,266 (-0.9%), before the Iran strikes; Brent jumped about 7% to $90.33 that day and the 10-year yield is near 5.2%; US markets reopen Mon 4 Jan at 15:30 CET (CryptoTicker, Wallstreetcn).",
+   "analysis": "S&P 500 is in a downtrend: price is 1.3% below its 50-day average and the 20-day average is below the 50-day. It moved -1.5% over 5 trading days and -1.9% over 30 days (RSI 48). Its 30-day correlation with BTC is 0.42. In similar past conditions (253 days), it closed higher 5 trading days later 58% of the time (all days: 58%); typical 5-session range 7,137.7–7,408.1. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "NDX",
@@ -326,129 +326,122 @@
    "why": null,
    "oi_usd": null,
    "oi_chg_7d_pct": null,
-   "drivers": "Nasdaq-100 fell about 1% on 31 Dec (QQQ -1.06%) with chips weak (Nvidia -1.3%, Micron -2.6%) on higher yields and AI-return worries; the Nasdaq Composite ended 2026 up 5.4% (StockTitan).",
-   "analysis": "Nasdaq 100 is in a downtrend: price is 1.4% below its 50-day average and the 20-day average is below the 50-day. It moved -2.2% over 5 trading days and -0.9% over 30 days (RSI 49). Its 30-day correlation with BTC is 0.38. In similar past conditions (271 days), it closed higher 5 trading days later 54% of the time (all days: 57%); typical 5-session range 26,572.4–28,217.7. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "drivers": "Nasdaq fell about 1% on 31 Dec on higher yields before the Iran strikes; crude perps traded over 7% higher on Friday night, pointing to a risk-off reopening on Mon 4 Jan (CryptoTicker, Wallstreetcn).",
+   "analysis": "Nasdaq 100 is in a downtrend: price is 1.4% below its 50-day average and the 20-day average is below the 50-day. It moved -2.2% over 5 trading days and -0.9% over 30 days (RSI 49). Its 30-day correlation with BTC is 0.38. In similar past conditions (271 days), it closed higher 5 trading days later 54% of the time (all days: 57%); typical 5-session range 26,572.4–28,217.7. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "STRK",
    "name": "Starknet",
    "group": "Crypto",
-   "as_of": "2026-12-31",
-   "price": 0.07728,
-   "chg_1d_pct": 4.96,
-   "chg_7d_pct": 16.49,
-   "chg_30d_pct": 183.39,
+   "as_of": "2027-01-01",
+   "price": 0.07327,
+   "chg_1d_pct": -5.19,
+   "chg_7d_pct": 17.14,
+   "chg_30d_pct": 194.14,
    "trend": "Uptrend",
-   "ema20": 0.05615,
-   "ema50": 0.04862,
-   "dist_ema50_pct": 58.96,
-   "rsi14": 69.3,
-   "atr_pct": 11.51,
+   "ema20": 0.05778,
+   "ema50": 0.04958,
+   "dist_ema50_pct": 47.78,
+   "rsi14": 65.1,
+   "atr_pct": 12.43,
    "p_up_1d": 44,
-   "range_1d_low": 0.07338,
-   "range_1d_high": 0.0803,
-   "p_up_7d": 40,
-   "range_7d_low": 0.0671,
-   "range_7d_high": 0.0878,
+   "range_1d_low": 0.06954,
+   "range_1d_high": 0.0761,
+   "p_up_7d": 41,
+   "range_7d_low": 0.06362,
+   "range_7d_high": 0.08356,
    "horizon_days": 7,
-   "similar_days": 176,
+   "similar_days": 177,
    "base_up_7d": 39,
    "lean_7d": "Leans down",
-   "corr_btc_30d": -0.2,
-   "beta_btc_30d": -0.7,
+   "corr_btc_30d": -0.19,
+   "beta_btc_30d": -0.65,
    "corr_ndx_30d": -0.04,
-   "rel_vs_btc_7d_pct": 16.15,
-   "funding_8h_pct": -0.0005,
+   "rel_vs_btc_7d_pct": 22.2,
+   "funding_8h_pct": -0.0059,
    "dynamic": true,
-   "why": "Top volume-to-market-cap in the top 100 and +30% in 7 days on the post-quantum L1 plan, with a 15 Jan token unlock ahead (CoinGecko, CoinMarketCap).",
-   "oi_usd": 21100026.3871,
-   "oi_chg_7d_pct": 30.3,
-   "drivers": "Still the highest volume-to-market-cap in the top 100 (about 31%) and +30% in 7 days on StarkWare's plan to settle on its own post-quantum L1, with an L1 testnet planned around 17 Jan and a roughly 127-163M STRK unlock on 15 Jan (CoinGecko, CoinMarketCap).",
-   "analysis": "Starknet is in an uptrend: price is 59.0% above its 50-day average and the 20-day average is above the 50-day. It moved +16.5% over 7 days and +183.4% over 30 days (RSI 69). It follows BTC closely (30-day correlation -0.20, beta -0.70: about -0.7% per 1% BTC move) and beat BTC by 16.1 points over 7 days. Funding is slightly negative (shorts pay) at -0.0005% per 8h; open interest +30.3% in 7 days. In similar past conditions (176 days), it closed higher 7 days later 40% of the time (all days: 39%); typical 7-day range $0.0671–$0.0878. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "why": "Top volume-to-market-cap in the top 100 and +22% in 7 days on the quantum-resistant L1 plan, with a 15 Jan token unlock ahead (CoinGecko, Crypto Briefing).",
+   "oi_usd": 20047220.1292,
+   "oi_chg_7d_pct": 18.0,
+   "drivers": "Still the highest volume-to-market-cap in the top 100 (about 34%) and +22% in 7 days on StarkWare's plan to settle on its own quantum-resistant L1, with a token unlock on 15 Jan (CoinGecko, Crypto Briefing).",
+   "analysis": "Starknet is in an uptrend: price is 47.8% above its 50-day average and the 20-day average is above the 50-day. It moved +17.1% over 7 days and +194.1% over 30 days (RSI 65). It follows BTC closely (30-day correlation -0.19, beta -0.65: about -0.7% per 1% BTC move) and beat BTC by 22.2 points over 7 days. Funding is slightly negative (shorts pay) at -0.0059% per 8h; open interest +18.0% in 7 days. In similar past conditions (177 days), it closed higher 7 days later 41% of the time (all days: 39%); typical 7-day range $0.0636–$0.0836. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "NEAR",
    "name": "NEAR Protocol",
    "group": "Crypto",
-   "as_of": "2026-12-31",
-   "price": 2.502,
-   "chg_1d_pct": -1.96,
-   "chg_7d_pct": 11.25,
-   "chg_30d_pct": -20.57,
+   "as_of": "2027-01-01",
+   "price": 2.589,
+   "chg_1d_pct": 3.48,
+   "chg_7d_pct": 14.71,
+   "chg_30d_pct": -17.68,
    "trend": "Downtrend",
-   "ema20": 2.4108,
-   "ema50": 2.773,
-   "dist_ema50_pct": -9.77,
-   "rsi14": 50.4,
-   "atr_pct": 8.31,
+   "ema20": 2.4278,
+   "ema50": 2.7658,
+   "dist_ema50_pct": -6.39,
+   "rsi14": 54.0,
+   "atr_pct": 8.22,
    "p_up_1d": 49,
-   "range_1d_low": 2.4044,
-   "range_1d_high": 2.6241,
+   "range_1d_low": 2.488,
+   "range_1d_high": 2.7112,
    "p_up_7d": 49,
-   "range_7d_low": 2.2356,
-   "range_7d_high": 2.8205,
+   "range_7d_low": 2.3134,
+   "range_7d_high": 2.9185,
    "horizon_days": 7,
    "similar_days": 153,
    "base_up_7d": 44,
    "lean_7d": "No clear edge",
-   "corr_btc_30d": 0.44,
-   "beta_btc_30d": 0.5,
+   "corr_btc_30d": 0.42,
+   "beta_btc_30d": 0.47,
    "corr_ndx_30d": 0.45,
-   "rel_vs_btc_7d_pct": 10.9,
-   "funding_8h_pct": 0.0096,
+   "rel_vs_btc_7d_pct": 19.77,
+   "funding_8h_pct": 0.01,
    "dynamic": true,
-   "why": "+18.5% in 7 days on heavy volume after record $4.72B NEAR Intents volume in December (CoinGecko, KuCoin).",
-   "oi_usd": 36725863.258,
-   "oi_chg_7d_pct": 20.3,
-   "drivers": "+18.5% over 7 days with volume about 15% of market cap, following record NEAR Intents swap volume of $4.72B in December (CoinGecko, KuCoin).",
-   "analysis": "NEAR Protocol is in a downtrend: price is 9.8% below its 50-day average and the 20-day average is below the 50-day. It moved +11.2% over 7 days and -20.6% over 30 days (RSI 50). It follows BTC closely (30-day correlation 0.44, beta 0.50: about 0.5% per 1% BTC move) and beat BTC by 10.9 points over 7 days. Funding is neutral at 0.0096% per 8h; open interest +20.3% in 7 days. In similar past conditions (153 days), it closed higher 7 days later 49% of the time (all days: 44%); typical 7-day range $2.24–$2.82. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "why": "+9% in 7 days on volume about 17% of market cap after record NEAR Intents volume in December (CoinGecko, KuCoin).",
+   "oi_usd": 32501198.176,
+   "oi_chg_7d_pct": 5.4,
+   "drivers": "+9% over 7 days with volume about 17% of market cap, following record NEAR Intents volume in December (CoinGecko, KuCoin).",
+   "analysis": "NEAR Protocol is in a downtrend: price is 6.4% below its 50-day average and the 20-day average is below the 50-day. It moved +14.7% over 7 days and -17.7% over 30 days (RSI 54). It follows BTC closely (30-day correlation 0.42, beta 0.47: about 0.5% per 1% BTC move) and beat BTC by 19.8 points over 7 days. Funding is neutral at 0.0100% per 8h; open interest +5.4% in 7 days. In similar past conditions (153 days), it closed higher 7 days later 49% of the time (all days: 44%); typical 7-day range $2.31–$2.92. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   },
   {
    "asset": "TAO",
    "name": "Bittensor",
    "group": "Crypto",
-   "as_of": "2026-12-31",
-   "price": 156.6,
-   "chg_1d_pct": -0.19,
-   "chg_7d_pct": -7.17,
-   "chg_30d_pct": -13.86,
+   "as_of": "2027-01-01",
+   "price": 145.3,
+   "chg_1d_pct": -7.22,
+   "chg_7d_pct": -16.4,
+   "chg_30d_pct": -19.99,
    "trend": "Downtrend",
-   "ema20": 167.72,
-   "ema50": 179.1,
-   "dist_ema50_pct": -12.56,
-   "rsi14": 41.2,
-   "atr_pct": 8.33,
+   "ema20": 165.59,
+   "ema50": 177.77,
+   "dist_ema50_pct": -18.27,
+   "rsi14": 35.4,
+   "atr_pct": 9.05,
    "p_up_1d": 48,
-   "range_1d_low": 150.94,
-   "range_1d_high": 162.71,
+   "range_1d_low": 140.03,
+   "range_1d_high": 150.91,
    "p_up_7d": 46,
-   "range_7d_low": 139.16,
-   "range_7d_high": 177.36,
+   "range_7d_low": 129.07,
+   "range_7d_high": 164.56,
    "horizon_days": 7,
    "similar_days": 416,
    "base_up_7d": 45,
    "lean_7d": "No clear edge",
-   "corr_btc_30d": 0.55,
-   "beta_btc_30d": 0.64,
+   "corr_btc_30d": 0.56,
+   "beta_btc_30d": 0.66,
    "corr_ndx_30d": 0.51,
-   "rel_vs_btc_7d_pct": -7.52,
-   "funding_8h_pct": -0.0748,
+   "rel_vs_btc_7d_pct": -11.34,
+   "funding_8h_pct": -0.0338,
    "dynamic": true,
-   "why": "Exploit aftermath: about half of the 229K stolen TAO repaid, Korean exchanges' warning decision due 25-29 Jan (Cryptonews, ICObench).",
-   "oi_usd": 15519137.7257,
-   "oi_chg_7d_pct": 17.1,
-   "drivers": "Nearly half of the ~229,000 TAO drained in the 30 Dec exploit has been repaid; Upbit and Bithumb put TAO on investment warning with a decision due the week of 25-29 Jan (Cryptonews, ICObench).",
-   "analysis": "Bittensor is in a downtrend: price is 12.6% below its 50-day average and the 20-day average is below the 50-day. It moved -7.2% over 7 days and -13.9% over 30 days (RSI 41). It follows BTC closely (30-day correlation 0.55, beta 0.64: about 0.6% per 1% BTC move) and lagged BTC by 7.5 points over 7 days. Funding is slightly negative (shorts pay) at -0.0748% per 8h; open interest +17.1% in 7 days. In similar past conditions (416 days), it closed higher 7 days later 46% of the time (all days: 45%); typical 7-day range $139.16–$177.36. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; US stock markets are closed today (1 Jan, New Year's Day, no US data) and reopen Mon 4 Jan at 15:30 CET."
+   "why": "-14% in 7 days after the 30 Dec exploit, with Korean exchange investment warnings in place (CoinGecko, Cryptonews).",
+   "oi_usd": 15649143.904,
+   "oi_chg_7d_pct": 6.2,
+   "drivers": "-14% over 7 days, among the biggest weekly drops in the top 100, after the 30 Dec exploit; about half the stolen TAO has been repaid and Upbit and Bithumb have it on investment warning (CoinGecko, Cryptonews).",
+   "analysis": "Bittensor is in a downtrend: price is 18.3% below its 50-day average and the 20-day average is below the 50-day. It moved -16.4% over 7 days and -20.0% over 30 days (RSI 35). It follows BTC closely (30-day correlation 0.56, beta 0.66: about 0.7% per 1% BTC move) and lagged BTC by 11.3 points over 7 days. Funding is slightly negative (shorts pay) at -0.0338% per 8h; open interest +6.2% in 7 days. In similar past conditions (416 days), it closed higher 7 days later 46% of the time (all days: 45%); typical 7-day range $129.07–$164.56. Biggest event: US December jobs report (NFP) on Fri 8 Jan 2027 at 14:30 CET; before it, ISM Manufacturing and JOLTS on Tue 5 Jan at 16:00 CET, and US stocks reopen Mon 4 Jan at 15:30 CET."
   }
  ],
  "prices": [
-  {
-   "asset": "BTC",
-   "date": "2026-09-03",
-   "close": 81270.0,
-   "ema20": 75282.0,
-   "ema50": 70729.0
-  },
   {
    "asset": "BTC",
    "date": "2026-09-04",
@@ -1283,11 +1276,11 @@
    "ema50": 54346.0
   },
   {
-   "asset": "ETH",
-   "date": "2026-09-03",
-   "close": 2508.0,
-   "ema20": 2335.0,
-   "ema50": 2141.0
+   "asset": "BTC",
+   "date": "2027-01-01",
+   "close": 47381.0,
+   "ema20": 48762.0,
+   "ema50": 54073.0
   },
   {
    "asset": "ETH",
@@ -2123,11 +2116,11 @@
    "ema50": 1662.0
   },
   {
-   "asset": "SOL",
-   "date": "2026-09-03",
-   "close": 103.94,
-   "ema20": 95.58,
-   "ema50": 86.97
+   "asset": "ETH",
+   "date": "2027-01-01",
+   "close": 1550.0,
+   "ema20": 1550.0,
+   "ema50": 1658.0
   },
   {
    "asset": "SOL",
@@ -2963,11 +2956,11 @@
    "ema50": 66.85
   },
   {
-   "asset": "XRP",
-   "date": "2026-09-03",
-   "close": 1.4512,
-   "ema20": 1.3224,
-   "ema50": 1.2259
+   "asset": "SOL",
+   "date": "2027-01-01",
+   "close": 58.63,
+   "ema20": 60.08,
+   "ema50": 66.52
   },
   {
    "asset": "XRP",
@@ -3803,11 +3796,11 @@
    "ema50": 0.8742
   },
   {
-   "asset": "ZEC",
-   "date": "2026-09-03",
-   "close": 952.69,
-   "ema20": 755.76,
-   "ema50": 639.46
+   "asset": "XRP",
+   "date": "2027-01-01",
+   "close": 0.7298,
+   "ema20": 0.779,
+   "ema50": 0.8686
   },
   {
    "asset": "ZEC",
@@ -4643,11 +4636,11 @@
    "ema50": 841.18
   },
   {
-   "asset": "GOLD",
-   "date": "2026-09-03",
-   "close": 4482.5,
-   "ema20": 4453.8,
-   "ema50": 4361.1
+   "asset": "ZEC",
+   "date": "2027-01-01",
+   "close": 994.8,
+   "ema20": 825.04,
+   "ema50": 847.2
   },
   {
    "asset": "GOLD",
@@ -5481,6 +5474,13 @@
    "close": 3560.3,
    "ema20": 3611.5,
    "ema50": 3703.9
+  },
+  {
+   "asset": "GOLD",
+   "date": "2027-01-01",
+   "close": 3551.4,
+   "ema20": 3605.8,
+   "ema50": 3697.9
   },
   {
    "asset": "SPX",
@@ -7164,13 +7164,6 @@
   },
   {
    "asset": "STRK",
-   "date": "2026-09-03",
-   "close": 0.02767,
-   "ema20": 0.02599,
-   "ema50": 0.02683
-  },
-  {
-   "asset": "STRK",
    "date": "2026-09-04",
    "close": 0.02599,
    "ema20": 0.02599,
@@ -8003,11 +7996,11 @@
    "ema50": 0.04861
   },
   {
-   "asset": "NEAR",
-   "date": "2026-09-03",
-   "close": 1.955,
-   "ema20": 1.8453,
-   "ema50": 1.8206
+   "asset": "STRK",
+   "date": "2027-01-01",
+   "close": 0.07327,
+   "ema20": 0.05778,
+   "ema50": 0.04958
   },
   {
    "asset": "NEAR",
@@ -8843,11 +8836,11 @@
    "ema50": 2.773
   },
   {
-   "asset": "TAO",
-   "date": "2026-09-03",
-   "close": 225.7,
-   "ema20": 222.5,
-   "ema50": 215.58
+   "asset": "NEAR",
+   "date": "2027-01-01",
+   "close": 2.589,
+   "ema20": 2.4278,
+   "ema50": 2.7658
   },
   {
    "asset": "TAO",
@@ -9681,6 +9674,13 @@
    "close": 156.6,
    "ema20": 167.72,
    "ema50": 179.1
+  },
+  {
+   "asset": "TAO",
+   "date": "2027-01-01",
+   "close": 145.3,
+   "ema20": 165.59,
+   "ema50": 177.77
   }
  ],
  "correlations": [
@@ -9707,12 +9707,12 @@
   {
    "a": "BTC",
    "b": "ZEC",
-   "corr": 0.25
+   "corr": 0.26
   },
   {
    "a": "BTC",
    "b": "GOLD",
-   "corr": 0.06
+   "corr": 0.07
   },
   {
    "a": "BTC",
@@ -9727,17 +9727,17 @@
   {
    "a": "BTC",
    "b": "STRK",
-   "corr": -0.2
+   "corr": -0.19
   },
   {
    "a": "BTC",
    "b": "NEAR",
-   "corr": 0.44
+   "corr": 0.42
   },
   {
    "a": "BTC",
    "b": "TAO",
-   "corr": 0.55
+   "corr": 0.56
   },
   {
    "a": "ETH",
@@ -9767,7 +9767,7 @@
   {
    "a": "ETH",
    "b": "GOLD",
-   "corr": 0.2
+   "corr": 0.21
   },
   {
    "a": "ETH",
@@ -9782,17 +9782,17 @@
   {
    "a": "ETH",
    "b": "STRK",
-   "corr": -0.15
+   "corr": -0.14
   },
   {
    "a": "ETH",
    "b": "NEAR",
-   "corr": 0.65
+   "corr": 0.62
   },
   {
    "a": "ETH",
    "b": "TAO",
-   "corr": 0.6
+   "corr": 0.61
   },
   {
    "a": "SOL",
@@ -9822,7 +9822,7 @@
   {
    "a": "SOL",
    "b": "GOLD",
-   "corr": 0.13
+   "corr": 0.15
   },
   {
    "a": "SOL",
@@ -9837,12 +9837,12 @@
   {
    "a": "SOL",
    "b": "STRK",
-   "corr": 0.05
+   "corr": 0.04
   },
   {
    "a": "SOL",
    "b": "NEAR",
-   "corr": 0.61
+   "corr": 0.6
   },
   {
    "a": "SOL",
@@ -9872,12 +9872,12 @@
   {
    "a": "XRP",
    "b": "ZEC",
-   "corr": 0.15
+   "corr": 0.14
   },
   {
    "a": "XRP",
    "b": "GOLD",
-   "corr": 0.03
+   "corr": 0.05
   },
   {
    "a": "XRP",
@@ -9892,7 +9892,7 @@
   {
    "a": "XRP",
    "b": "STRK",
-   "corr": -0.01
+   "corr": -0.02
   },
   {
    "a": "XRP",
@@ -9902,12 +9902,12 @@
   {
    "a": "XRP",
    "b": "TAO",
-   "corr": 0.67
+   "corr": 0.66
   },
   {
    "a": "ZEC",
    "b": "BTC",
-   "corr": 0.25
+   "corr": 0.26
   },
   {
    "a": "ZEC",
@@ -9922,7 +9922,7 @@
   {
    "a": "ZEC",
    "b": "XRP",
-   "corr": 0.15
+   "corr": 0.14
   },
   {
    "a": "ZEC",
@@ -9932,7 +9932,7 @@
   {
    "a": "ZEC",
    "b": "GOLD",
-   "corr": 0.24
+   "corr": 0.28
   },
   {
    "a": "ZEC",
@@ -9947,7 +9947,7 @@
   {
    "a": "ZEC",
    "b": "STRK",
-   "corr": 0.21
+   "corr": 0.2
   },
   {
    "a": "ZEC",
@@ -9957,32 +9957,32 @@
   {
    "a": "ZEC",
    "b": "TAO",
-   "corr": -0.02
+   "corr": -0.0
   },
   {
    "a": "GOLD",
    "b": "BTC",
-   "corr": 0.06
+   "corr": 0.07
   },
   {
    "a": "GOLD",
    "b": "ETH",
-   "corr": 0.2
+   "corr": 0.21
   },
   {
    "a": "GOLD",
    "b": "SOL",
-   "corr": 0.13
+   "corr": 0.15
   },
   {
    "a": "GOLD",
    "b": "XRP",
-   "corr": 0.03
+   "corr": 0.05
   },
   {
    "a": "GOLD",
    "b": "ZEC",
-   "corr": 0.24
+   "corr": 0.28
   },
   {
    "a": "GOLD",
@@ -10002,7 +10002,7 @@
   {
    "a": "GOLD",
    "b": "STRK",
-   "corr": 0.08
+   "corr": 0.11
   },
   {
    "a": "GOLD",
@@ -10012,7 +10012,7 @@
   {
    "a": "GOLD",
    "b": "TAO",
-   "corr": 0.02
+   "corr": 0.03
   },
   {
    "a": "SPX",
@@ -10127,32 +10127,32 @@
   {
    "a": "STRK",
    "b": "BTC",
-   "corr": -0.2
+   "corr": -0.19
   },
   {
    "a": "STRK",
    "b": "ETH",
-   "corr": -0.15
+   "corr": -0.14
   },
   {
    "a": "STRK",
    "b": "SOL",
-   "corr": 0.05
+   "corr": 0.04
   },
   {
    "a": "STRK",
    "b": "XRP",
-   "corr": -0.01
+   "corr": -0.02
   },
   {
    "a": "STRK",
    "b": "ZEC",
-   "corr": 0.21
+   "corr": 0.2
   },
   {
    "a": "STRK",
    "b": "GOLD",
-   "corr": 0.08
+   "corr": 0.11
   },
   {
    "a": "STRK",
@@ -10172,27 +10172,27 @@
   {
    "a": "STRK",
    "b": "NEAR",
-   "corr": 0.24
+   "corr": 0.22
   },
   {
    "a": "STRK",
    "b": "TAO",
-   "corr": -0.12
+   "corr": -0.09
   },
   {
    "a": "NEAR",
    "b": "BTC",
-   "corr": 0.44
+   "corr": 0.42
   },
   {
    "a": "NEAR",
    "b": "ETH",
-   "corr": 0.65
+   "corr": 0.62
   },
   {
    "a": "NEAR",
    "b": "SOL",
-   "corr": 0.61
+   "corr": 0.6
   },
   {
    "a": "NEAR",
@@ -10222,7 +10222,7 @@
   {
    "a": "NEAR",
    "b": "STRK",
-   "corr": 0.24
+   "corr": 0.22
   },
   {
    "a": "NEAR",
@@ -10232,17 +10232,17 @@
   {
    "a": "NEAR",
    "b": "TAO",
-   "corr": 0.32
+   "corr": 0.27
   },
   {
    "a": "TAO",
    "b": "BTC",
-   "corr": 0.55
+   "corr": 0.56
   },
   {
    "a": "TAO",
    "b": "ETH",
-   "corr": 0.6
+   "corr": 0.61
   },
   {
    "a": "TAO",
@@ -10252,17 +10252,17 @@
   {
    "a": "TAO",
    "b": "XRP",
-   "corr": 0.67
+   "corr": 0.66
   },
   {
    "a": "TAO",
    "b": "ZEC",
-   "corr": -0.02
+   "corr": -0.0
   },
   {
    "a": "TAO",
    "b": "GOLD",
-   "corr": 0.02
+   "corr": 0.03
   },
   {
    "a": "TAO",
@@ -10277,12 +10277,12 @@
   {
    "a": "TAO",
    "b": "STRK",
-   "corr": -0.12
+   "corr": -0.09
   },
   {
    "a": "TAO",
    "b": "NEAR",
-   "corr": 0.32
+   "corr": 0.27
   },
   {
    "a": "TAO",
@@ -10366,11 +10366,11 @@
   {
    "factor": "STABLE",
    "label": "Stablecoin supply (USDT + USDC)",
-   "as_of": "2027-01-01",
-   "level": 238.0,
+   "as_of": "2027-01-02",
+   "level": 237.9,
    "unit": "$bn",
-   "chg_1d": -0.17,
-   "chg_5d": -0.46,
+   "chg_1d": -0.04,
+   "chg_5d": -0.53,
    "chg_unit": "% (1d / 7d)",
    "corr_btc_30d": null,
    "effect": "Stablecoin supply shrank over 7 days: dollars leaving crypto, a liquidity headwind."
@@ -10378,14 +10378,14 @@
   {
    "factor": "BTC_OI",
    "label": "BTC futures open interest",
-   "as_of": "2027-01-01",
-   "level": 2.43,
+   "as_of": "2027-01-02",
+   "level": 2.27,
    "unit": "$bn",
    "chg_1d": null,
-   "chg_5d": 0.3,
+   "chg_5d": -6.9,
    "chg_unit": "% (7d)",
    "corr_btc_30d": null,
-   "effect": "Leverage is building (open interest up over 7 days): moves can be sharper, both ways."
+   "effect": "Leverage is being cut (open interest down over 7 days): less fuel for squeezes."
   }
  ],
  "forecasts": [
@@ -11799,11 +11799,11 @@
    "up_1d": false,
    "in_range_1d": true,
    "brier_1d": 0.1849,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "1-day scored"
+   "close_7d": 47381.01,
+   "up_7d": false,
+   "in_range_7d": true,
+   "brier_7d": 0.25,
+   "status": "Scored"
   },
   {
    "id": "2026-12-26-ETH",
@@ -11823,11 +11823,11 @@
    "up_1d": false,
    "in_range_1d": true,
    "brier_1d": 0.2401,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "1-day scored"
+   "close_7d": 1550.28,
+   "up_7d": false,
+   "in_range_7d": true,
+   "brier_7d": 0.3249,
+   "status": "Scored"
   },
   {
    "id": "2026-12-26-SOL",
@@ -11847,11 +11847,11 @@
    "up_1d": false,
    "in_range_1d": true,
    "brier_1d": 0.2209,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "1-day scored"
+   "close_7d": 58.63,
+   "up_7d": false,
+   "in_range_7d": true,
+   "brier_7d": 0.2116,
+   "status": "Scored"
   },
   {
    "id": "2026-12-26-XRP",
@@ -11871,11 +11871,11 @@
    "up_1d": false,
    "in_range_1d": true,
    "brier_1d": 0.2025,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "1-day scored"
+   "close_7d": 0.7298,
+   "up_7d": false,
+   "in_range_7d": false,
+   "brier_7d": 0.1225,
+   "status": "Scored"
   },
   {
    "id": "2026-12-26-ZEC",
@@ -11895,11 +11895,11 @@
    "up_1d": false,
    "in_range_1d": true,
    "brier_1d": 0.2116,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "1-day scored"
+   "close_7d": 994.8,
+   "up_7d": true,
+   "in_range_7d": false,
+   "brier_7d": 0.2809,
+   "status": "Scored"
   },
   {
    "id": "2026-12-26-GOLD",
@@ -11919,11 +11919,11 @@
    "up_1d": true,
    "in_range_1d": true,
    "brier_1d": 0.2704,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "1-day scored"
+   "close_7d": 3551.4,
+   "up_7d": false,
+   "in_range_7d": true,
+   "brier_7d": 0.3025,
+   "status": "Scored"
   },
   {
    "id": "2026-12-26-SPX",
@@ -11991,11 +11991,11 @@
    "up_1d": false,
    "in_range_1d": true,
    "brier_1d": 0.1936,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "1-day scored"
+   "close_7d": 0.07327,
+   "up_7d": true,
+   "in_range_7d": false,
+   "brier_7d": 0.3844,
+   "status": "Scored"
   },
   {
    "id": "2026-12-26-ONDO",
@@ -12015,11 +12015,11 @@
    "up_1d": false,
    "in_range_1d": true,
    "brier_1d": 0.2116,
-   "close_7d": null,
-   "up_7d": null,
-   "in_range_7d": null,
-   "brier_7d": null,
-   "status": "1-day scored"
+   "close_7d": 0.1356,
+   "up_7d": false,
+   "in_range_7d": false,
+   "brier_7d": 0.1936,
+   "status": "Scored"
   },
   {
    "id": "2026-12-27-BTC",
@@ -13331,15 +13331,15 @@
    "range_7d_low": 46518.0,
    "range_7d_high": 51717.0,
    "due_7d": "2027-01-07",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 47381.01,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.1849,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2027-01-01-ETH",
@@ -13355,15 +13355,15 @@
    "range_7d_low": 1482.0,
    "range_7d_high": 1701.0,
    "due_7d": "2027-01-07",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 1550.28,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.2401,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2027-01-01-SOL",
@@ -13379,15 +13379,15 @@
    "range_7d_low": 54.76,
    "range_7d_high": 63.76,
    "due_7d": "2027-01-07",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 58.63,
+   "up_1d": false,
+   "in_range_1d": true,
+   "brier_1d": 0.25,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2027-01-01-XRP",
@@ -13403,15 +13403,15 @@
    "range_7d_low": 0.682,
    "range_7d_high": 0.7713,
    "due_7d": "2027-01-07",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 0.7298,
+   "up_1d": false,
+   "in_range_1d": true,
+   "brier_1d": 0.25,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2027-01-01-ZEC",
@@ -13427,15 +13427,15 @@
    "range_7d_low": 867.77,
    "range_7d_high": 1192.0,
    "due_7d": "2027-01-07",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 994.8,
+   "up_1d": false,
+   "in_range_1d": true,
+   "brier_1d": 0.2401,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2027-01-01-GOLD",
@@ -13451,15 +13451,15 @@
    "range_7d_low": 3430.8,
    "range_7d_high": 3674.4,
    "due_7d": "2027-01-07",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 3551.4,
+   "up_1d": false,
+   "in_range_1d": true,
+   "brier_1d": 0.2304,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2027-01-01-SPX",
@@ -13523,15 +13523,15 @@
    "range_7d_low": 0.0671,
    "range_7d_high": 0.0878,
    "due_7d": "2027-01-07",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 0.07327,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.1936,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2027-01-01-NEAR",
@@ -13547,15 +13547,15 @@
    "range_7d_low": 2.2356,
    "range_7d_high": 2.8205,
    "due_7d": "2027-01-07",
-   "close_1d": null,
-   "up_1d": null,
-   "in_range_1d": null,
-   "brier_1d": null,
+   "close_1d": 2.589,
+   "up_1d": true,
+   "in_range_1d": true,
+   "brier_1d": 0.2601,
    "close_7d": null,
    "up_7d": null,
    "in_range_7d": null,
    "brier_7d": null,
-   "status": "Pending"
+   "status": "1-day scored"
   },
   {
    "id": "2027-01-01-TAO",
@@ -13571,6 +13571,270 @@
    "range_7d_low": 139.16,
    "range_7d_high": 177.36,
    "due_7d": "2027-01-07",
+   "close_1d": 145.3,
+   "up_1d": false,
+   "in_range_1d": false,
+   "brier_1d": 0.2304,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "1-day scored"
+  },
+  {
+   "id": "2027-01-02-BTC",
+   "made_on": "2027-01-02",
+   "asset": "BTC",
+   "base_date": "2027-01-01",
+   "base_price": 47381.0,
+   "p_up_1d": 52,
+   "range_1d_low": 46426.0,
+   "range_1d_high": 48145.0,
+   "due_1d": "2027-01-02",
+   "p_up_7d": 48,
+   "range_7d_low": 44632.0,
+   "range_7d_high": 49620.0,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-ETH",
+   "made_on": "2027-01-02",
+   "asset": "ETH",
+   "base_date": "2027-01-01",
+   "base_price": 1550.0,
+   "p_up_1d": 50,
+   "range_1d_low": 1508.0,
+   "range_1d_high": 1583.0,
+   "due_1d": "2027-01-02",
+   "p_up_7d": 44,
+   "range_7d_low": 1436.0,
+   "range_7d_high": 1648.0,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-SOL",
+   "made_on": "2027-01-02",
+   "asset": "SOL",
+   "base_date": "2027-01-01",
+   "base_price": 58.63,
+   "p_up_1d": 50,
+   "range_1d_low": 56.93,
+   "range_1d_high": 60.29,
+   "due_1d": "2027-01-02",
+   "p_up_7d": 50,
+   "range_7d_low": 53.68,
+   "range_7d_high": 62.5,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-XRP",
+   "made_on": "2027-01-02",
+   "asset": "XRP",
+   "base_date": "2027-01-01",
+   "base_price": 0.7298,
+   "p_up_1d": 50,
+   "range_1d_low": 0.7104,
+   "range_1d_high": 0.745,
+   "due_1d": "2027-01-02",
+   "p_up_7d": 52,
+   "range_7d_low": 0.6715,
+   "range_7d_high": 0.7609,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-ZEC",
+   "made_on": "2027-01-02",
+   "asset": "ZEC",
+   "base_date": "2027-01-01",
+   "base_price": 994.8,
+   "p_up_1d": 49,
+   "range_1d_low": 936.37,
+   "range_1d_high": 1057.0,
+   "due_1d": "2027-01-02",
+   "p_up_7d": 55,
+   "range_7d_low": 853.02,
+   "range_7d_high": 1172.0,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-GOLD",
+   "made_on": "2027-01-02",
+   "asset": "GOLD",
+   "base_date": "2027-01-01",
+   "base_price": 3551.4,
+   "p_up_1d": 48,
+   "range_1d_low": 3508.5,
+   "range_1d_high": 3595.7,
+   "due_1d": "2027-01-02",
+   "p_up_7d": 53,
+   "range_7d_low": 3422.2,
+   "range_7d_high": 3665.2,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-SPX",
+   "made_on": "2027-01-02",
+   "asset": "SPX",
+   "base_date": "2026-12-31",
+   "base_price": 7265.6,
+   "p_up_1d": 52,
+   "range_1d_low": 7212.1,
+   "range_1d_high": 7323.6,
+   "due_1d": "2027-01-04",
+   "p_up_7d": 58,
+   "range_7d_low": 7137.7,
+   "range_7d_high": 7408.1,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-NDX",
+   "made_on": "2027-01-02",
+   "asset": "NDX",
+   "base_date": "2026-12-31",
+   "base_price": 27264.4,
+   "p_up_1d": 53,
+   "range_1d_low": 26892.2,
+   "range_1d_high": 27615.4,
+   "due_1d": "2027-01-04",
+   "p_up_7d": 54,
+   "range_7d_low": 26572.4,
+   "range_7d_high": 28217.7,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-STRK",
+   "made_on": "2027-01-02",
+   "asset": "STRK",
+   "base_date": "2027-01-01",
+   "base_price": 0.07327,
+   "p_up_1d": 44,
+   "range_1d_low": 0.06954,
+   "range_1d_high": 0.0761,
+   "due_1d": "2027-01-02",
+   "p_up_7d": 41,
+   "range_7d_low": 0.06362,
+   "range_7d_high": 0.08356,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-NEAR",
+   "made_on": "2027-01-02",
+   "asset": "NEAR",
+   "base_date": "2027-01-01",
+   "base_price": 2.589,
+   "p_up_1d": 49,
+   "range_1d_low": 2.488,
+   "range_1d_high": 2.7112,
+   "due_1d": "2027-01-02",
+   "p_up_7d": 49,
+   "range_7d_low": 2.3134,
+   "range_7d_high": 2.9185,
+   "due_7d": "2027-01-08",
+   "close_1d": null,
+   "up_1d": null,
+   "in_range_1d": null,
+   "brier_1d": null,
+   "close_7d": null,
+   "up_7d": null,
+   "in_range_7d": null,
+   "brier_7d": null,
+   "status": "Pending"
+  },
+  {
+   "id": "2027-01-02-TAO",
+   "made_on": "2027-01-02",
+   "asset": "TAO",
+   "base_date": "2027-01-01",
+   "base_price": 145.3,
+   "p_up_1d": 48,
+   "range_1d_low": 140.03,
+   "range_1d_high": 150.91,
+   "due_1d": "2027-01-02",
+   "p_up_7d": 46,
+   "range_7d_low": 129.07,
+   "range_7d_high": 164.56,
+   "due_7d": "2027-01-08",
    "close_1d": null,
    "up_1d": null,
    "in_range_1d": null,
